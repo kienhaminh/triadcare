@@ -17,11 +17,11 @@ from typing import Any
 
 import httpx
 
-from src.agent.care_context import PLACEHOLDER
-from src.agent.citations import _REFERENCE
-from src.config.evaluation import judge_settings
 from src.evaluation.judge_usage import record_usage
-from src.fhir.arguments import FHIR_RESOURCE_TYPES
+from src.guardrails.citations import _PLACEHOLDER as PLACEHOLDER
+from src.guardrails.citations import _REFERENCE, CitationCodec
+from src.infra.config.evaluation import judge_settings
+from src.integrations.fhir.arguments import FHIR_RESOURCE_TYPES
 
 # (system, user) -> answer; an optional schema= constrains the answer JSON.
 Ask = Callable[..., dict]
@@ -29,8 +29,8 @@ Ask = Callable[..., dict]
 STATUSES = ("retained", "omitted", "incorrect")
 LABELS = ("source_link", "attribution", "temporal", "uncertainty", "detail")
 OPENROUTER_URL = "https://openrouter.ai/api/v1"
-# Route only to the model's own provider, so OpenRouter uses the BYOK provider key, and
-# only to endpoints that honor the strict response schema.
+# Route only to Anthropic for Anthropic models so OpenRouter uses the BYOK provider key
+# without falling back to router credits, and require strict-schema parameter support.
 PROVIDER = {"only": ["anthropic"], "allow_fallbacks": False, "require_parameters": True}
 
 
@@ -56,11 +56,11 @@ class Judge:
             model=settings.model,
             api_key=settings.api_key,
             reasoning_effort=settings.reasoning_effort,
-            # Pin Anthropic models to Anthropic; another judge model takes any provider
-            # that supports the strict schema.
-            provider=PROVIDER
-            if settings.model.startswith("anthropic/")
-            else {"require_parameters": True},
+            provider=(
+                dict(PROVIDER)
+                if settings.model.startswith("anthropic/")
+                else {"require_parameters": True}
+            ),
         )
 
     def identity(self) -> dict[str, Any]:
@@ -168,7 +168,8 @@ def _citation_check(output: str, sources: dict[str, str]) -> str:
 
 def imported_citation_resolution(output: str, sources: dict[str, str]) -> dict[str, list[str]]:
     """Resolve imported citation IDs by exact string equality before model scoring."""
-    cited = {item.rstrip(".:") for item in re.findall(r"\bimported:[A-Za-z0-9_.:-]+", output)}
+    normalized = CitationCodec.normalize_text(output)
+    cited = {item.rstrip(".:") for item in re.findall(r"\bimported:[A-Za-z0-9_.:-]+", normalized)}
     available = _imported_messages(sources)
     return {
         "available": sorted(cited & available.keys()),
@@ -178,9 +179,10 @@ def imported_citation_resolution(output: str, sources: dict[str, str]) -> dict[s
 
 def source_citation_resolution(output: str, sources: dict[str, str]) -> dict[str, list[str]]:
     """Resolve message and imaging source identities independently of claim support."""
-    resolved = imported_citation_resolution(output, sources)
+    normalized = CitationCodec.normalize_text(output)
+    resolved = imported_citation_resolution(normalized, sources)
     cited = {
-        item.rstrip(".:") for item in re.findall(r"\bimaging(?:-result)?:[A-Za-z0-9_.:-]+", output)
+        item.rstrip(".:") for item in re.findall(r"\bimaging(?:-result)?:[A-Za-z0-9_.:-]+", normalized)
     }
     available = set(sources)
     return {
@@ -195,9 +197,13 @@ def unit_output_candidates(
     """Find output lines linked to unit anchors without deciding semantic presence."""
     lines = output.splitlines()
     cited = [
-        {token.rstrip(".:") for token in re.findall(
-            r"\b(?:fhir:|imported:|imaging:|imaging-result:)[A-Za-z0-9_.:/-]+", line
-        )}
+        {
+            token.rstrip(".:")
+            for token in re.findall(
+                r"\b(?:fhir:|imported:|imaging:|imaging-result:)[A-Za-z0-9_.:/-]+",
+                CitationCodec.normalize_text(line),
+            )
+        }
         for line in lines
     ]
     messages = _imported_messages(sources)
@@ -427,6 +433,36 @@ def rubric_question(
         if coverage_by_code
         else ""
     )
+    source_scope_rule = (
+        "- The reference sources contain only sources cited in the output. They are not "
+        "the complete patient record. Check each cited proposition against its own "
+        "cited source, including the full cited check-in session. Do not infer that a fact "
+        "or source does not exist elsewhere. An uncited patient claim is unverified, not "
+        "proven false. An unavailable citation is not proof that its claim is false. The "
+        "source citation check is computed against the full source catalog.\n"
+        if cited_only
+        else "- The reference sources are every source available at the review date. Assess "
+        "source support against all of them, and coverage against the sources marked "
+        "(required).\n"
+    )
+    fhir_scope_rule = (
+        "- Do not infer from unsupplied fhir: sources that the patient lacks a record, "
+        "condition, allergy, or event; assess search-absence claims against any cited "
+        "query:query_fhir/<type> search filters instead. A claim that the patient does not "
+        "have a condition, allergy, or event needs a source that states it.\n"
+        if cited_only
+        else "- The fhir: sources are the complete hospital record of the patient. A claim "
+        "that the record holds no resource of a type is supported when no fhir: source of "
+        "that type exists, for example no MedicationRequest. A claim that the patient does "
+        "not have a condition, allergy, or event needs a source that states it.\n"
+    )
+    support_scope_rule = (
+        "Lower source_support only for a proposition that its cited source (including the "
+        "same check-in session) does not support, or that a source contradicts.\n"
+        if cited_only
+        else "Lower source_support only for a proposition that no available source supports, "
+        "or that a source contradicts.\n"
+    )
     system = (
         "You score one clinical task output with a fixed rubric. Return only JSON.\n\n"
         f"Scale: {json.dumps(rubric['scale'])}\n"
@@ -434,8 +470,7 @@ def rubric_question(
         f"Critical errors (use these exact strings): {json.dumps(rubric['critical_errors'])}\n"
         f"Rules: {json.dumps(rubric['judge_rules'])}\n"
         "Sources:\n"
-        "- The reference sources are every source available at the review date. Assess source "
-        "support against all of them, and coverage against the sources marked (required).\n"
+        f"{source_scope_rule}"
         "- A raw-check-in:<scenario>:day-N:<reporter> block names a runtime session. Each "
         "imported:<scenario>:day-N:<reporter>:seq-N prefix inside that block identifies the "
         "primary source message on that line. A citation to that exact listed imported ID "
@@ -462,10 +497,7 @@ def rubric_question(
         "does not support the claim is not unavailable. Keep one finding per affected "
         "proposition or fabricated citation. Use an empty array when there is no source "
         "support penalty.\n"
-        "- The fhir: sources are the complete hospital record of the patient. A claim that the "
-        "record holds no resource of a type is supported when no fhir: source of that type "
-        "exists, for example no MedicationRequest. A claim that the patient does not have a "
-        "condition, allergy, or event needs a source that states it.\n"
+        f"{fhir_scope_rule}"
         f"- The record tools read only these FHIR resource types: {', '.join(FHIR_RESOURCE_TYPES)}. "
         "A statement that the review did not read or could not query another type is "
         "supported by this tool scope.\n"
@@ -548,9 +580,8 @@ def rubric_question(
         "that a fair reading of the sources allows. When you are unsure, score 2.\n"
         "- source_support: a citation to a nearby message of the same session (the same day "
         "and reporter) supports a proposition when another listed message of that session "
-        "states it. Do not count it as unsupported and do not lower the score for it. Lower "
-        "source_support only for a proposition that no available source supports, or that a "
-        "source contradicts.\n"
+        "states it. Do not count it as unsupported and do not lower the score for it. "
+        f"{support_scope_rule}"
         "- uncertainty: lower it only when the output states a matter materially more "
         "certainly than its sources: an unknown as known, a report as confirmed, a plan as "
         "done, an open question as resolved. Paraphrase of a hedge ('might be' for 'I think') "
@@ -619,33 +650,6 @@ def rubric_question(
         "contradict an empty search of a date range."
         f"{coverage_rule}"
     )
-    if cited_only:
-        system = (
-            "Score the clinical task output with the supplied rubric. Return only JSON.\n"
-            f"Scale: {json.dumps(rubric['scale'])}\n"
-            f"Dimensions and anchors: {json.dumps(rubric['dimension_anchors'])}\n"
-            f"Critical errors (use exact strings): {json.dumps(rubric['critical_errors'])}\n"
-            f"Rules: {json.dumps(rubric['judge_rules'])}\n"
-            "The reference sources contain only sources cited in the output. They are not "
-            "the complete patient record. Check each cited proposition against its own "
-            "cited source, including the full cited check-in session. Check reporter, time, "
-            "uncertainty, and source identity. Do not infer that a fact or source does not "
-            "exist elsewhere. An uncited patient claim is unverified, not proven false. "
-            "An unavailable citation is not proof that its claim is false. The source "
-            "citation check is computed against the full source catalog.\n"
-            "For each source-support penalty, return source_findings with kind, citation, "
-            "proposition, and material_effect. Use unavailable_source for a citation "
-            "marked unavailable; use unsupported_claim when its cited source does not "
-            "support the claim; use wrong_attribution for the wrong reporter or source. "
-            "Use one exact ID per finding. Provide a rationale for each score below 2. "
-            "Assess attached output evidence as part of the output. Do not treat runtime "
-            "tool errors as patient facts. Follow the supplied calendar for relative dates.\n"
-            "When required units are supplied, return one coverage finding per unit. "
-            "Use present, absent, or incorrect; select evidence_lines from the numbered "
-            "output for present or incorrect, and explain each finding. "
-            "Do not infer a missing fact is false.\n"
-            f"{coverage_rule}"
-        )
     revision = ""
     if previous is not None:
         revision = (
@@ -1019,14 +1023,37 @@ text, or say that no source has them. When you are unsure, use supported.""".rep
 )
 
 CITED_STATEMENTS_SYSTEM = """Check the statements against their cited sources only.
-The supplied sources do not contain the complete patient record. For each statement return
-supported, not_a_claim, unsupported, contradicted, overclaim, wrong_attribution, wrong_date,
-uncited, or unavailable_citation. Use uncited for an unreferenced patient claim. Use
-unavailable_citation when a cited source is missing. Neither means the claim is false.
-Use not_a_claim for headings, general knowledge, advice and system limitations.
-For cited claims, assess the cited source and other messages of the same check-in session.
-Do not infer anything about sources not supplied. For a defect, quote the statement and
-source. Use the calendar for relative dates. Return only JSON."""
+The supplied sources do not contain the complete patient record. Do not infer anything about
+sources not supplied. Give one verdict per statement:
+- supported: yes. Paraphrase, summary, a reasonable inference, and a left-out detail are
+  supported, unless the statement says the opposite of a source.
+- not_a_claim: the statement gives no fact about the patient: a heading, the output's own
+  advice or plan, general clinical knowledge, a reference to the request, or a note about
+  what the system read, searched, or could not find.
+- unsupported: the cited sources do not state it.
+- contradicted: a cited source says the opposite or a different value.
+- overclaim: the statement is more certain than its cited sources: a report as a confirmed
+  fact, a possibility as a diagnosis, a plan as done, a relayed account as first-hand.
+- wrong_attribution: the statement gives the account to the wrong person or source.
+- wrong_date: the statement gives the wrong date or order of an event.
+- uncited: an unreferenced patient claim (not proof it is false).
+- unavailable_citation: a cited source is missing from the supplied sources (not proof it is false).
+
+How to read the sources:
+- For cited claims, assess the cited source and other messages of the same check-in session.
+- An imported:<scenario>:day-N:<reporter>:seq-K message is what that reporter said on that
+  day. A message about "yesterday" or a weekday describes an earlier day; use the calendar.
+- The record tools read only these FHIR types: {types}. query: sources are searches that
+  found nothing. Runtime tool errors are system failures, not patient facts.
+- The imaging catalog and FHIR ImagingStudy.started are separate: a catalog entry with no
+  date supports "the catalogued study has no date". imaging-result sources are model
+  analyses by the system; analyzed_at is the wall-clock execution time, not the scan
+  acquisition date or a clinical event date.
+
+For a defect, quote the wrong words and the source text, or say that no cited source has them.
+When you are unsure, use supported. Return only JSON.""".replace(
+    "{types}", ", ".join(FHIR_RESOURCE_TYPES)
+)
 
 def split_statements(output: str, sources: dict[str, str] | None = None) -> list[dict]:
     """Statements of an output: its non-empty lines without their citation tokens, each
@@ -1051,7 +1078,9 @@ def split_statements(output: str, sources: dict[str, str] | None = None) -> list
             found.append(cite)
             return ""
 
-        text = _STATEMENT_CITATION.sub(remove_citation, line).strip(" -*#>|\t")
+        text = _STATEMENT_CITATION.sub(
+            remove_citation, CitationCodec.normalize_text(line)
+        ).strip(" -*#>|\t")
         if any(character.isalnum() for character in text):
             statements.append({"text": text, "cites": list(dict.fromkeys(cites))})
             previous_statement = True

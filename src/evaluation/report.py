@@ -21,7 +21,6 @@ from src.evaluation.run import dump
 from src.evaluation.score import ARTIFACT_NOTES, STAGE_ARTIFACTS
 
 STAGE_ROWS = {
-    "conversation_to_derived": "Conversations to recaps",
     "ledger_to_context": "PKL to DoctorAgent context",
     "source_to_specialist": "Sources to specialist-agent results",
     "sources_to_proposal": "Sources to proposal",

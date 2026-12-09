@@ -2,8 +2,8 @@
 attached sources, matched-unit transitions from the specialist answers to the final answer,
 and task-level rubric transitions.
 
-    poetry run python -m src.evaluation.sensitivity output/evaluation \
-        eval/reference_units/releases/triadcare/test
+    poetry run python -m src.evaluation.sensitivity output/evaluation/v20-mintools \
+        eval/reference_units/releases/standard-v17/test
 """
 
 from __future__ import annotations
@@ -14,10 +14,10 @@ import random
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from src.agent.results import RECORD_LIMIT, SOURCES_LIMIT
 from src.evaluation.compare import RESAMPLES, SEED
 from src.evaluation.judge import STATEMENT_DEFECTS
 from src.evaluation.score import ESSENTIAL_STAGES
+from src.guardrails.evidence import SOURCES_LIMIT
 
 CONDITIONS = ("full", "full_ungoverned", "single_agent")
 DEFECTS = {*STATEMENT_DEFECTS, "unavailable_citation"}
@@ -117,7 +117,7 @@ def contrast(rows: dict, first: str, second: str, name: str) -> str:
 
 def truncation(root: Path) -> str:
     """How often the attached sources of the full condition reached their limits."""
-    consultations = records = cut = full = 0
+    consultations = records = cut = full = longest = 0
     for path in root.glob("full-r*/*/*/tasks/*.json"):
         for step in json.loads(path.read_text()).get("trace") or []:
             result = step.get("observation")
@@ -128,9 +128,10 @@ def truncation(root: Path) -> str:
             consultations += 1
             records += sum(line.startswith(("[", "- [")) for line in text.splitlines())
             cut += text.count(" [cut]")
+            longest = max(longest, len(text))
             full += "[more sources cut]" in text
-    return (f"{consultations} consultations, {records} attached records, {cut} cut at "
-            f"{RECORD_LIMIT:,} characters, {full} consultations cut at {SOURCES_LIMIT:,}")
+    return (f"{consultations} consultations, {records} attached records, {cut} records cut, "
+            f"{full} consultations cut at {SOURCES_LIMIT:,} characters, longest {longest:,}")
 
 
 def unit_transitions(root: Path, condition: str) -> dict[str, dict[str, int]]:

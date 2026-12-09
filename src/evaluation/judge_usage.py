@@ -30,3 +30,24 @@ def record_usage(model: str, usage: object, stop_reason: object) -> None:
     except OSError:
         logging.getLogger(__name__).warning("Could not record judge usage in %s", path)
 
+
+def main() -> None:
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Summarize recorded Claude judge usage.")
+    parser.add_argument("run", type=Path, help="Run directory containing judgments/usage.jsonl")
+    args = parser.parse_args()
+    path = args.run / "judgments" / "usage.jsonl"
+    entries = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+    fields = ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "output_tokens")
+    totals = {}
+    for field in fields:
+        values = [entry.get("usage", {}).get(field) for entry in entries if isinstance(entry.get("usage"), dict)]
+        totals[field] = sum(values) if entries and len(values) == len(entries) and all(
+            isinstance(value, int) for value in values
+        ) else None
+    print(json.dumps({"responses": len(entries), "tokens": totals}, indent=2))
+
+
+if __name__ == "__main__":
+    main()

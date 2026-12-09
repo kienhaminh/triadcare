@@ -8,8 +8,8 @@ from functools import cached_property
 from pathlib import Path
 from typing import Any
 
-from src.fhir.projection import project_resource
-from src.hashing import sha256_file
+from src.infra.hashing import sha256_file
+from src.integrations.fhir.projection import project_resource
 
 ROOT = Path(__file__).resolve().parents[2]
 REFERENCE_ROOT = ROOT / "eval" / "reference_units"
@@ -19,7 +19,6 @@ SPLITS = {"development": "dev", "test": "held_out"}
 
 # Reference stage names are canonical. Rows of the manuscript tables map to them in report.py.
 PRESERVATION_STAGES = (
-    "conversation_to_derived",
     "ledger_to_context",
     "source_to_specialist",
     "sources_to_proposal",

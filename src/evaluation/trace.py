@@ -1,29 +1,181 @@
-"""Read retrieval evidence and consultations from a saved Doctor trace.
+"""Read retrieval evidence, consultations, and citation checks from a saved Doctor trace.
 
-A trace is the list of tool records that one Doctor turn and its specialists produced
-(`RunState.trace`). Each record has agent, tool, arguments, observation and error.
+A trace is the list of tool records that one Doctor turn and its specialists produced.
+Each record has agent, tool, arguments, observation, and error.
 """
 
 from __future__ import annotations
 
 import json
 import re
-from collections.abc import Iterator
+from collections.abc import Iterable, Iterator
 from dataclasses import dataclass, field
 from typing import Any
 
-from src.agent.care_context import written_text
+from src.guardrails.citations import CitationCodec
+from src.guardrails.evidence import EVIDENCE_TOOL_KIND, EvidenceLedger
 
 DOCTOR = "Doctor Agent"
 # The manuscript's specialist agents; Care Agent retrieval is PKL context, not a specialist.
 SPECIALIST_TOOLS = {"consult_ehr": "ehr", "consult_radiologist": "radiologist"}
 CARE_TOOL = "consult_care"
-ANALYSIS_TOOLS = {"analyze_mri", "analyze_pet", "analyze_dti"}
+ANALYSIS_TOOLS = {"analyze_imaging_study", "analyze_mri", "analyze_pet", "analyze_dti"}
 STORED_IMAGING_TOOL = "read_stored_imaging_results"
+STORED_IMAGING_TOOLS = {"read_imaging_results", "read_stored_imaging_results"}
+
+HISTORY_TOOLS: frozenset[str] = frozenset({"search_history", "list_history", "read_history"})
+EVIDENCE_READ_TOOLS: frozenset[str] = frozenset(
+    {
+        "query_fhir",
+        "read_fhir_resource",
+        "count_fhir_records",
+        "list_fhir_records",
+        "list_patients",
+        "list_imaging_studies",
+        "analyze_imaging_study",
+        "analyze_mri",
+        "analyze_pet",
+        "analyze_dti",
+        "read_imaging_results",
+        "read_stored_imaging_results",
+        "read_check_ins",
+        "list_check_ins",
+        "count_conversations",
+        "query_conversations",
+        "search_conversations",
+        "read_conversation_message",
+    }
+)
+
+_NOT_WRITTEN = frozenset(
+    {
+        "agent",
+        "check_ins_read",
+        "cited_sources",
+        "note",
+        "consultation_id",
+        "problems",
+        "removed",
+        "structured",
+        "unquoted_retrieved_index",
+    }
+)
+_TRAILING_TRUNCATION_MARKERS = (
+    "\u2026[truncated]",
+    "...[truncated]",
+    "[truncated]",
+    " [cut]",
+    "[cut]",
+)
+_OMIT = object()
 
 
 def normalize(text: str) -> str:
+    """Collapse whitespace and casefold text for normalized comparison."""
     return re.sub(r"\s+", " ", text).strip().casefold()
+
+
+def written_text(result: dict[str, Any]) -> str:
+    """Extract specialist written prose without runtime-attached metadata or sources."""
+    if isinstance(result.get("answer"), str):
+        return result["answer"]
+    if result.get("status") == "invalid" and "text" in result:
+        return result["text"] or ""
+    lines = []
+    for key, items in result.items():
+        if key in _NOT_WRITTEN or not isinstance(items, list) or not items:
+            continue
+        lines.append(f"{key.replace('_', ' ').capitalize()}:")
+        for item in items:
+            if isinstance(item, dict) and "statement" in item:
+                sources = ", ".join(item.get("sources") or [])
+                lines.append(f"- {item.get('statement', '')} ({sources})")
+            elif isinstance(item, dict):
+                lines.append("- " + "; ".join(f"{k}: {v}" for k, v in item.items()))
+            else:
+                lines.append(f"- {item}")
+    return "\n".join(lines)
+
+
+def consultation_text(result: dict[str, Any]) -> str:
+    """Format a consultation result as written prose plus attached cited sources."""
+    answer = written_text(result)
+    sources = result.get("cited_sources")
+    if isinstance(sources, str) and sources.strip():
+        return f"{answer}\n\nCited sources:\n{sources}" if answer else sources
+    return answer
+
+
+def retrieved_ids(
+    trace: list[dict[str, Any]],
+    *,
+    extra_traces: Iterable[list[dict[str, Any]]] = (),
+) -> set[str]:
+    """Collect verified source IDs returned by successful evidence-read tools."""
+    ledger = EvidenceLedger()
+    for current_trace in (*extra_traces, trace):
+        for step in current_trace:
+            if step.get("error") is not None:
+                continue
+            tool = step.get("tool")
+            if tool not in EVIDENCE_READ_TOOLS:
+                continue
+            raw_args = step.get("arguments")
+            args = raw_args if isinstance(raw_args, dict) else {}
+            obs = step.get("observation")
+            ledger.record_tool_output(tool, EVIDENCE_TOOL_KIND, args, obs, ok=True)
+            if (
+                tool == "list_fhir_records"
+                and isinstance(obs, dict)
+                and (obs.get("records") == [] or obs.get("types") == [])
+            ):
+                ledger.add_verified_id("query:list_fhir_records")
+    return set(ledger.known_ids)
+
+
+def _check_text_citations(text: str, known: set[str]) -> dict[str, Any]:
+    cited = CitationCodec.extract(text)
+    unresolved = [
+        citation
+        for citation in cited
+        if citation not in known
+        or (
+            citation.startswith("imported:")
+            and not CitationCodec.is_valid_imported_message_id(citation)
+        )
+    ]
+    return {"cited": len(cited), "unresolved": unresolved}
+
+
+def citation_check(
+    answer: str,
+    trace: list[dict[str, Any]],
+    *,
+    extra_traces: Iterable[list[dict[str, Any]]] = (),
+    request_text: str = "",
+) -> dict[str, Any]:
+    """Verify citations in the Doctor answer and specialist outputs against retrieved IDs."""
+    specialists: dict[str, dict[str, Any]] = {}
+    for step in trace:
+        observation = step.get("observation")
+        if not str(step.get("tool", "")).startswith("consult_") or not isinstance(
+            observation, dict
+        ):
+            continue
+        name = observation.get("agent")
+        if not isinstance(name, str) or not name:
+            continue
+        known = retrieved_ids([s for s in trace if s.get("agent") == name])
+        check = _check_text_citations(written_text(observation), known)
+        total = specialists.setdefault(name, {"cited": 0, "unresolved": []})
+        total["cited"] += check["cited"]
+        total["unresolved"].extend(
+            c for c in check["unresolved"] if c not in total["unresolved"]
+        )
+    allowed = retrieved_ids(trace, extra_traces=extra_traces) | set(
+        CitationCodec.extract(request_text)
+    )
+    return {"answer": _check_text_citations(answer, allowed), "specialists": specialists}
 
 
 def _dicts(value: Any) -> Iterator[dict]:
@@ -37,7 +189,7 @@ def _dicts(value: Any) -> Iterator[dict]:
 
 
 def consultations(trace: list[dict], tool: str | None = None) -> list[dict]:
-    """Doctor-level consultations, optionally of one tool, with question and answer text."""
+    """Return Doctor-level consultations with question, context, answer, and sources."""
     result = []
     for record in trace:
         name = record.get("tool", "")
@@ -59,8 +211,8 @@ def consultations(trace: list[dict], tool: str | None = None) -> list[dict]:
                 if isinstance(context, str)
                 else json.dumps(context, ensure_ascii=False),
                 "answer": written_text(observation),
-                # Stored rows a Care answer cites, attached to the result by the runtime.
-                "cited_observations": observation.get("cited_observations") or [],
+                # Stored sources cited by the specialist, attached to the result by the runtime.
+                "cited_sources": observation.get("cited_sources") or "",
                 # The whole result: a JSON answer keeps the fields its agent wrote.
                 "result": observation,
                 "error": record.get("error"),
@@ -80,7 +232,7 @@ class Retrieval:
     imaging_patients: set[str] = field(default_factory=set)  # patients of those results
 
     def ledger_session_text(self, session_id: str) -> str:
-        """Text read from one check-in session, in turn order (message IDs end in seq-N)."""
+        """Return text read from one check-in session in turn order."""
         prefix = f"{session_id}:"
         found = [
             (int(message_id.rsplit("seq-", 1)[-1]) if "seq-" in message_id else 0, text)
@@ -94,6 +246,8 @@ def _merge(chunks: list[tuple[int, str]]) -> str:
     """Join content pages by character offset; overlapping pages extend each other."""
     segments: list[tuple[int, int, str]] = []
     for start, text in sorted(chunks):
+        if start < 0 or not text:
+            continue
         end = start + len(text)
         if segments and start <= segments[-1][1]:
             first, last, joined = segments[-1]
@@ -104,24 +258,165 @@ def _merge(chunks: list[tuple[int, str]]) -> str:
     return "\n".join(text for _, _, text in segments)
 
 
+def _strip_truncation_marker(text: str) -> str:
+    for marker in _TRAILING_TRUNCATION_MARKERS:
+        if text.endswith(marker):
+            return text[: -len(marker)]
+    return text
+
+
+def _clip_at_json_offset(value: Any, limit: int, pos: int = 0) -> tuple[Any, int]:
+    """Clip a JSON-serializable value to the content visible before character offset limit."""
+    if pos >= limit:
+        return _OMIT, pos
+    if isinstance(value, dict):
+        pos += 1
+        out: dict[Any, Any] = {}
+        for index, (key, item) in enumerate(value.items()):
+            if index > 0:
+                pos += 2
+            key_json = json.dumps(str(key), ensure_ascii=False)
+            pos += len(key_json) + 2
+            if pos > limit:
+                break
+            clipped, pos = _clip_at_json_offset(item, limit, pos)
+            if clipped is not _OMIT:
+                out[key] = clipped
+            if pos >= limit:
+                break
+        return out, pos + 1
+    if isinstance(value, list):
+        pos += 1
+        out_list: list[Any] = []
+        for index, item in enumerate(value):
+            if index > 0:
+                pos += 2
+            if pos >= limit:
+                break
+            clipped, pos = _clip_at_json_offset(item, limit, pos)
+            if clipped is not _OMIT:
+                out_list.append(clipped)
+            if pos >= limit:
+                break
+        return out_list, pos + 1
+    if isinstance(value, str):
+        encoded = json.dumps(value, ensure_ascii=False)
+        end = pos + len(encoded)
+        if end <= limit:
+            return value, end
+        budget = limit - (pos + 1)
+        if budget <= 0:
+            return _OMIT, limit
+        kept: list[str] = []
+        used = 0
+        for character in value:
+            char_len = len(json.dumps(character, ensure_ascii=False)) - 2
+            if used + char_len > budget:
+                break
+            used += char_len
+            kept.append(character)
+        return "".join(kept), limit
+    encoded = json.dumps(value, ensure_ascii=False, default=str)
+    end = pos + len(encoded)
+    if end <= limit:
+        return value, end
+    return _OMIT, limit
+
+
+def _visible_observation(
+    record: dict[str, Any],
+    trace: list[dict[str, Any]],
+    record_index: int,
+) -> Any:
+    """Clip a trace observation to what the model actually read when truncated_at is set."""
+    observation = record.get("observation")
+    truncated_at = record.get("truncated_at")
+    if (
+        observation is None
+        or truncated_at is None
+        or isinstance(truncated_at, bool)
+        or not isinstance(truncated_at, int)
+    ):
+        return observation
+    if truncated_at <= 0:
+        return None
+    clean_obs = (
+        {k: v for k, v in observation.items() if not k.startswith("_")}
+        if isinstance(observation, dict)
+        else observation
+    )
+    serialized = json.dumps(clean_obs, ensure_ascii=False, default=str)
+    if truncated_at >= len(serialized):
+        return observation
+    effective_limit = truncated_at
+    agent = record.get("agent")
+    pages: list[tuple[int, int]] = []
+    for step in trace[record_index + 1 :]:
+        if step.get("error") is not None or step.get("tool") != "read_tool_result":
+            continue
+        if agent is not None and step.get("agent") != agent:
+            continue
+        page_obs = step.get("observation")
+        if not isinstance(page_obs, dict) or page_obs.get("total_characters") != len(serialized):
+            continue
+        content = page_obs.get("content")
+        offset = page_obs.get("content_offset")
+        if (
+            isinstance(content, str)
+            and isinstance(offset, int)
+            and not isinstance(offset, bool)
+            and offset >= 0
+            and serialized.startswith(content, offset)
+        ):
+            pages.append((offset, offset + len(content)))
+    for start, end in sorted(pages):
+        if start <= effective_limit < end:
+            effective_limit = end
+    if effective_limit >= len(serialized):
+        return observation
+    clipped, _ = _clip_at_json_offset(clean_obs, effective_limit)
+    return None if clipped is _OMIT else clipped
+
+
 def retrieval(trace: list[dict]) -> Retrieval:
+    """Extract all evidence segments, FHIR IDs, and imaging scope read in a trace."""
     evidence = Retrieval()
     pages: dict[str, list[tuple[int, str]]] = {}
-    for record in trace:
+    for index, record in enumerate(trace):
         if record.get("error") is not None:
             continue
-        observation = record.get("observation")
+        observation = _visible_observation(record, trace, index)
+        if observation is None:
+            continue
         tool = record.get("tool", "")
         for item in _dicts(observation):
             message_id = item.get("message_id")
-            if isinstance(message_id, str) and isinstance(item.get("content"), str):
-                offset = int(item.get("content_offset") or 0)
-                pages.setdefault(message_id, []).append((offset, item["content"]))
+            content = item.get("content")
+            if isinstance(message_id, str) and isinstance(content, str):
+                raw_offset = item.get("content_offset")
+                if raw_offset is None:
+                    offset = 0
+                elif (
+                    isinstance(raw_offset, bool)
+                    or not isinstance(raw_offset, int)
+                    or raw_offset < 0
+                ):
+                    continue
+                else:
+                    offset = raw_offset
+                item_truncated_at = item.get("truncated_at")
+                if isinstance(item_truncated_at, int) and not isinstance(item_truncated_at, bool):
+                    if item_truncated_at <= 0:
+                        continue
+                    content = content[:item_truncated_at]
+                content = _strip_truncation_marker(content)
+                if content:
+                    pages.setdefault(message_id, []).append((offset, content))
             if isinstance(item.get("resourceType"), str) and isinstance(item.get("id"), str):
                 evidence.fhir.add(f"{item['resourceType']}/{item['id']}")
         if isinstance(observation, dict):
             analyzed = tool in ANALYSIS_TOOLS and isinstance(observation.get("study_id"), str)
-            stored = tool == STORED_IMAGING_TOOL and observation.get("stored_results")
+            stored = tool in STORED_IMAGING_TOOLS and observation.get("stored_results")
             if analyzed or stored:
                 evidence.imaging_studies.add(observation["study_id"])
                 if isinstance(observation.get("patient_id"), str):
@@ -129,7 +424,9 @@ def retrieval(trace: list[dict]) -> Retrieval:
             if tool == "list_imaging_studies" and isinstance(observation.get("patient_id"), str):
                 evidence.catalog_patients.add(observation["patient_id"])
     for message_id, chunks in pages.items():
-        evidence.ledger_text[message_id] = _merge(chunks)
+        merged = _merge(chunks)
+        if merged:
+            evidence.ledger_text[message_id] = merged
     return evidence
 
 
@@ -140,14 +437,7 @@ def source_retrieved(
     patient_id: str,
     evidence: Retrieval,
 ) -> bool:
-    """Whether the team read the anchored source of one reference unit.
-
-    A check-in counts only when the anchored quote appears in the message text read from
-    that check-in session; a recap is not a source. A FHIR resource counts when it was
-    returned. An imaging study counts when it was analyzed or a stored result of it was
-    returned; catalog identity or scope counts when the task patient's studies were
-    listed, analyzed, or read.
-    """
+    """Check whether the team read the anchored source of one reference unit."""
     kind, _, rest = source_id.partition(":")
     if kind == "raw-check-in":
         # raw-check-in:<scenario>:day-N:<role> is stored as session imported:<scenario>:day-N:<role>.

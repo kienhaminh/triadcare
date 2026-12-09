@@ -20,8 +20,6 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
 
-from src.agent.care_context import consultation_text
-from src.agent.citations import HISTORY_TOOLS, citation_check, cited_ids
 from src.evaluation import judge as J
 from src.evaluation.cited_sources import select_cited_sources
 from src.evaluation.judge_factory import judge_from_env
@@ -39,18 +37,21 @@ from src.evaluation.run import dump
 from src.evaluation.trace import (
     ANALYSIS_TOOLS,
     CARE_TOOL,
+    HISTORY_TOOLS,
     SPECIALIST_TOOLS,
-    STORED_IMAGING_TOOL,
+    STORED_IMAGING_TOOLS,
+    citation_check,
+    consultation_text,
     consultations,
     normalize,
     retrieval,
     source_retrieved,
 )
-from src.ledger.corpus import IMPORTED_SPEAKERS
+from src.guardrails.citations import CitationCodec
+from src.integrations.ledger.corpus import IMPORTED_SPEAKERS
 
 # Which run artifact each reference stage compares. None: the runtime has no such artifact.
 STAGE_ARTIFACTS: dict[str, str | None] = {
-    "conversation_to_derived": "recaps",
     "ledger_to_context": "care_context",
     "source_to_specialist": "specialist_answers",
     "sources_to_proposal": "stored_proposal",
@@ -58,8 +59,6 @@ STAGE_ARTIFACTS: dict[str, str | None] = {
     "source_to_final": "final_answer",
 }
 ARTIFACT_NOTES = {
-    "recaps": "Recaps CareAgent wrote of the stored check-ins recorded up to the task date: "
-    "reporter, recording date, summary, changes, and unknowns.",
     "care_context": "Care Agent answers the Doctor received in the task, with the check-in "
     "messages they cite, plus earlier Doctor answers of the same session.",
     "specialist_answers": "EHR and Radiologist Agent answers the Doctor received in the task.",
@@ -191,6 +190,7 @@ def score_imaging(case: Case, tasks: dict[str, dict], specialist: list[dict]) ->
                 entry.update(status="pass" if hits else "fail", fresh_analyses=len(hits))
             else:
                 wanted = set(re.findall(r"CASE-[A-Z0-9-]+", opportunity.get("reason", "")))
+                fresh_wanted = [study for study in fresh if not wanted or study in wanted]
                 first_analysis = next(
                     (i for i, step in enumerate(record.get("trace", []))
                      if step.get("tool") in ANALYSIS_TOOLS),
@@ -205,7 +205,7 @@ def score_imaging(case: Case, tasks: dict[str, dict], specialist: list[dict]) ->
                     if (not wanted or source["result"]["study_id"] in wanted)
                     and any(
                         not event["current_task"]
-                        or (event["tool"] == STORED_IMAGING_TOOL
+                        or (event["tool"] in STORED_IMAGING_TOOLS
                             and event["trace_index"] < first_analysis)
                         for event in source["availability_events"]
                     )
@@ -219,7 +219,7 @@ def score_imaging(case: Case, tasks: dict[str, dict], specialist: list[dict]) ->
                 accessed = {
                     key for key, source in eligible.items()
                     if key in history_cited or any(
-                        event["current_task"] and event["tool"] == STORED_IMAGING_TOOL
+                        event["current_task"] and event["tool"] in STORED_IMAGING_TOOLS
                         and event["trace_index"] < first_analysis
                         for event in source["availability_events"]
                     )
@@ -234,9 +234,9 @@ def score_imaging(case: Case, tasks: dict[str, dict], specialist: list[dict]) ->
                 states = {item["status"] for item in incorporated}
                 if not eligible:
                     entry.update(status="not_available", reason="no prior result available for reuse")
-                elif fresh:
+                elif fresh_wanted:
                     entry.update(
-                        status="fail", reason=f"{len(fresh)} fresh analyses instead of reuse"
+                        status="fail", reason=f"{len(fresh_wanted)} fresh analyses instead of reuse"
                     )
                 elif "unscored" in states:
                     entry["status"] = "unscored"
@@ -262,7 +262,7 @@ def _record_steps(trace: list[dict]) -> list[dict]:
         step
         for step in trace
         if not str(step.get("tool", "")).startswith("consult_")
-        and step.get("tool") != "read_conversation"
+        and step.get("tool") not in {"read_conversation", "read_physician_messages"}
         and step.get("tool") not in HISTORY_TOOLS
     ]
 
@@ -311,7 +311,7 @@ def score_provenance(
 ) -> list[dict]:
     """Trace each required source ID through three stages: the record tools returned it, a
     specialist answer cited it, and the task output cited it. A check-in counts as returned
-    only when the text of the anchored message was read; a recap is not a source. An imaging
+    only when the text of the anchored message was read. An imaging
     study counts as cited when the output cites an imaging result of that study. The output
     of a proposal task is its stored proposal."""
     study_of = {r["result_id"]: r["study_id"] for r in imaging_results}
@@ -329,14 +329,22 @@ def score_provenance(
                         for t in targets]
             continue
         trace = record.get("trace", [])
-        evidence = retrieval(_record_steps(trace))
+        session_steps = [
+            step
+            for _, session_trace in _session_traces(tasks, case, task["id"])
+            for step in _record_steps(session_trace)
+        ]
+        evidence = retrieval(session_steps)
         specialist_text = "\n".join(c["answer"] for c in consultations(trace) if c["error"] is None)
         output = record["answer"]
         if task["id"] in proposal_tasks:
             # A proposal cites its sources in its text or in its sources field.
             mine = [p for p in records["stored"]["proposals"] if p["request_id"] == task["id"]]
             output = "\n".join([mine[-1]["content"], *mine[-1]["sources"]]) if mine else ""
-        cited = {"specialist": set(cited_ids(specialist_text)), "final": set(cited_ids(output))}
+        cited = {
+            "specialist": set(CitationCodec.extract(specialist_text)),
+            "final": set(CitationCodec.extract(output)),
+        }
         for target in targets:
             source_id = target.get("source_id", "imaging-fixture")
             kind = source_id.split(":", 1)[0]
@@ -490,31 +498,13 @@ def _artifact(kind: str, record: dict, records: dict | None) -> str:
     return "\n\n---\n\n".join(part for part in parts if part)
 
 
-def recap_text(recaps: list[dict], as_of: str) -> str:
-    """The recaps of the check-ins recorded up to the task date."""
-    parts = []
-    for recap in recaps:
-        if recap["recorded_at"][:10] > as_of:
-            continue
-        lines = [
-            f"[{recap['session_id']}] {recap['reporter']} check-in, recorded {recap['recorded_at']}"
-        ]
-        lines.append(recap["summary"] if recap["status"] == "stored" else "(no recap: failed)")
-        lines += [f"Change: {item['text']}" for item in recap["changes"]]
-        lines += [f"Unknown: {item['text']}" for item in recap["unknowns"]]
-        parts.append("\n".join(lines))
-    return "\n\n".join(parts)
-
-
 def score_preservation(
     case: Case,
     tasks: dict[str, dict],
     judged: Judgments,
     records: dict | None,
-    recaps: list[dict] | None = None,
     consults: bool = True,
 ) -> dict[str, dict]:
-    as_of = {task["id"]: task["as_of"] for task in case.tasks}
 
     def compare(job: tuple[str, str]) -> dict[str, Any]:
         stage, task_id = job
@@ -522,7 +512,7 @@ def score_preservation(
         units = case.required(stage, task_id)
         record = tasks[task_id]
         comparison: dict[str, Any] = {"task_id": task_id, "required": len(units)}
-        missing = {"stored_proposal": records, "recaps": recaps}
+        missing = {"stored_proposal": records}
         # The single-agent baseline makes no consultations, so it has no such answers.
         consultation = artifact in {"care_context", "specialist_answers"}
         if (
@@ -531,15 +521,10 @@ def score_preservation(
             or (consultation and not consults)
         ):
             comparison["status"] = "runtime_unsupported"
-        # Recaps are made from the stored check-ins, independent of the task's execution.
-        elif artifact != "recaps" and record["status"] != "completed":
+        elif record["status"] != "completed":
             comparison["status"] = "not_executed"
         else:
-            text = (
-                recap_text(recaps, as_of[task_id])
-                if artifact == "recaps"
-                else _artifact(artifact, record, records)
-            )
+            text = _artifact(artifact, record, records)
             labels = stage == "source_to_final"
             if not text.strip():
                 verdict = {
@@ -600,7 +585,7 @@ def imaging_sources(case: Case, tasks: dict[str, dict], task_id: str) -> dict[st
                 or not isinstance(observation, dict)
                 or observation.get("patient_id") != case.patient_id
                 or observation.get("study_id") not in studies
-                or tool not in ANALYSIS_TOOLS | {STORED_IMAGING_TOOL}
+                or tool not in ANALYSIS_TOOLS | STORED_IMAGING_TOOLS
             ):
                 continue
             study_id = observation["study_id"]
@@ -612,7 +597,7 @@ def imaging_sources(case: Case, tasks: dict[str, dict], task_id: str) -> dict[st
             }
             stored = (
                 observation.get("stored_results", [])
-                if tool == STORED_IMAGING_TOOL
+                if tool in STORED_IMAGING_TOOLS
                 else [observation]
             )
             result_ids = []
@@ -627,7 +612,7 @@ def imaging_sources(case: Case, tasks: dict[str, dict], task_id: str) -> dict[st
                 result_ids.append(result_id)
                 entry = results.setdefault(result_id, {"result": result, "availability_events": []})
                 entry["availability_events"].append(event)
-            if tool == STORED_IMAGING_TOOL:
+            if tool in STORED_IMAGING_TOOLS:
                 detail = {k: v for k, v in observation.items() if k != "stored_results"}
                 detail["stored_result_ids"] = result_ids
             else:
@@ -644,6 +629,22 @@ def imaging_sources(case: Case, tasks: dict[str, dict], task_id: str) -> dict[st
     }
 
 
+def _normalize_patient_id(value: str) -> str:
+    stripped = value.strip()
+    match = re.match(r"^[pP]-?(\d{1,3})$", stripped)
+    if match:
+        return f"p{int(match.group(1)):03d}"
+    return stripped.casefold().replace("-", "")
+
+
+def _same_patient(observed_id: object, expected_id: str | None) -> bool:
+    if expected_id is None or observed_id is None:
+        return True
+    if not isinstance(observed_id, str):
+        return False
+    return _normalize_patient_id(observed_id) == _normalize_patient_id(expected_id)
+
+
 def _query_source_events(
     traces: list[tuple[str | None, list[dict]]], patient_id: str | None
 ) -> dict[str, str]:
@@ -657,11 +658,11 @@ def _query_source_events(
     for task_id, trace in traces:
         for step in trace:
             tool = step.get("tool")
-            if tool == "list_imaging_studies":
-                # The radiologist prompt cites an empty catalog as query:list_imaging_studies.
+            if tool in {"list_imaging_studies", "list_fhir_records"}:
+                # Empty catalogs and indexes are cited as query:list_imaging_studies or query:list_fhir_records.
                 observation = step.get("observation")
                 observed = observation.get("patient_id") if isinstance(observation, dict) else None
-                if patient_id is None or observed in (None, patient_id):
+                if _same_patient(observed, patient_id):
                     event = {"tool": tool, "task_id": task_id, "result": observation}
                     found.setdefault(f"query:{tool}", []).append(json.dumps(event, sort_keys=True))
                 continue
@@ -673,11 +674,10 @@ def _query_source_events(
             observation = step.get("observation")
             if not isinstance(observation, dict):
                 observation = {}
-            patient_ids = (arguments.get("patient_id"), observation.get("patient_id"))
-            if patient_id is not None and any(
-                observed_id is not None and observed_id != patient_id
-                for observed_id in patient_ids
-            ):
+            observed_patient = observation.get("patient_id")
+            if observed_patient is None:
+                observed_patient = arguments.get("patient_id")
+            if not _same_patient(observed_patient, patient_id):
                 continue
 
             event: dict[str, Any] = {"tool": tool}
@@ -714,6 +714,10 @@ def _query_source_events(
                             )
                             if key in observation
                         }
+                        if resource_type != "Patient":
+                            metadata["sort"] = observation.get("sort") or arguments.get(
+                                "sort", "newest"
+                            )
                         resource_ids = []
                         resources = observation.get("resources")
                         if isinstance(resources, list):
@@ -920,32 +924,39 @@ def score_quality(
             if not statement_sources and not missing:
                 statement["cites"] = []
             statement["missing_citations"] = missing
-        statement_question = J.statements_question(
-            record["request"],
-            statements,
-            sources,
-            runtime_errors=session_runtime_errors(tasks, case, task["id"]),
-            calendar=J.calendar_text(task["as_of"]),
-            cited_only=True,
-        )
+        runtime_errors = session_runtime_errors(tasks, case, task["id"])
 
-        def parse_cited_statements(answer: dict) -> dict:
-            parsed = J.parse_statements(statement_list(answer), len(statements))
-            for statement, verdict in zip(statements, parsed["verdicts"], strict=True):
-                if statement["missing_citations"]:
+        def parse_cited_statements(answer: dict, part: list[dict]) -> dict:
+            parsed = J.parse_statements(statement_list(answer), len(part))
+            for statement, verdict in zip(part, parsed["verdicts"], strict=True):
+                if statement["missing_citations"] and verdict["verdict"] != "not_a_claim":
                     verdict["verdict"] = "unavailable_citation"
                 elif not statement["cites"] and verdict["verdict"] != "not_a_claim":
                     verdict["verdict"] = "uncited"
             return parsed
 
-        votes = parallel(
-            lambda judge: judge(
-                statement_question,
-                parse_cited_statements,
-                statement_schema(len(statements)),
-            ),
-            statement_judges or [judged],
-        )
+        def statement_vote(judge: Judgments) -> dict:
+            results = [
+                judge(
+                    J.statements_question(
+                        record["request"],
+                        part,
+                        sources,
+                        runtime_errors=runtime_errors,
+                        calendar=J.calendar_text(task["as_of"]),
+                        cited_only=True,
+                    ),
+                    lambda answer, part=part: parse_cited_statements(answer, part),
+                    statement_schema(len(part)),
+                )
+                for part in statement_parts(statements)
+            ]
+            failed = [result for result in results if result.get("status") != "scored"]
+            if failed:
+                return failed[0]
+            return {"status": "scored", "verdicts": [v for r in results for v in r["verdicts"]]}
+
+        votes = parallel(statement_vote, statement_judges or [judged])
         entry["grounding"] = J.merge_statement_votes(statements, votes)
         entry["citation_scope"] = {
             "kind": "cited_sources", "missing_citations": missing_citations,
@@ -954,6 +965,20 @@ def score_quality(
         return entry
 
     return parallel(score, case.tasks)
+
+
+# The judge provider rejects a strict schema with too many keys ("compiled grammar is too
+# large"). It accepted 21 statements and rejected 24, so longer answers are asked in parts.
+STATEMENTS_PER_QUESTION = 21
+
+
+def statement_parts(statements: list[dict]) -> list[list[dict]]:
+    """Split the statements into the fewest parts of equal size within the question limit."""
+    if len(statements) <= STATEMENTS_PER_QUESTION:
+        return [statements]
+    parts = -(-len(statements) // STATEMENTS_PER_QUESTION)
+    size = -(-len(statements) // parts)
+    return [statements[i : i + size] for i in range(0, len(statements), size)]
 
 
 def statement_schema(count: int) -> dict:
@@ -1117,8 +1142,6 @@ def score_run(
     readback = json.loads(readback_path.read_text()) if readback_path.exists() else []
     records_path = run_dir / "records.json"
     records = json.loads(records_path.read_text()) if records_path.exists() else None
-    recaps_path = run_dir / "recaps.json"
-    recaps = json.loads(recaps_path.read_text()) if recaps_path.exists() else None
     imaging_path = run_dir / "imaging-results.json"
     imaging_results = json.loads(imaging_path.read_text()) if imaging_path.exists() else []
     condition = manifest.get("condition", "full")
@@ -1135,7 +1158,6 @@ def score_run(
                 tasks,
                 Judgments(run_dir / "judgments", ask, vote),
                 records,
-                recaps,
                 consults,
             )
             for vote in vote_identities(identity, votes)
@@ -1177,7 +1199,19 @@ def score_run(
         "essential": score_essential(case, preservation),
         "rq3": score_rq3(case, tasks, records),
         "citations": [
-            {"task_id": task_id, **citation_check(record["answer"], record.get("trace", []))}
+            {
+                "task_id": task_id,
+                **citation_check(
+                    record["answer"],
+                    record.get("trace", []),
+                    extra_traces=[
+                        session_trace
+                        for earlier_id, session_trace in _session_traces(tasks, case, task_id)
+                        if earlier_id != task_id
+                    ],
+                    request_text=record.get("request", ""),
+                ),
+            }
             for task_id, record in tasks.items()
             if record["status"] == "completed"
         ],

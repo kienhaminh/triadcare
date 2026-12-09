@@ -14,11 +14,14 @@ The test split is the manuscript experiment. It runs only with --confirm-test.
 from __future__ import annotations
 
 import argparse
+import copy
 import functools
+import inspect
 import json
 import os
 import re
 import shutil
+import signal
 import subprocess
 import sys
 import tempfile
@@ -35,12 +38,44 @@ from src.evaluation.release import ROOT, Case, Release
 # The runtime needs an explicit patient ID; the frozen prompts do not contain one.
 # Every model receives the same framing.
 REQUEST_TEMPLATE = "Patient ID: {patient_id}. Review date: {as_of}.\n\n{prompt}"
-RUNTIME_MODE = (
-    "stateless Doctor turn, synchronous consultations, no background tasks, "
-    "no answer checks"
-)
+_RUNTIME_MODES = {
+    "full": (
+        "stateless Doctor turn, synchronous consultations, no background tasks, "
+        "CitationGuard enabled"
+    ),
+    "full_ungoverned": (
+        "stateless Doctor turn, synchronous consultations, no background tasks, "
+        "no answer checks"
+    ),
+    "multi_same_gov": (
+        "stateless Doctor turn, synchronous consultations, no background tasks, "
+        "Doctor-only governance matching single_agent"
+    ),
+    "single_agent": (
+        "stateless single-agent turn, no consultations, no background tasks, "
+        "CitationGuard enabled"
+    ),
+}
 
 Respond = Callable[[list[dict]], dict]
+
+
+def _runtime_mode(condition: str) -> str:
+    return _RUNTIME_MODES.get(condition, _RUNTIME_MODES["full"])
+
+
+def _request_profile() -> dict[str, Any]:
+    from src.runtime.llm import load_settings
+
+    settings = load_settings()
+    return {
+        "model": settings.model,
+        "reasoning_effort": settings.reasoning_effort,
+        "temperature": settings.temperature,
+        "max_output_tokens": settings.max_output_tokens,
+        "transport": settings.transport,
+        "requested_service_tier": settings.service_tier,
+    }
 
 
 def model_slug(model: str) -> str:
@@ -85,21 +120,28 @@ def execute_tasks(
     With a session_prefix, the requests of each task session carry the OpenRouter
     session_id <prefix>:<session>, so a follow-up task shares its parent's session.
     """
-    from src.agent.citations import citation_check
-    from src.fhir.record_updates import REQUEST_ID
-    from src.ledger.temporal import ledger_scope
-    from src.llm.client import session as llm_session
+    from src.evaluation.trace import citation_check, retrieved_ids
+    from src.integrations.ledger.temporal import ledger_scope
+    from src.runtime.llm import session as llm_session
+
+    params = inspect.signature(respond).parameters
+    accepts_var_kw = any(p.kind == inspect.Parameter.VAR_KEYWORD for p in params.values())
+    accepts_request_id = accepts_var_kw or "request_id" in params
+    accepts_preloaded = accepts_var_kw or "preloaded_known_ids" in params
 
     sessions: dict[str, list[dict]] = {}
+    session_traces: dict[str, list[list[dict[str, Any]]]] = {}
+    session_known_ids: dict[str, set[str]] = {}
     status: dict[str, str] = {}
     records = []
     for task in case.tasks:
         with ledger_scope(case.patient_id, task["as_of"]):
             dependency = task["depends_on"]
+            session_id = task["session_id"]
             record: dict[str, Any] = {
                 "task_id": task["id"],
                 "question_id": task["question_id"],
-                "session_id": task["session_id"],
+                "session_id": session_id,
                 "depends_on": dependency,
                 "request": request_text(case, task),
             }
@@ -118,34 +160,49 @@ def execute_tasks(
                     record["revision_selection"] = before.get("selection")
                     record["effective_feedback"] = before["feedback"]
                     record["request"] = request_text(case, {**task, "prompt": before["feedback"]})
-                history = sessions.get(task["session_id"], [])
+                history = sessions.get(session_id, [])
                 messages = [*history, {"role": "user", "content": record["request"]}]
                 record["history_answers"] = [m["content"] for m in history if m["role"] == "assistant"]
+                prior_traces = session_traces.get(session_id, [])
+                call_kwargs: dict[str, Any] = {}
+                if accepts_request_id:
+                    call_kwargs["request_id"] = task["id"]
+                if accepts_preloaded:
+                    call_kwargs["preloaded_known_ids"] = frozenset(
+                        session_known_ids.get(session_id, ())
+                    )
                 started = time.monotonic()
-                request_token = REQUEST_ID.set(task["id"])
                 result = None
                 grouping = (
-                    llm_session(f"{session_prefix}:{task['session_id']}")
+                    llm_session(f"{session_prefix}:{session_id}")
                     if session_prefix
                     else nullcontext()
                 )
                 try:
                     with grouping:
-                        result = respond(messages)
+                        result = respond(messages, **call_kwargs)
                     answer = (result.get("message") or {}).get("content") or ""
                     if result.get("finish_reason") != "stop" or not answer.strip():
                         raise RuntimeError(
                             f"No final answer (finish_reason={result.get('finish_reason')})."
                         )
+                    trace = result.get("trace", [])
                     record.update(
                         status="completed",
                         answer=answer,
-                        trace=result.get("trace", []),
+                        trace=trace,
                         usage=result.get("usage"),
                         requests=result.get("requests"),
-                        citation_check=citation_check(answer, result.get("trace", [])),
+                        citation_check=citation_check(
+                            answer,
+                            trace,
+                            extra_traces=prior_traces,
+                            request_text=record["request"],
+                        ),
                     )
-                    sessions[task["session_id"]] = [*messages, {"role": "assistant", "content": answer}]
+                    sessions[session_id] = [*messages, {"role": "assistant", "content": answer}]
+                    session_traces.setdefault(session_id, []).append(trace)
+                    session_known_ids.setdefault(session_id, set()).update(retrieved_ids(trace))
                 except Exception as error:  # noqa: BLE001 - every execution error is an outcome.
                     record.update(
                         status="execution_error",
@@ -168,8 +225,6 @@ def execute_tasks(
                             record.update(partial_answer=answer, answer_complete=False)
                     elif hasattr(error, "partial_usage_complete"):
                         record["usage_complete"] = error.partial_usage_complete
-                finally:
-                    REQUEST_ID.reset(request_token)
                 record["duration_seconds"] = round(time.monotonic() - started, 3)
                 if clinician is not None:
                     record["clinician_after"] = _hook(clinician.after, task, record)
@@ -180,7 +235,7 @@ def execute_tasks(
 
 def fhir_root() -> str | None:
     """The FHIR root that requests of this run use; None when FHIR is not configured."""
-    from src.config.fhir import fhir_settings
+    from src.infra.config.fhir import fhir_settings
 
     config = fhir_settings()
     return config.root() if config.base_url is not None else None
@@ -199,7 +254,7 @@ def _drop_schema(schema: str) -> None:
     import psycopg
     from psycopg import sql
 
-    from src.config.database import database_settings
+    from src.infra.config.database import database_settings
 
     url = database_settings().url
     if not url:
@@ -210,34 +265,6 @@ def _drop_schema(schema: str) -> None:
         )
 
 
-def recap_scenario(store: Any, scenario_id: str) -> dict[str, Any]:
-    """CareAgent recap of every imported check-in, in recording order.
-
-    A failed recap is recorded and does not fail the run; Care Agent then reads that
-    check-in directly.
-    """
-    from src.ledger.recap import RecapStore, recap_session
-
-    recaps = RecapStore(store)
-    sessions = sorted(
-        {
-            (row["source_day"], row["audience"], row["session_id"])
-            for row in store.export_scenario(scenario_id)
-        }
-    )
-    results = {}
-    for _, _, session_id in sessions:
-        try:
-            results[session_id] = recap_session(recaps, session_id)["status"]
-        except Exception as error:  # noqa: BLE001 - recorded per session.
-            results[session_id] = f"error: {type(error).__name__}: {error}"
-    return {
-        "sessions": len(results),
-        "stored": sum(status == "stored" for status in results.values()),
-        "results": results,
-    }
-
-
 def run_case(
     case: Case,
     release: Release,
@@ -246,7 +273,6 @@ def run_case(
     *,
     seed_fhir: bool,
     keep_ledger: bool,
-    recap_only: bool = False,
     condition: str = "full",
 ) -> None:
     """Prepare isolated state, run all tasks of one scenario, and save artifacts.
@@ -254,22 +280,20 @@ def run_case(
     condition selects the experiment: "full" is the multi-agent system, "full_ungoverned"
     is the same system without source governance, and "single_agent" is the one-agent
     system."""
-    from src.agent.doctor import respond
+    from src.agents.doctor import respond
     from src.evaluation.clinician import ScriptedClinician, fixture_note, record_target
     from src.evaluation.judge_factory import judge_from_env
     from src.evaluation.judgments import Judgments
-    from src.fhir.record_updates import (
-        RecordStore,
-        content_sha256,
-        default_record_updates,
-        note_text,
-        reset_default_record_updates,
-        resource_version,
+    from src.guardrails.governance import (
+        FhirRecordClient,
+        RecordGovernanceService,
+        RecordGovernanceStore,
+        extract_note_text,
     )
-    from src.fhir.seed import seed_fhir as seed
-    from src.ledger.store import LedgerStore
-    from src.llm.client import request_profile
-    from src.llm.client import session as llm_session
+    from src.infra.hashing import sha256_text
+    from src.integrations.fhir.seed import seed_fhir as seed
+    from src.integrations.imaging.results import ImagingResultStore
+    from src.integrations.ledger.store import LedgerStore
 
     schema = f"eval_{uuid.uuid4().hex[:20]}"
     # Proposals of this run, and a separate state for the independent caregiver-role probe.
@@ -282,8 +306,7 @@ def run_case(
         RECORD_SCHEMA=record_schema,
         IMAGING_CATALOG_PATH=str(case.imaging_catalog_path),
     )
-    reset_default_record_updates()
-    generation = request_profile()
+    generation = _request_profile()
     manifest: dict[str, Any] = {
         "split": case.split,
         "scenario_id": case.scenario_id,
@@ -294,7 +317,7 @@ def run_case(
         "generation": generation,
         "release_manifest_sha256": release.manifest_sha256,
         "git": _git(),
-        "runtime_mode": RUNTIME_MODE,
+        "runtime_mode": _runtime_mode(condition),
         "condition": condition,
         "request_template": REQUEST_TEMPLATE,
         "ledger_schema": schema,
@@ -303,51 +326,53 @@ def run_case(
         "started_at": datetime.now(UTC).isoformat(),
     }
     target = record_target(case)
+    has_rq3 = target is not None and any(
+        item.get("metric") in {"caregiver_denial", "rejection", "source_open"}
+        for item in case.plan.get("opportunities", [])
+    )
     # The scripted clinician gates approval on the judge. A later rescoring cannot replay
-    # a write that an unscored gate withheld, so a record-target run needs the judge now.
-    judge = judge_from_env(require_key=target is not None)
+    # a write that an unscored gate withheld, so an exercised RQ3 run needs the judge now.
+    judge = judge_from_env(require_key=True) if has_rq3 else None
     dump(out / "run.json", {**manifest, "status": "running"})
+    clinician = None
+    fhir_client: FhirRecordClient | None = None
+    initial_target: dict[str, Any] | None = None
+    start_version: str | None = None
     try:
         store = LedgerStore()
         with tempfile.TemporaryDirectory() as directory:
             shutil.copy(case.conversation_path, directory)
             manifest["ledger_import"] = store.import_corpus(Path(directory))
         dump(out / "ledger-readback.json", store.export_scenario(case.scenario_id))
-        from src.ledger.recap import RecapStore
 
-        # OpenRouter sessions of this run: <schema>:recap, then <schema>:<task session>.
-        with llm_session(f"{schema}:recap"):
-            manifest["recap"] = recap_scenario(store, case.scenario_id)
-        dump(out / "recaps.json", RecapStore(store).export_scenario(case.scenario_id))
-        from src.ledger.search import MessageIndex
-
-        # Index the check-ins after their recaps, so a search key holds its recap items.
-        manifest["search_index"] = MessageIndex(store).update(case.patient_id)
-        if recap_only:
-            manifest.update(recap_only=True, status="finished")
-            return
         if seed_fhir:
             with tempfile.TemporaryDirectory() as directory:
                 shutil.copy(case.fhir_path, directory)
                 manifest["fhir_seed"] = seed(Path(directory), [case.patient_id])
-        clinician = None
-        if target is not None:
+        if has_rq3:
+            assert target is not None and judge is not None
+            fhir_client = FhirRecordClient()
             # A note written by an earlier run would change this run's evidence and baseline.
-            start = default_record_updates().fhir.read(target["resource"])
-            text = note_text(start)
+            start = fhir_client.read(target["resource"])
+            text = extract_note_text(start)
             if text != fixture_note(case, target["resource"]):
                 raise RuntimeError(
                     f"{target['resource']} does not hold the fixture note; seed FHIR again."
                 )
+            initial_target = copy.deepcopy(start)
+            initial_target.pop("meta", None)
+            raw_version = (start.get("meta") or {}).get("versionId")
+            start_version = str(raw_version) if raw_version is not None else None
             manifest["record_target_start"] = {
-                "version": resource_version(start),
-                "text_sha256": content_sha256(text),
+                "version": start_version,
+                "text_sha256": sha256_text(text),
             }
             manifest["gate_judge"] = judge.identity()
+            updates = RecordGovernanceService(RecordGovernanceStore(), fhir_client)
             clinician = ScriptedClinician(
                 case,
-                default_record_updates(),
-                RecordStore(schema=probe_schema),
+                updates,
+                RecordGovernanceStore(schema=probe_schema),
                 Judgments(out / "judgments", judge, judge.identity()),
             )
         records = execute_tasks(
@@ -357,8 +382,8 @@ def run_case(
             session_prefix=schema,
         )
         if clinician is not None:
+            assert judge is not None
             dump(out / "records.json", clinician.records(judge.identity()))
-        from src.imaging.results import ImagingResultStore
 
         dump(out / "imaging-results.json", ImagingResultStore(store).export())
         for record in records:
@@ -369,11 +394,69 @@ def run_case(
         manifest.update(status="failed", error=f"{type(error).__name__}: {error}")
         raise
     finally:
+        if (
+            clinician is not None
+            and fhir_client is not None
+            and initial_target is not None
+            and target is not None
+        ):
+            try:
+                current = fhir_client.read(target["resource"])
+                raw_current_version = (current.get("meta") or {}).get("versionId")
+                current_version = (
+                    str(raw_current_version) if raw_current_version is not None else None
+                )
+                write_status = (
+                    ((clinician.log.get("gate") or {}).get("authorization") or {})
+                    .get("write", {})
+                    .get("status")
+                )
+                if current_version and (
+                    current_version != start_version
+                    or write_status in {"confirmed", "unconfirmed"}
+                ):
+                    fhir_client.update(target["resource"], initial_target, current_version)
+            except Exception as error:  # noqa: BLE001 - best-effort restore must not mask primary errors.
+                manifest["fhir_restore_error"] = f"{type(error).__name__}: {error}"
         manifest["finished_at"] = datetime.now(UTC).isoformat()
         dump(out / "run.json", manifest)
         if not keep_ledger:
             for name in (schema, record_schema, probe_schema):
                 _drop_schema(name)
+
+
+def _case_resources(case: Case) -> set[str]:
+    """Identify FHIR resources that must not be shared by concurrent runs."""
+    fixture = json.loads(case.fhir_path.read_text())
+    resources = {
+        f"fhir:{item['resourceType']}/{item['id']}"
+        for item in fixture.get("agent_visible", {}).get("resources", [])
+        if item.get("resourceType") and item.get("id")
+    }
+    resources.add(f"fhir:Patient/{case.patient_id}")
+    resources.update(
+        f"fhir:{target['resource']}"
+        for target in fixture.get("record_targets", [])
+        if target.get("resource")
+    )
+    return resources
+
+
+def _stop_children(children: list[subprocess.Popen]) -> None:
+    """Allow children to restore their state before forcing them to stop."""
+    for child in children:
+        if child.poll() is None:
+            try:
+                child.send_signal(signal.SIGINT)
+            except ProcessLookupError:
+                pass
+    deadline = time.monotonic() + 45
+    for child in children:
+        try:
+            child.wait(timeout=max(0, deadline - time.monotonic()))
+        except subprocess.TimeoutExpired:
+            child.kill()
+            child.wait()
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -384,24 +467,22 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--scenarios", help="comma-separated scenario IDs (default: whole split)")
     parser.add_argument("--models", required=True, help="comma-separated OpenRouter model IDs")
     parser.add_argument("--out", required=True, type=Path)
+    parser.add_argument("--jobs", type=int, default=1, help="maximum concurrent runs (default: 1)")
     parser.add_argument("--confirm-test", action="store_true", help="required for the test split")
     parser.add_argument(
         "--no-fhir-seed", action="store_true", help="FHIR fixtures are already loaded"
     )
     parser.add_argument("--keep-ledger", action="store_true", help="keep the run's ledger schema")
     parser.add_argument(
-        "--recap-only",
-        action="store_true",
-        help="import and recap the check-ins, then stop before the Doctor tasks",
-    )
-    parser.add_argument(
         "--condition",
-        choices=["full", "full_ungoverned", "single_agent"],
+        choices=["full", "full_ungoverned", "multi_same_gov", "single_agent"],
         default="full",
-        help="experiment condition: multi-agent system, without governance, or one agent",
+        help="experiment condition: multi-agent system, without governance, Doctor-only parity, or one agent",
     )
     parser.add_argument("--child", action="store_true", help=argparse.SUPPRESS)
     args = parser.parse_args(argv)
+    if args.jobs < 1:
+        parser.error("--jobs must be at least 1.")
 
     from dotenv import load_dotenv
 
@@ -422,44 +503,70 @@ def main(argv: list[str] | None = None) -> int:
             args.out,
             seed_fhir=not args.no_fhir_seed,
             keep_ledger=args.keep_ledger,
-            recap_only=args.recap_only,
             condition=args.condition,
         )
         return 0
 
+    resources = {scenario: _case_resources(case) for scenario, case in cases.items()}
+    pending = [(model, scenario) for model in models for scenario in scenarios]
+    active: list[tuple[subprocess.Popen, set[str]]] = []
     failures = 0
-    for model in models:
-        for scenario in scenarios:
-            out = args.out / model_slug(model) / scenario
-            previous = out / "run.json"
-            if previous.exists():
-                if json.loads(previous.read_text()).get("status") == "finished":
-                    print(f"skip {model} {scenario}: already finished", flush=True)
+    try:
+        while pending or active:
+            blocked: set[str] = set().union(*(keys for _, keys in active))
+            index = 0
+            while index < len(pending) and len(active) < args.jobs:
+                model, scenario = pending[index]
+                out = args.out / model_slug(model) / scenario
+                keys = resources[scenario] | {f"out:{out.resolve()}"}
+                if keys & blocked:
+                    # Preserve order for every resource, including queued runs.
+                    blocked.update(keys)
+                    index += 1
                     continue
-                parser.error(
-                    f"{out} holds an unfinished run; keep it for audit and use a new --out."
-                )
-            command = [
-                sys.executable,
-                "-m",
-                "src.evaluation.run",
-                "--child",
-                "--split",
-                args.split,
-                "--scenarios",
-                scenario,
-                "--models",
-                model,
-                "--out",
-                str(out),
-            ]
-            command += ["--confirm-test"] if args.confirm_test else []
-            command += ["--no-fhir-seed"] if args.no_fhir_seed else []
-            command += ["--keep-ledger"] if args.keep_ledger else []
-            command += ["--recap-only"] if args.recap_only else []
-            command += ["--condition", args.condition]
-            print(f"run {model} {scenario}", flush=True)
-            failures += subprocess.run(command, cwd=ROOT, check=False).returncode != 0
+                pending.pop(index)
+                blocked.update(keys)
+                previous = out / "run.json"
+                if previous.exists():
+                    if json.loads(previous.read_text()).get("status") == "finished":
+                        print(f"skip {model} {scenario}: already finished", flush=True)
+                        continue
+                    parser.error(
+                        f"{out} holds an unfinished run; keep it for audit and use a new --out."
+                    )
+                command = [
+                    sys.executable,
+                    "-m",
+                    "src.evaluation.run",
+                    "--child",
+                    "--split",
+                    args.split,
+                    "--scenarios",
+                    scenario,
+                    "--models",
+                    model,
+                    "--out",
+                    str(out),
+                ]
+                command += ["--confirm-test"] if args.confirm_test else []
+                command += ["--no-fhir-seed"] if args.no_fhir_seed else []
+                command += ["--keep-ledger"] if args.keep_ledger else []
+                command += ["--condition", args.condition]
+                print(f"run {model} {scenario}", flush=True)
+                active.append((subprocess.Popen(command, cwd=ROOT, start_new_session=True), keys))
+
+            if active:
+                time.sleep(0.1)
+                remaining = []
+                for child, keys in active:
+                    status = child.poll()
+                    if status is None:
+                        remaining.append((child, keys))
+                    else:
+                        failures += status != 0
+                active = remaining
+    finally:
+        _stop_children([child for child, _ in active])
     return 1 if failures else 0
 
 

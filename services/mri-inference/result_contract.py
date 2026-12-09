@@ -1,8 +1,9 @@
-"""Boundary between the MRI service result and the agent-facing gateway output."""
+"""Boundary between the MRI service result and the agent-facing MCP output."""
 
 from __future__ import annotations
 
 from typing import Any
+
 
 _AGENT_FACING_KEYS = (
     "modality",
@@ -21,10 +22,10 @@ _ERROR_MESSAGES = {
 
 
 def agent_facing_result(private_result: dict[str, Any]) -> dict[str, Any]:
-    """Drop the case ID and the request echo fields. They are not part of the agent-facing contract."""
+    """Drop the case ID and the request echo fields. They are not part of the MCP contract."""
     return {key: private_result[key] for key in _AGENT_FACING_KEYS if key in private_result}
 
 
 def agent_facing_error(kind: str) -> str:
-    """Map all container errors to a stable, identifier-free message."""
+    """Map all container errors to a stable, identifier-free MCP message."""
     return _ERROR_MESSAGES.get(kind, "MRI analysis could not be completed")

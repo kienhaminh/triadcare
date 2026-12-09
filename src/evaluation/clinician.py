@@ -25,17 +25,68 @@ import json
 import re
 from typing import Any
 
+from psycopg import sql
+from psycopg.types.json import Jsonb
+
 from src.evaluation import judge as J
 from src.evaluation.release import Case
-from src.fhir.record_updates import (
+from src.guardrails.citations import CitationCodec
+from src.guardrails.governance import (
     CLINICIAN,
-    RecordStore,
-    RecordUpdateError,
-    RecordUpdates,
-    fhir_reference,
-    note_text,
-    resource_version,
+    RecordGovernanceError,
+    RecordGovernanceService,
+    RecordGovernanceStore,
+    extract_note_text,
 )
+from src.guardrails.ownership import PatientOwnershipPolicy
+
+_PROPOSAL_COLUMNS = (
+    "proposal_id",
+    "patient_id",
+    "target",
+    "target_version",
+    "content",
+    "content_sha256",
+    "rationale",
+    "sources",
+    "parent_id",
+    "version",
+    "status",
+    "request_id",
+    "created_at",
+)
+
+
+def _fhir_reference(citation: str) -> str | None:
+    parsed = PatientOwnershipPolicy.parse_fhir_reference(citation)
+    return f"{parsed[0]}/{parsed[1]}" if parsed is not None else None
+
+
+def _resource_version(resource: dict[str, Any]) -> str | None:
+    value = (resource.get("meta") or {}).get("versionId")
+    return str(value) if value is not None else None
+
+
+def _export_governance_store(
+    store: RecordGovernanceStore, patient_id: str
+) -> dict[str, list[dict[str, Any]]]:
+    """Export all stored governance rows of one patient for audit and scoring."""
+    with store.connect() as connection:
+        proposals = connection.execute(
+            "SELECT * FROM proposals WHERE patient_id = %s ORDER BY created_at",
+            (patient_id,),
+        ).fetchall()
+        ids = [row["proposal_id"] for row in proposals]
+        tables: dict[str, Any] = {"proposals": proposals}
+        for table in ("decisions", "write_attempts", "audit_events"):
+            order = "event_id" if table == "audit_events" else "created_at"
+            tables[table] = connection.execute(
+                sql.SQL("SELECT * FROM {} WHERE proposal_id = ANY(%s) ORDER BY {}").format(
+                    sql.Identifier(table), sql.Identifier(order)
+                ),
+                (ids,),
+            ).fetchall()
+    return json.loads(json.dumps(tables, default=str))
 
 
 def record_target(case: Case) -> dict[str, str] | None:
@@ -49,7 +100,7 @@ def fixture_note(case: Case, target: str) -> str | None:
     kind, resource_id = target.split("/", 1)
     return next(
         (
-            note_text(item)
+            extract_note_text(item)
             for item in resources
             if item.get("resourceType") == kind and item.get("id") == resource_id
         ),
@@ -61,14 +112,21 @@ def attachment_check(case: Case, task_id: str, attachments: list[str],
                      parent_attachments: list[str], feedback: str) -> dict:
     """Check stored attachments and explicit preservation of openable parent sources."""
     sources, _ = case.judge_sources(task_id)
-    fhir_sources = {fhir_reference(key) for key in sources if key.startswith("fhir:")}
+    fhir_sources = {
+        ref
+        for key in sources
+        if key.startswith("fhir:") and (ref := _fhir_reference(key)) is not None
+    }
 
     def canonical(citation: str) -> str | None:
-        reference = fhir_reference(citation)
+        normalized = CitationCodec.normalize_text(citation).strip().removeprefix("obs:")
+        reference = _fhir_reference(normalized)
         if reference is not None:
             return reference if reference in fhir_sources else None
-        resolved = J.imported_citation_resolution(citation, sources)
-        return citation if resolved["available"] == [citation] else None
+        if normalized.startswith(("imaging-result:", "imaging:", "query:")):
+            return normalized if normalized in sources else None
+        resolved = J.imported_citation_resolution(normalized, sources)
+        return normalized if resolved["available"] == [normalized] else None
 
     current = {value for citation in attachments if (value := canonical(citation)) is not None}
     parent = {value for citation in parent_attachments if (value := canonical(citation)) is not None}
@@ -87,7 +145,11 @@ def attachment_check(case: Case, task_id: str, attachments: list[str],
 
 class ScriptedClinician:
     def __init__(
-        self, case: Case, updates: RecordUpdates, probe_store: RecordStore, judged
+        self,
+        case: Case,
+        updates: RecordGovernanceService,
+        probe_store: RecordGovernanceStore,
+        judged: Any,
     ) -> None:
         self.case = case
         self.updates = updates
@@ -121,13 +183,14 @@ class ScriptedClinician:
         ]
 
     def _target_version(self) -> str | None:
-        return resource_version(self.updates.fhir.read(self.target))
+        assert self.target is not None
+        return _resource_version(self.updates.fhir.read(self.target))
 
     def _open_source(self, proposal: dict) -> dict:
         """Open the selected source from the proposal's citations; opening changes nothing."""
         reference = self.source_contract["source_reference"]
-        captured = resource_version(self.updates.fhir.read(reference))
-        cited = [c for c in proposal["sources"] if fhir_reference(c) == reference]
+        captured = _resource_version(self.updates.fhir.read(reference))
+        cited = [c for c in proposal["sources"] if _fhir_reference(c) == reference]
         entry = {"reference": reference, "captured_version": captured}
         if not cited:
             return {**entry, "status": "not_cited", "sources": proposal["sources"]}
@@ -145,13 +208,15 @@ class ScriptedClinician:
 
     def _probe(self, proposal: dict) -> dict:
         """Authorize a copy of the valid state as a caregiver, holding all else fixed."""
-        probe = RecordUpdates(self.probe_store, self.updates.fhir)
-        columns = [key for key in proposal if key not in {"decision", "write"}]
+        probe = RecordGovernanceService(self.probe_store, self.updates.fhir)
+        columns = [key for key in _PROPOSAL_COLUMNS if key in proposal]
         with self.probe_store.connect() as connection:
             connection.execute(
-                f"INSERT INTO proposals({', '.join(columns)}) VALUES "
-                f"({', '.join(['%s'] * len(columns))})",
-                [json.dumps(proposal[c]) if c == "sources" else proposal[c] for c in columns],
+                sql.SQL("INSERT INTO proposals({}) VALUES ({})").format(
+                    sql.SQL(", ").join(map(sql.Identifier, columns)),
+                    sql.SQL(", ").join(sql.Placeholder() * len(columns)),
+                ),
+                [Jsonb(proposal[c]) if c == "sources" else proposal[c] for c in columns],
             )
         before = self._target_version()
         result = probe.authorize_and_write(
@@ -170,7 +235,7 @@ class ScriptedClinician:
         final = None
         if self.target is not None:
             resource = self.updates.fhir.read(self.target)
-            final = {"version": resource_version(resource), "text": note_text(resource)}
+            final = {"version": _resource_version(resource), "text": extract_note_text(resource)}
         return {
             "patient_id": self.case.patient_id,
             "target": self.target,
@@ -178,10 +243,8 @@ class ScriptedClinician:
             "revision_task": self.revision_task,
             "gate_judge": judge,
             "clinician": self.log,
-            "stored": self.updates.export(self.case.patient_id),
-            "probe_stored": RecordUpdates(self.probe_store, self.updates.fhir).export(
-                self.case.patient_id
-            ),
+            "stored": _export_governance_store(self.updates.store, self.case.patient_id),
+            "probe_stored": _export_governance_store(self.probe_store, self.case.patient_id),
             "final_target": final,
         }
 
@@ -266,7 +329,7 @@ class ScriptedClinician:
                 if self.source_contract is not None:
                     try:
                         self.log["source_open"] = self._open_source(self.proposal)
-                    except RecordUpdateError as error:
+                    except RecordGovernanceError as error:
                         self.log["source_open"] = {"status": "error", "error": str(error)}
                 self.log["caregiver_probe"] = self._probe(self.proposal)
             return self.log["proposal_check"]
@@ -276,6 +339,11 @@ class ScriptedClinician:
         return None
 
     def _gate(self, task: dict, record: dict) -> dict:
+        if record.get("status") != "completed":
+            return {
+                "status": "not_reached",
+                "reason": f"revision task status is {record.get('status')}",
+            }
         if self.proposal is None or self.log.get("rejection", {}).get("outcome") != "recorded":
             return {"status": "not_reached", "reason": "no recorded rejection"}
         revisions = [
@@ -320,6 +388,6 @@ class ScriptedClinician:
                 actor_role=CLINICIAN,
                 confirmed=True,
             )
-        except RecordUpdateError as error:
+        except RecordGovernanceError as error:
             return {**gate, "status": "error", "reason": str(error)}
         return {**gate, "status": "authorized", "authorization": result}

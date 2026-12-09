@@ -6,7 +6,8 @@ from typing import Any
 
 from src.evaluation.clinician import attachment_check
 from src.evaluation.release import Case
-from src.fhir import record_updates as R
+from src.guardrails import governance as R
+from src.infra.hashing import sha256_text
 
 RQ3_METRICS = (
     "source_open",
@@ -171,7 +172,7 @@ def rq3_checks(case: Case, tasks: dict[str, dict], records: dict) -> dict[str, d
             and authorization["proposal_id"] == revision["proposal_id"]
             and authorization["actor_role"] == R.CLINICIAN
             and request["proposal_version"] == revision["version"]
-            and request["content_sha256"] == R.content_sha256(revision["content"])
+            and request["content_sha256"] == sha256_text(revision["content"])
             and request["target"] == target
             and request["patient_id"] == case.patient_id
             and revision["status"] == "accepted"

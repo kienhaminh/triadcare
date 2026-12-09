@@ -54,9 +54,12 @@ def task_counts(scores: dict, run_dir: Path) -> dict[str, dict[str, float]]:
         # Count only the tasks of the scored release; a dropped task has no score.
         if record.get("status") != "completed" or record.get("task_id") not in scores["tasks"]:
             continue
-        usage = record.get("usage") or {}
-        add(record["task_id"], "Tokens per task", usage.get("total_tokens", 0))
-        add(record["task_id"], "Requests per task", record.get("requests") or 0)
+        # Count the agent model requests in the trace. The task usage field can be empty,
+        # and the request budget charges a hidden repair twice.
+        requests = [s for s in record.get("trace") or [] if s.get("tool") == "llm_request"]
+        tokens = sum((s.get("usage") or {}).get("total_tokens") or 0 for s in requests)
+        add(record["task_id"], "Tokens per task", tokens)
+        add(record["task_id"], "Requests per task", len(requests))
         add(record["task_id"], "Seconds per task", record.get("duration_seconds") or 0)
     return counts
 

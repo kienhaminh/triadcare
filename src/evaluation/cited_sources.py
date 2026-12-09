@@ -2,9 +2,8 @@
 
 import re
 
-from src.agent.care_context import PLACEHOLDER
-from src.agent.citations import _MORE_SEQUENCES, _REFERENCE
 from src.evaluation.judge import _STATEMENT_CITATION
+from src.guardrails.citations import _MORE_SEQUENCES, _PLACEHOLDER, _REFERENCE, CitationCodec
 
 _CITATION = re.compile(rf"(?:{_STATEMENT_CITATION.pattern})|(?:{_REFERENCE.pattern})")
 
@@ -30,6 +29,7 @@ def select_cited_sources(
     selected: set[str] = set()
     missing: list[str] = []
     seen: set[str] = set()
+    output = CitationCodec.normalize_text(output)
     for match in _CITATION.finditer(output):
         citation = match.group().strip("[]()").removeprefix("obs:")
         # Prefer an exact ID, since punctuation can also be part of an ID.
@@ -40,7 +40,7 @@ def select_cited_sources(
             and citation.endswith((".", ":"))
         ):
             citation = citation[:-1]
-        if citation.startswith("imported:") and PLACEHOLDER.search(citation):
+        if citation.startswith("imported:") and _PLACEHOLDER.search(citation):
             continue
         if (
             not citation.startswith(("fhir:", "imported:", "imaging:", "imaging-result:", "query:"))

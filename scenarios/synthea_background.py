@@ -14,7 +14,6 @@ to the FHIR fixtures. Synthea (Apache-2.0) runs from data/synthea/synthea.jar.
 from __future__ import annotations
 
 import json
-import os
 import re
 import shutil
 import subprocess
@@ -28,7 +27,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCENARIOS = ROOT / "scenarios"
 OUT = SCENARIOS / "fixtures" / "background"
 SYNTHEA_DIR = ROOT / "data" / "synthea"
-JAVA = os.environ.get("JAVA", "java")  # Java 17 or later
+JAVA = "/Library/Java/JavaVirtualMachines/zulu-17.jdk/Contents/Home/bin/java"
 
 GAP_DAYS = 30
 YEARS_OF_HISTORY = 20

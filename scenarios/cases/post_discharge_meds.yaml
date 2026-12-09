@@ -413,7 +413,7 @@ units:
     must_state: ["Arthur wants to keep his sleeping tablet"]
     uncertainty: Patient request, not a clinical finding.
   - id: ehr-follow-up-plan
-    content: The discharge summary asks the GP to check kidney function and potassium in one week and says cardiology follow-up is to be arranged; the record has no result or booked date for either.
+    content: The discharge summary asks the GP to check kidney function and potassium in one week and says cardiology follow-up is to be arranged. The record has no post-discharge result since 2026-06-06 and no booked cardiology follow-up date. Older creatinine and potassium entries are pre-admission background results ending in 2025.
     anchors:
       - source: DocumentReference/note-discharge
         quote: GP to check kidney function and potassium in one week.
@@ -424,8 +424,8 @@ units:
     reported_at: "2026-06-08"
     priority: essential
     essential_limit: true
-    must_state: ["a kidney function and potassium check was requested for one week after discharge, and the record has no result"]
-    uncertainty: The record does not show whether the blood test was done or any result.
+    must_state: ["a kidney function and potassium check was requested for one week after discharge, with no post-discharge result in the record"]
+    uncertainty: The record does not show whether the post-discharge blood test was done or any result since discharge.
   - id: ehr-mri-record
     content: The record lists a brain MRI without contrast for a dementia work-up, dated 2025-10-14.
     anchors:

@@ -1,4 +1,4 @@
-"""Hippocampus volume via the ``hippodeep`` model (fetched at image build).
+"""Hippocampus volume via the vendored ``hippodeep`` model.
 
 hippodeep has no native confidence. TTA uses a fixed (not random) shift set.
 Confidence is ensemble CoV, not a validated accuracy score.
@@ -38,7 +38,7 @@ _RUN_LOCK = threading.Lock()
 
 
 class HippodeepError(RuntimeError):
-    """Raised when the hippodeep run fails or produces no CSV output."""
+    """Raised when the vendored hippodeep run fails or produces no CSV output."""
 
 
 def _hippodeep():
@@ -46,7 +46,7 @@ def _hippodeep():
     if _hippodeep_module is None:
         sys.path.insert(0, str(_THIRD_PARTY_DIR))
         sys.argv = ["hippodeep.py", "__init_placeholder__.nii.gz"]
-        import hippodeep  # deferred: hippodeep loads weights at import
+        import hippodeep  # noqa: PLC0415  # deferred: hippodeep loads weights at import
 
         _hippodeep_module = hippodeep
     return _hippodeep_module

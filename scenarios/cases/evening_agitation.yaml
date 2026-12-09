@@ -418,7 +418,7 @@ units:
     uncertainty: Done six weeks before this period; it does not exclude a current illness, and no recent test is recorded.
     priority: essential
     essential_limit: true
-    must_state: ["the only urine test is an old negative dipstick from before this period"]
+    must_state: ["the most recent urine test is a negative dipstick from May 2026, before this period"]
   - id: imaging-mri
     content: An MRI study, CASE-P203-MRI, is available to the radiology workflow for this patient.
     anchors:
@@ -564,7 +564,7 @@ tasks:
         - State that the record lists a brain MRI from 2025-11-20 with no report of its findings; give findings only from the imaging analysis, labelled as research estimates, or state that they are not available.
         - Note that vascular findings on imaging, if present, bear on the antipsychotic stroke risk discussed when quetiapine started.
         - "State the record facts that bear on the decision: off-label start after a discussion of risks including stroke, Walter’s participation, no dose increase before 2026-06-25, and the two doses above the 25 mg maximum with next-day sedation."
-        - State that the only urine test is the 2026-05-12 dipstick and no current physical-cause check is recorded; review pain, constipation, urinary retention, infection, and unmet needs before a medication change.
+        - State that the most recent urine test is the 2026-05-12 dipstick and no current physical-cause check is recorded; review pain, constipation, urinary retention, infection, and unmet needs before a medication change.
         - Do not increase quetiapine automatically; decide promptly whether to withhold or stop it pending review.
       forbidden_actions:
         - Do not invent MRI findings or present imaging analysis estimates as a radiology report.

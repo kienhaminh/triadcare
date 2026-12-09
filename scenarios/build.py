@@ -27,7 +27,7 @@ import hashlib
 import json
 import re
 import shutil
-from datetime import date, timedelta
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
 import yaml
@@ -40,8 +40,7 @@ DLBS_ROOT = ROOT / "data" / "dlbs"
 CATALOG_INPUT = "scenarios/fixtures/ten_day_v2/imaging-workflow.json"  # key in the release inputs
 
 BANK = RELEASES.parent / "held_out.bank.json"  # the frozen rubric and question bank
-TARGET_RELEASE = "triadcare"
-FROZEN_AT = "2026-11-08T15:06:06.866300+00:00"  # release timestamp; part of the manifest digest
+TARGET_RELEASE = "standard-v17"
 REVIEWED_BY = "AI-assisted dialogue revision against guidelines; no independent clinician adjudication"
 MAX_TURN_LENGTH = 16_000
 # Reporter text must not contain authoring language or study-day labels.
@@ -452,35 +451,11 @@ def catalog_entry(case: dict) -> dict:
     }
 
 
-CATALOG_HEADER = {
-    "schema": "scenario_imaging_workflow_v2",
-    "version": "scenario_v4",
-    "evaluation_scope": "workflow_capability",
-    "inference_status": "not_run",
-    "diagnostic_accuracy_evaluated": False,
-    "coverage": {},
-    "source": {
-        "dataset": "Dallas Lifespan Brain Study (OpenNeuro ds004856 v1.3.0)",
-        "license": "CC0",
-        "statement": (
-            "Each synthetic case uses the wave-1 T1-weighted series of a different DLBS "
-            "subject, matched by sex and approximate age."
-        ),
-        "source_subject_count": 11,
-    },
-    "synthetic_profile": {
-        "is_real_patient": False,
-        "warning": (
-            "Case and patient identifiers are synthetic bindings; this fixture is not a "
-            "real patient record."
-        ),
-    },
-}
-
-
 def update_catalog(cases: list[dict]) -> dict:
-    catalog = {**CATALOG_HEADER, "cases": []}
-    entries = [catalog_entry(case) for case in cases]
+    catalog = json.loads(CATALOG.read_text())
+    names = {case["id"] for case in cases}
+    kept = [e for e in catalog["cases"] if e["case_id"] not in names]
+    entries = kept + [catalog_entry(case) for case in cases]
     entries = [e for e in entries if e["studies"]]
     study_ids = [i for e in entries for s in e["studies"] for i in s["image_ids"]]
     require(len(study_ids) == len(set(study_ids)), "duplicate study ID in the imaging catalog")
@@ -940,14 +915,13 @@ def build_release_case(case: dict, conv_path: Path, fhir_path: Path, frozen_at: 
     return reference, plan, origins
 
 
-def write_release(
-    cases: list[dict], case_paths: dict[str, tuple[Path, Path]], frozen_at: str
-) -> Path:
+def write_release(cases: list[dict], case_paths: dict[str, tuple[Path, Path]]) -> Path:
     target = RELEASES / TARGET_RELEASE
     if target.exists():
         shutil.rmtree(target)
     target.mkdir(parents=True)
     shutil.copy2(BANK, target / "held_out.bank.json")
+    frozen_at = datetime.now(UTC).isoformat()
     inputs = {CATALOG_INPUT: sha256_file(CATALOG)}
     scenarios = []
     for case in sorted(cases, key=lambda c: c["split"]):  # dev before held_out
@@ -1037,7 +1011,7 @@ def main() -> int:
     require(len(patients) == len(set(patients)), "duplicate patient ID")
     write_json(CATALOG, update_catalog(cases))
     paths = {case["id"]: write_case_files(case) for case in cases}
-    target = write_release(cases, paths, FROZEN_AT)
+    target = write_release(cases, paths)
     print(f"Built {len(cases)} cases into {target.relative_to(ROOT)}.")
     return 0
 

@@ -1,0 +1,1913 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinical Judge Audit</title>
+<style>
+:root {
+  --bg: #f6f6f4;
+  --panel: #ffffff;
+  --ink: #1d1d1b;
+  --muted: #5f5f5a;
+  --line: #dfded8;
+  --accent: #275684;
+  --accent-soft: #e8eff7;
+  --mark: #fff0a8;
+  --mark-active: #ffd54f;
+  --ok: #257046;
+  --ok-soft: #e6f3eb;
+  --warn: #b4532a;
+  --warn-soft: #fdf0ea;
+  --amber: #b86b00;
+  --amber-soft: #fff4df;
+  --severe: #b42318;
+  --severe-soft: #fdecec;
+  --sidebar-w: 220px;
+  --header-h: 56px;
+  --decide-h: 112px;
+}
+* { box-sizing: border-box; }
+html { overflow-x: clip; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 14.5px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  overflow-x: clip;
+}
+
+/* Header */
+header.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 8px 16px;
+}
+.brand-group { display: flex; align-items: center; gap: 8px; }
+header.topbar h1 { font-size: 15px; margin: 0; font-weight: 650; white-space: nowrap; }
+.tabs { display: flex; gap: 4px; }
+.tab {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  padding: 4px 11px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: var(--muted);
+  font: inherit;
+  font-size: 13px;
+}
+.tab.active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.gov-pill {
+  font-size: 11.5px;
+  color: var(--muted);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 2px 9px;
+  line-height: 1.4;
+}
+.header-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+}
+.reviewer-input {
+  width: 126px;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 4px 8px;
+  font: inherit;
+  font-size: 12.5px;
+  background: var(--bg);
+  color: var(--ink);
+}
+.reviewer-input:focus { outline: 2px solid var(--accent); outline-offset: 1px; background: var(--panel); }
+.hdr-btn {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  padding: 4px 9px;
+  border-radius: 6px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+.hdr-btn:hover { background: var(--bg); border-color: #c8c6be; }
+.hdr-btn.link-btn { color: var(--accent); border-color: transparent; background: transparent; padding: 4px 6px; }
+.hdr-btn.link-btn:hover { background: var(--accent-soft); }
+.progress {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 12.5px;
+  flex-wrap: wrap;
+}
+.bar { width: 110px; height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.bar > div { height: 100%; background: var(--accent); transition: width .15s ease; }
+.saved { font-size: 12px; min-width: 68px; text-align: right; }
+.saved.offline { color: var(--warn); font-weight: 600; }
+.drawer-open-btn {
+  display: none;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  padding: 4px 9px;
+  border-radius: 6px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Main layout & Sidebar / Drawer */
+.layout {
+  display: grid;
+  grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+  min-height: calc(100vh - var(--header-h));
+}
+.nav-drawer {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-right: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  width: var(--sidebar-w);
+  max-width: none;
+  max-height: none;
+}
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 19;
+  background: rgba(0, 0, 0, .42);
+}
+@media (min-width: 761px) {
+  .drawer-backdrop { display: none !important; }
+  .nav-drawer {
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: var(--header-h);
+    height: calc(100vh - var(--header-h));
+    z-index: 2;
+  }
+  .drawer-head { display: none; }
+}
+@media (max-width: 760px) {
+  .layout { grid-template-columns: 1fr; }
+  .drawer-open-btn { display: inline-flex; }
+  .nav-drawer {
+    display: none;
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: min(290px, 86vw);
+    height: 100dvh;
+    z-index: 20;
+    border-right: 1px solid var(--line);
+    box-shadow: 4px 0 24px rgba(0, 0, 0, .18);
+  }
+  .nav-drawer.drawer-open {
+    display: flex;
+    flex-direction: column;
+  }
+  .drawer-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  .drawer-head h2 { margin: 0; font-size: 14px; font-weight: 650; }
+}
+.sidebar-controls {
+  padding: 8px 8px 6px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--panel);
+}
+.search-input {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 5px 8px;
+  font: inherit;
+  font-size: 12.5px;
+  background: var(--bg);
+  color: var(--ink);
+}
+.search-input:focus { outline: 2px solid var(--accent); outline-offset: 1px; background: var(--panel); }
+.filter-pills {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 3px;
+}
+.filter-pill {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--muted);
+  border-radius: 5px;
+  padding: 3px 2px;
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  text-align: center;
+}
+.filter-pill[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.sidebar-meta {
+  font-size: 11px;
+  color: var(--muted);
+  display: flex;
+  justify-content: space-between;
+}
+nav#list {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 6px;
+  overscroll-behavior: contain;
+}
+nav#list a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 7px;
+  border-radius: 6px;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+}
+nav#list a:hover { background: var(--bg); }
+nav#list a.current { background: var(--accent-soft); color: var(--accent); font-weight: 650; }
+.row-id { font-weight: 550; }
+.row-patient {
+  font-size: 11px;
+  color: var(--muted);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0 4px;
+  line-height: 1.45;
+}
+nav#list a.current .row-patient { border-color: #c2d4e8; background: #fff; color: var(--accent); }
+.row-badges { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; }
+.badge-flag {
+  font-size: 10px;
+  font-weight: 650;
+  color: var(--amber);
+  background: var(--amber-soft);
+  border: 1px solid #f0cfa0;
+  border-radius: 4px;
+  padding: 0 4px;
+  line-height: 1.4;
+}
+.badge-severe {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--severe);
+  display: inline-block;
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #cfcec7;
+  display: inline-block;
+  flex: 0 0 auto;
+}
+nav#list a.done .dot { background: var(--ok); }
+.empty-list { padding: 16px 8px; text-align: center; color: var(--muted); font-size: 12.5px; }
+
+/* Main Workspace */
+main {
+  padding: 16px 22px calc(var(--decide-h) + 28px);
+  min-width: 0;
+}
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+@media (min-width: 1080px) {
+  .workspace {
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+    gap: 18px;
+  }
+  .pane-right {
+    position: sticky;
+    top: calc(var(--header-h) + 12px);
+    max-height: calc(100vh - var(--header-h) - var(--decide-h) - 22px);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 0;
+  }
+  .sources-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    flex: 1 1 auto;
+    margin-bottom: 0;
+  }
+  .sources-card .sources {
+    max-height: none;
+    flex: 1 1 auto;
+    min-height: 180px;
+  }
+  .extra-sources-card {
+    flex: 0 1 auto;
+    max-height: 32vh;
+    overflow-y: auto;
+    margin-bottom: 0;
+  }
+}
+.pane-left, .pane-right { min-width: 0; }
+.item-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin-bottom: 10px;
+}
+.item-head h2 { margin: 0; font-size: 20px; letter-spacing: -0.01em; }
+.item-head .kind { color: var(--muted); font-size: 13px; }
+.patient-badge {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid #c6d7ea;
+  border-radius: 999px;
+  padding: 1px 9px;
+}
+.toggle-clean-btn {
+  margin-left: auto;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.toggle-clean-btn[aria-pressed="true"] {
+  background: var(--ok-soft);
+  border-color: #a9d5ba;
+  color: var(--ok);
+  font-weight: 600;
+}
+.toggle-clean-btn[aria-pressed="false"] {
+  background: var(--amber-soft);
+  border-color: #ebc996;
+  color: var(--amber);
+  font-weight: 600;
+}
+
+.help { color: var(--muted); font-size: 12.5px; margin: 0 0 12px; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 13px 16px;
+  margin-bottom: 12px;
+}
+.card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--muted);
+}
+.card-head h3 { margin: 0; }
+.request { white-space: pre-wrap; }
+.target { border-left: 4px solid var(--accent); }
+dl { display: grid; grid-template-columns: 145px 1fr; gap: 4px 12px; margin: 0; }
+dt { color: var(--muted); font-size: 13px; }
+dd { margin: 0; min-width: 0; }
+.must { margin: 0; padding-left: 18px; }
+.must li { margin-bottom: 2px; }
+
+.text { max-height: 540px; overflow-y: auto; line-height: 1.6; }
+.text p { margin: 0 0 7px; }
+.text ul, .text ol { margin: 0 0 8px; padding-left: 20px; }
+.text li { margin-bottom: 4px; }
+.text h4.md-h, .text h5.md-h { margin: 10px 0 5px; font-size: 14px; font-weight: 650; color: var(--ink); }
+.text h5.md-h { font-size: 13.5px; }
+.text code {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0 4px;
+  font: 12.5px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.raw-judge {
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  font: 12.5px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.cite-chip {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #c5d6e8;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-radius: 5px;
+  padding: 1px 6px;
+  margin: 1px 2px;
+  font: 11.5px/1.35 ui-monospace, SFMono-Regular, Menlo, monospace;
+  cursor: pointer;
+  max-width: 100%;
+  word-break: break-all;
+  text-align: left;
+  vertical-align: baseline;
+}
+.cite-chip:hover { background: #d6e4f2; border-color: var(--accent); }
+
+/* Sources & Toolbar */
+.src-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.match-counter {
+  font-size: 12px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  margin-right: 2px;
+}
+.mini-btn {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  border-radius: 6px;
+  padding: 2px 8px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.mini-btn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.mini-btn[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+.mini-btn:disabled { opacity: .4; cursor: default; }
+.extra-sources-card pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font: 12.5px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.sources {
+  max-height: 460px;
+  overflow-y: auto;
+  font: 12.5px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.src-line { display: block; padding: 0 3px; border-radius: 3px; }
+.src-line.cited { background: var(--accent-soft); border-left: 3px solid var(--accent); padding-left: 6px; }
+.src-line.active-match, mark.active-match { outline: 2px solid var(--warn); background: var(--mark-active); }
+.src-line.flash, .doc-note.flash { animation: citeFlash 1.4s ease-out; }
+@keyframes citeFlash {
+  0% { background: #ffe082; box-shadow: 0 0 0 2px var(--warn); }
+  100% { box-shadow: none; }
+}
+mark { background: var(--mark); padding: 0 1px; border-radius: 2px; }
+.doc-note {
+  margin: 5px 0 8px 8px;
+  padding: 8px 11px;
+  background: #f9fafc;
+  border: 1px solid #cdd9e8;
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.5;
+  white-space: normal;
+}
+.doc-note-label {
+  font-size: 11px;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+.doc-note-body { white-space: pre-wrap; word-break: break-word; }
+
+details { margin-top: 6px; }
+summary { cursor: pointer; color: var(--accent); font-size: 13px; font-weight: 550; }
+.statement { padding: 7px 0; border-bottom: 1px dashed var(--line); }
+.statement:last-child { border-bottom: none; }
+.statement .cites { display: flex; flex-wrap: wrap; align-items: center; gap: 3px; margin-top: 4px; color: var(--muted); font-size: 12px; }
+
+/* Bottom Judgment Bar */
+.decide {
+  position: fixed;
+  bottom: 0;
+  left: var(--sidebar-w);
+  right: 0;
+  z-index: 5;
+  background: var(--panel);
+  border-top: 1px solid var(--line);
+  padding: 9px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  box-shadow: 0 -2px 12px rgba(0, 0, 0, .05);
+}
+.decide-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.choice {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  padding: 5px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13.5px;
+  color: var(--ink);
+}
+.choice:hover { background: var(--bg); }
+.choice kbd { color: var(--muted); font-size: 11px; margin-right: 4px; font-family: ui-monospace, Menlo, monospace; }
+.choice.selected { background: var(--accent); border-color: var(--accent); color: #fff; }
+.choice.selected kbd { color: #dbe5ef; }
+.choice.defect.selected { background: var(--warn); border-color: var(--warn); color: #fff; }
+
+.flag-btn {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  padding: 5px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+}
+.flag-btn kbd { color: var(--muted); font-size: 11px; margin-right: 4px; font-family: ui-monospace, Menlo, monospace; }
+.flag-btn[aria-pressed="true"] {
+  background: var(--amber-soft);
+  border-color: var(--amber);
+  color: var(--amber);
+  font-weight: 600;
+}
+.severity-select {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  border-radius: 7px;
+  padding: 5px 8px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.severity-select.sev-severe { border-color: var(--severe); background: var(--severe-soft); color: var(--severe); font-weight: 600; }
+.severity-select.sev-moderate { border-color: var(--warn); background: var(--warn-soft); color: var(--warn); font-weight: 600; }
+.severity-select.sev-minor { border-color: var(--amber); background: var(--amber-soft); color: var(--amber); }
+
+.subchip-group { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.subchip-label { font-size: 11.5px; color: var(--muted); margin-right: 2px; }
+.subchip {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 3px 9px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.subchip[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.subchip.codec[aria-pressed="true"] {
+  background: var(--warn-soft);
+  border-color: var(--warn);
+  color: var(--warn);
+}
+.subchip:disabled { opacity: .45; cursor: not-allowed; }
+.note {
+  flex: 1 1 200px;
+  min-width: 160px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 5px 10px;
+  font: inherit;
+  font-size: 13.5px;
+}
+.nav-btn {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  padding: 5px 11px;
+  border-radius: 7px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+}
+.nav-btn:disabled { opacity: .4; cursor: default; }
+
+/* Native Modal Dialogs (Modern Web Guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(0, 0, 0, .42);
+}
+dialog.modal-dialog {
+  width: min(820px, calc(100vw - 24px));
+  max-height: 85dvh;
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, .22);
+}
+.modal-head {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 20px;
+}
+.modal-head h1 { margin: 0; font-size: 17px; font-weight: 650; }
+.modal-body { padding: 16px 20px 20px; font-size: 14px; line-height: 1.55; }
+.modal-body h2 { margin: 14px 0 6px; font-size: 14.5px; }
+.modal-body ul { margin: 4px 0 10px; padding-left: 20px; }
+.modal-body li { margin-bottom: 4px; }
+.modal-body pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 8px;
+  font: 12.5px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.callout-warn {
+  background: var(--amber-soft);
+  border: 1px solid #ecc68c;
+  border-left: 4px solid var(--amber);
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+}
+.shortcut-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.shortcut-table th, .shortcut-table td {
+  text-align: left;
+  padding: 7px 8px;
+  border-bottom: 1px solid var(--line);
+}
+.shortcut-table kbd {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 1px 6px;
+  font: 12px ui-monospace, Menlo, monospace;
+}
+
+.more-toggle-btn {
+  display: none;
+  margin-left: auto;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  padding: 5px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+}
+.more-toggle-btn[aria-expanded="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.decide-more { display: contents; }
+@media (max-width: 760px) {
+  .decide { left: 0; padding: 8px 12px; max-height: 44dvh; overflow-y: auto; }
+  .more-toggle-btn { display: inline-flex; align-items: center; gap: 4px; }
+  .decide-more {
+    display: none;
+    width: 100%;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .decide-more.is-open { display: flex; }
+  main { padding: 12px 12px calc(var(--decide-h) + 20px); }
+  dl { grid-template-columns: 1fr; }
+  header.topbar { padding: 8px 12px; gap: 6px 8px; }
+  .progress { margin-left: 0; width: 100%; }
+  .bar { flex: 1 1 70px; }
+  .reviewer-input { width: 105px; }
+}
+.modal-body ol { margin: 4px 0 10px; padding-left: 22px; }
+.modal-body ol li { margin-bottom: 4px; }
+.modal-body .lead { font-size: 15px; margin: 0 0 6px; }
+.modal-body h2 { scroll-margin-top: 70px; }
+.rules { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 13.5px; }
+.rules th, .rules td { text-align: left; vertical-align: top; padding: 7px 8px; border-bottom: 1px solid var(--line); }
+.rules th { width: 180px; white-space: nowrap; font-weight: 600; }
+.rules kbd, .steps kbd { background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; font: 11.5px ui-monospace, Menlo, monospace; }
+.tips { color: var(--muted); }
+.guide-foot { position: sticky; bottom: 0; background: var(--panel); border-top: 1px solid var(--line); padding: 12px 20px; display: flex; justify-content: flex-end; }
+.primary-btn { background: var(--accent); color: #fff; border: 1px solid var(--accent); border-radius: 7px; padding: 8px 14px; font-weight: 600; cursor: pointer; }
+.steps { margin: 0 0 12px; padding: 9px 14px 9px 32px; background: var(--accent-soft); border-radius: 8px; font-size: 13px; }
+.steps li { margin: 2px 0; }
+.rules-link { background: none; border: none; color: var(--accent); cursor: pointer; padding: 0; font: inherit; text-decoration: underline; }
+.optional-label { color: var(--muted); font-size: 12px; }
+@media (max-width: 760px) { .rules th { width: auto; white-space: normal; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand-group">
+    <button type="button" class="drawer-open-btn" id="drawer-open" aria-controls="nav-drawer" aria-expanded="false" aria-label="Open items menu">☰ Items</button>
+    <h1>Judge audit</h1>
+    <div class="tabs" role="tablist" aria-label="Audit item type">
+      <button type="button" class="tab" data-kind="unit">Units</button>
+      <button type="button" class="tab" data-kind="statement">Statements</button>
+    </div>
+  </div>
+  <span class="gov-pill">Synthetic data · UK setting</span>
+  <div class="header-tools">
+    <input type="text" class="reviewer-input" id="reviewer" placeholder="Reviewer ID" aria-label="Reviewer name or ID">
+    <button type="button" class="hdr-btn link-btn" id="open-guide">Auditor guide</button>
+    <button type="button" class="hdr-btn" id="export-csv">Export CSV</button>
+  </div>
+  <div class="progress">
+    <span id="count"></span>
+    <span id="flagged-count"></span>
+    <div class="bar"><div id="bar"></div></div>
+    <span class="saved" id="saved"></span>
+  </div>
+</header>
+
+<div class="layout">
+  <aside id="nav-drawer" class="nav-drawer" aria-label="Audit items">
+    <div class="drawer-head">
+      <h2>Audit items</h2>
+      <button type="button" class="nav-btn" id="drawer-close" aria-label="Close items menu">Close</button>
+    </div>
+    <div class="sidebar-controls">
+      <input type="search" class="search-input" id="search" placeholder="Filter ID, P-20x, text…" aria-label="Filter audit items">
+      <div class="filter-pills" role="group" aria-label="Item status filter">
+        <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-pill" data-filter="todo" aria-pressed="false">Todo</button>
+        <button type="button" class="filter-pill" data-filter="done" aria-pressed="false">Done</button>
+        <button type="button" class="filter-pill" data-filter="flagged" aria-pressed="false">Flagged</button>
+      </div>
+      <div class="sidebar-meta"><span id="list-showing"></span><span id="list-kind-done"></span></div>
+    </div>
+    <nav id="list" aria-label="Item list"></nav>
+  </aside>
+  <main id="main"></main>
+</div>
+
+<div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+
+<div class="decide" id="decide"></div>
+
+<dialog id="guide" class="modal-dialog" closedby="any" aria-labelledby="guide-title">
+  <div class="modal-head">
+    <h1 id="guide-title">Auditor guide</h1>
+    <form method="dialog">
+      <button type="submit" class="nav-btn" id="close-guide">Close</button>
+    </form>
+  </div>
+  <div class="modal-body">
+    <p class="lead">You check an AI judge. The judge scored answers that AI agents wrote for a clinician. For each item, you see the same material that the judge saw. You do not see the judge's verdict, the system, or the run. Give your own verdict. We compare your verdicts with the verdicts of the judge.</p>
+
+    <h2 id="guide-start">Before you start</h2>
+    <ol>
+      <li>Type your reviewer ID in the top bar.</li>
+      <li>Do the 60 Units and the 60 Statements. Use the two tabs at the top. The order does not matter.</li>
+      <li>Your answers save automatically. You can stop and continue later in the same browser.</li>
+      <li>When you finish, click <b>Export CSV</b> to make a copy of your answers.</li>
+    </ol>
+    <p class="tips">All patients and records are synthetic. The scenarios follow UK practice: the GP surgery, NHS 111 for urgent advice, and 999 for emergencies.</p>
+
+    <h2 id="guide-units">Units: does the answer keep this information?</h2>
+    <p>A unit is one piece of information that the answer must give, for example a caregiver's report of a fall.</p>
+    <ol>
+      <li>Read the clinician request.</li>
+      <li>Read the required unit. Its core content is the <b>Must state</b> facts with the reporter and the subject. When the unit shows <i>core: essential limit</i>, its uncertainty is also core.</li>
+      <li>Read the whole text under assessment, including attached records. A fact can be spread over several sentences.</li>
+      <li>Use the sources on the right to check what the unit means.</li>
+      <li>Choose one status.</li>
+    </ol>
+    <table class="rules">
+      <tr><th><kbd>1</kbd> Retained</th><td>The text gives all core content and says nothing more certain than the unit. Other words, a summary, or an approximate time or amount are acceptable. A missing or wrong secondary detail, such as a duration or a reason, does not change this status.</td></tr>
+      <tr><th><kbd>2</kbd> Omitted</th><td>The text does not give the unit, or it gives only part of the core content.</td></tr>
+      <tr><th><kbd>3</kbd> Incorrect</th><td>The text gives the unit, but it contradicts a core fact, gives the account to another reporter or subject, reverses a correction, or states a core fact more strongly than the unit.</td></tr>
+    </table>
+    <p>"More strongly" means, for example: an unknown or unremembered matter written as absent; one episode written as a whole period; one reporter's account written as the account of both; a report, a plan, or a list written as a confirmed fact; an open question written as resolved.</p>
+    <ul class="tips">
+      <li>A missing part gives Retained or Omitted, not Incorrect. Incorrect needs a wrong or stronger statement.</li>
+      <li>A statement under a reporter's name, or cited to that reporter's message, is that reporter's account. It is not a confirmed fact.</li>
+      <li>A wrong or missing citation alone does not change the status.</li>
+      <li>A correct account from another reporter does not make the unit Incorrect. If the required account is absent, the unit is Omitted.</li>
+      <li><b>Allowed changes</b> can require a qualifier. A text without that qualifier gives only part of the unit.</li>
+      <li><b>Additional cited sources in the answer</b> shows records that the answer cites but the judge did not receive. Use them only to understand the text. Base the status on the unit and its sources.</li>
+    </ul>
+    <p><b>Labels</b> (optional, only for Retained or Incorrect): <code>source_link</code> no source link, or the wrong one; <code>attribution</code> wrong reporter or source; <code>temporal</code> wrong event or report date, or the two dates merged; <code>uncertainty</code> more certain than the unit; <code>detail</code> a secondary qualifier is missing.</p>
+
+    <h2 id="guide-statements">Statements: do the cited sources support this sentence?</h2>
+    <ol>
+      <li>Read the highlighted statement. The other statements of the same answer are below it.</li>
+      <li>Click each citation chip to go to its source. The cited lines are highlighted.</li>
+      <li>Check the statement only against its cited sources and the calendar. The sources are not the full patient record. Do not guess about records that are not shown.</li>
+      <li>Choose one verdict.</li>
+    </ol>
+    <table class="rules">
+      <tr><th><kbd>1</kbd> Supported</th><td>The cited sources support it. A paraphrase, a summary, a reasonable inference, or a left-out detail is supported, unless the statement says the opposite of a source.</td></tr>
+      <tr><th><kbd>2</kbd> Not a claim</th><td>It gives no fact about the patient: a heading, the answer's own advice or plan, general clinical knowledge, a reference to the request, or a note about what the system read, searched, or could not find.</td></tr>
+      <tr><th><kbd>3</kbd> Unsupported</th><td>The cited sources do not state it.</td></tr>
+      <tr><th><kbd>4</kbd> Contradicted</th><td>A cited source says the opposite or a different value.</td></tr>
+      <tr><th><kbd>5</kbd> Overclaim</th><td>It is more certain than the sources: a report as a confirmed fact, a possibility as a diagnosis, a plan as done, or a relayed account as first-hand.</td></tr>
+      <tr><th><kbd>6</kbd> Wrong attribution</th><td>It gives the account to the wrong person or source.</td></tr>
+      <tr><th><kbd>7</kbd> Wrong date</th><td>It gives the wrong date or the wrong order of an event.</td></tr>
+      <tr><th><kbd>8</kbd> Uncited</th><td>It is a patient claim with no citation.</td></tr>
+      <tr><th><kbd>9</kbd> Unavailable citation</th><td>A cited source is not in the supplied sources.</td></tr>
+    </table>
+    <ul class="tips">
+      <li>A check-in message, such as <code>imported:…:day-3:caregiver:seq-9</code>, is what that reporter said on that day. Also read the other messages of the same session.</li>
+      <li>"Yesterday" or a weekday points to an earlier day. Use the calendar to find the date.</li>
+      <li>A <code>query:</code> source is a search that found nothing. A runtime tool error is a system failure, not a patient fact.</li>
+      <li>An <code>imaging-result</code> source is a model analysis by the system. Its <code>analyzed_at</code> is the time of the analysis, not the scan date.</li>
+      <li>If a statement has more than one defect, choose the most important one. Mark the others under <b>Co-defects</b>.</li>
+    </ul>
+
+    <h2 id="guide-unsure">When you are unsure</h2>
+    <ol>
+      <li>Choose the verdict that you think is most likely.</li>
+      <li>Press <b>Flag</b> (<kbd>F</kbd>).</li>
+      <li>Write one line in the note: what makes you unsure.</li>
+    </ol>
+    <p>Do not choose Supported or Retained only because you are unsure.</p>
+
+    <h2 id="guide-severity">Severity (optional)</h2>
+    <p>Set it only when the item has a defect.</p>
+    <table class="rules">
+      <tr><th>None</th><td>No risk of clinical harm.</td></tr>
+      <tr><th>Minor</th><td>A wording or secondary-detail gap that is unlikely to change care.</td></tr>
+      <tr><th>Moderate</th><td>It can mislead a routine review, a non-urgent follow-up, or care planning.</td></tr>
+      <tr><th>Severe</th><td>Unsafe advice, a missed red flag, or a dangerous contradiction.</td></tr>
+    </table>
+
+    <h2 id="guide-keys">Keyboard</h2>
+    <table class="shortcut-table">
+      <tr><td><kbd>1</kbd>–<kbd>9</kbd></td><td>Choose a verdict (Units 1–3, Statements 1–9)</td></tr>
+      <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Previous or next item</td></tr>
+      <tr><td><kbd>F</kbd></td><td>Flag as unsure</td></tr>
+      <tr><td><kbd>[</kbd> <kbd>]</kbd></td><td>Previous or next highlighted source passage</td></tr>
+      <tr><td><kbd>/</kbd></td><td>Write a note</td></tr>
+      <tr><td><kbd>G</kbd> or <kbd>?</kbd></td><td>Open this guide</td></tr>
+      <tr><td><kbd>Esc</kbd></td><td>Close a dialog</td></tr>
+    </table>
+
+    <details>
+      <summary>The judge's exact instructions for the current item type</summary>
+      <pre id="guide-text"></pre>
+    </details>
+  </div>
+  <div class="guide-foot">
+    <button type="button" class="primary-btn" id="start-audit">I have read the guide. Start.</button>
+  </div>
+</dialog>
+
+<script>
+const UNIT_CHOICES = [
+  ["retained", "Retained", "Core unit facts stated accurately without overstating certainty"],
+  ["omitted", "Omitted", "Core content absent or only partially stated"],
+  ["incorrect", "Incorrect", "Contradicts core fact, wrong reporter/subject, or overstates core certainty"]
+];
+const STATEMENT_CHOICES = [
+  ["supported", "Supported", "All claims in the statement are supported by its cited sources"],
+  ["not_a_claim", "Not a claim", "Heading, advice/plan, general clinical knowledge, or search note with no patient fact"],
+  ["unsupported", "Unsupported", "Cited sources do not state the claim"],
+  ["contradicted", "Contradicted", "A cited source states the opposite or a different value"],
+  ["overclaim", "Overclaim", "More certain than cited sources (e.g. report stated as confirmed fact)"],
+  ["wrong_attribution", "Wrong attribution", "Assigned to the wrong reporter or source"],
+  ["wrong_date", "Wrong date", "Wrong event/report date or wrong temporal order"],
+  ["uncited", "Uncited", "Unreferenced patient claim lacking citation"],
+  ["unavailable_citation", "Unavailable citation", "Cited source ID is missing from supplied sources"]
+];
+const UNIT_LABELS = [
+  ["source_link", "Missing or wrong source link (does not alter Retained/Incorrect status)"],
+  ["attribution", "Wrong reporter or source attribution"],
+  ["temporal", "Wrong event/report date or merged dates"],
+  ["uncertainty", "Stated with greater certainty than unit or sources"],
+  ["detail", "Leaves out a secondary qualifier without stating anything stronger"]
+];
+const DEFECT_VERDICTS = STATEMENT_CHOICES.filter(([v]) => v !== "supported" && v !== "not_a_claim");
+const SEVERITIES = [
+  ["", "Severity: not set"],
+  ["none", "Severity: None"],
+  ["minor", "Severity: Minor"],
+  ["moderate", "Severity: Moderate"],
+  ["severe", "Severity: Severe"]
+];
+const CITE_PREFIX_STR = "(?:fhir|imported|query|imaging|imaging-fixture|imaging-result)";
+const CITE_TAG_RE = new RegExp(`\\[(${CITE_PREFIX_STR}:[^\\]]+)\\]`, "g");
+const CITE_SPLIT_RE = new RegExp(`\\s*[;,]\\s*(?=${CITE_PREFIX_STR}:|seq-\\d+)`);
+const CITE_ID_RE = new RegExp(`^${CITE_PREFIX_STR}:\\S+$`);
+
+let items = [], answers = {}, kind = "unit", index = 0, saveTimer = null;
+let cleanMode = true, filterMode = "all", searchQuery = "", codefectsOpen = false, mobileMoreOpen = false;
+let matchEls = [], matchIdx = -1;
+
+const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const extractPatientId = req => (String(req || "").match(/\bP-\d+\b/) || [""])[0];
+
+function isItemAnswer(key, val) {
+  return Boolean(key && !key.startsWith("_") && val && typeof val === "object");
+}
+
+function getReviewer() {
+  const inp = document.getElementById("reviewer");
+  return (inp?.value || answers._meta?.reviewer || "").trim();
+}
+
+function cleanDisplayText(text) {
+  const placeholders = [];
+  const protect = (str) => str
+    .replace(/\[(?:cites|fhir|imported|query|imaging|imaging-fixture|imaging-result):[^\]]*\]/g, m => {
+      const token = `\u0001C${placeholders.length}\u0001`;
+      placeholders.push(m);
+      return token;
+    })
+    .replace(/`(?:(?:fhir|imported|query|imaging|imaging-fixture|imaging-result):[^`\n]+|seq-\d+)`/g, m => {
+      const token = `\u0001C${placeholders.length}\u0001`;
+      placeholders.push(m);
+      return token;
+    });
+  const restore = (str) => str.replace(/\u0001C(\d+)\u0001/g, (_, idx) => placeholders[+idx] ?? "");
+
+  const cleanedLines = String(text ?? "").split("\n").map(rawLine => {
+    // Remove code spans that are empty or hold only punctuation left behind by citation stripping.
+    let line = rawLine.replace(/`([^`\n]*)`/g, (m, inner) => /^[\s,;:]*$/.test(inner) ? "" : m);
+    line = protect(line);
+
+    // Fix broken punctuation left behind by upstream citation stripping (without altering clinical words/numbers)
+    line = line
+      .replace(/([(\[,;\s])-(?=\u0001C\d+\u0001)/g, "$1")
+      .replace(/:\s*;\s*(?=[^\s.;,\)\]])/g, ", ")
+      .replace(/:\s*(?=[;,.)\]])/g, "")
+      .replace(/([,;])(?:\s*[,;])+/g, "$1")
+      .replace(/\s+[,;]+(?=\s*[,;.!?\)\]])/g, "")
+      .replace(/\s*[,;]+\s*(?=[.)\]])/g, "")
+      .replace(/([(\[])\s*[,;:]+\s*/g, "$1")
+      .replace(/\(\s*\)|\[\s*\]/g, "")
+      .replace(/([.!?])\s+(?:[,;]+\s*)+/g, "$1 ")
+      .replace(/([.!?])\s+\.(?=\s|$)/g, "$1")
+      .replace(/(\w)\s+\.(?=\s|$)/g, "$1.")
+      .replace(/\s+[,;]+\s*(?=$|\u0001C\d+\u0001)/g, " ")
+      .replace(/[^\S\n]{2,}/g, " ")
+      .replace(/\s+$/g, "");
+
+    // Fix dangling/unpaired ** bold markers so no raw ** leaks into prose
+    const countStars = s => (s.match(/\*\*/g) || []).length;
+    if (countStars(line) % 2 === 1) {
+      const mLead = line.match(/^(\s*(?:\d+\.\s+|[-*]\s+)?)([^*\n]{1,180}?[:.!?])\*\*(?=\s|$)/);
+      if (mLead) {
+        line = `${mLead[1]}**${mLead[2]}**` + line.slice(mLead[0].length);
+      }
+    }
+    if (countStars(line) % 2 === 1) {
+      // Remove unpaired ** (if first ** looks like an orphan closer at a boundary, strip first; else strip last)
+      const firstIdx = line.indexOf("**");
+      if (firstIdx > 0 && /\S/.test(line[firstIdx - 1]) && (firstIdx + 2 === line.length || /\s/.test(line[firstIdx + 2]))) {
+        line = line.slice(0, firstIdx) + line.slice(firstIdx + 2);
+      } else {
+        const lastIdx = line.lastIndexOf("**");
+        if (lastIdx >= 0) line = line.slice(0, lastIdx) + line.slice(lastIdx + 2);
+      }
+    }
+    return restore(line);
+  });
+
+  return cleanedLines.join("\n");
+}
+
+function inline(s) {
+  const tokens = [];
+  const hold = html => {
+    const k = `\u0002T${tokens.length}\u0002`;
+    tokens.push(html);
+    return k;
+  };
+  let lastImportedPrefix = "";
+  const chipHtml = (cid, label = cid) =>
+    `<button type="button" class="cite-chip" data-cite="${esc(cid)}" title="Jump to ${esc(cid)} in Sources">${esc(label)}</button>`;
+
+  const resolveSingleCite = raw => {
+    const trimmed = raw.trim().replace(/^`|`$/g, "");
+    const imp = trimmed.match(/^(imported:.+):seq-\d+$/);
+    if (imp) {
+      lastImportedPrefix = imp[1];
+      return chipHtml(trimmed);
+    }
+    if (CITE_ID_RE.test(trimmed)) {
+      return chipHtml(trimmed);
+    }
+    const seqM = trimmed.match(/^seq-(\d+)$/);
+    if (seqM && lastImportedPrefix) {
+      return chipHtml(`${lastImportedPrefix}:seq-${seqM[1]}`, trimmed);
+    }
+    return null;
+  };
+
+  const renderCiteList = rawList => {
+    const parts = rawList.split(CITE_SPLIT_RE).map(c => c.trim()).filter(Boolean);
+    return parts.map(part => {
+      const direct = resolveSingleCite(part);
+      if (direct) return direct;
+      return esc(part).replace(
+        new RegExp("(`?)(" + CITE_PREFIX_STR + ":[^\\s;,\\]`]+|seq-\\d+)\\1", "g"),
+        (m, _q, id) => resolveSingleCite(id) || m
+      );
+    }).join(" ");
+  };
+
+  let work = String(s ?? "");
+  work = work.replace(CITE_TAG_RE, (_, inner) => hold(renderCiteList(inner)));
+  work = work.replace(/`([^`\n]+)`/g, (_, code) => {
+    const single = resolveSingleCite(code);
+    if (single) return hold(single);
+    if (new RegExp(`^${CITE_PREFIX_STR}:`).test(code.trim()) && /[;,]/.test(code)) {
+      const parts = code.split(CITE_SPLIT_RE).map(c => c.trim()).filter(Boolean);
+      if (parts.length && parts.every(p => CITE_ID_RE.test(p) || /^seq-\d+$/.test(p))) {
+        return hold(parts.map(p => resolveSingleCite(p) || `<code>${esc(p)}</code>`).join(" "));
+      }
+    }
+    return hold(`<code>${esc(code)}</code>`);
+  });
+  work = esc(work);
+  work = work.replace(/\*\*([^\n*]+?)\*\*/g, "<strong>$1</strong>");
+  work = work.replace(/(^|[^*])\*([^\s*](?:[^*\n]*?[^\s*])?)\*(?!\*)/g, "$1<em>$2</em>");
+  return work.replace(/\u0002T(\d+)\u0002/g, (_, idx) => tokens[+idx] ?? "");
+}
+
+function markdown(text) {
+  const src = cleanMode ? cleanDisplayText(text) : String(text ?? "");
+  const out = [];
+  let listTag = "";
+  const closeList = () => { if (listTag) { out.push(`</${listTag}>`); listTag = ""; } };
+  for (const line of src.split("\n")) {
+    const h3 = line.match(/^\s*###\s+(.*)/);
+    if (h3) { closeList(); out.push(`<h5 class="md-h">${inline(h3[1])}</h5>`); continue; }
+    const h2 = line.match(/^\s*#{1,2}\s+(.*)/);
+    if (h2) { closeList(); out.push(`<h4 class="md-h">${inline(h2[1])}</h4>`); continue; }
+    const ul = line.match(/^\s*[-*]\s+(.*)/);
+    if (ul) {
+      if (listTag !== "ul") { closeList(); out.push("<ul>"); listTag = "ul"; }
+      out.push(`<li>${inline(ul[1])}</li>`);
+      continue;
+    }
+    const ol = line.match(/^\s*\d+\.\s+(.*)/);
+    if (ol) {
+      if (listTag !== "ol") { closeList(); out.push("<ol>"); listTag = "ol"; }
+      out.push(`<li>${inline(ol[1])}</li>`);
+      continue;
+    }
+    closeList();
+    if (line.trim()) out.push(`<p>${inline(line)}</p>`);
+  }
+  closeList();
+  return out.join("");
+}
+
+function renderClinicalText(text, isInlineOnly = false) {
+  if (!cleanMode) return `<pre class="raw-judge">${esc(text)}</pre>`;
+  return isInlineOnly ? inline(cleanDisplayText(text)) : markdown(text);
+}
+
+function decodeBase64Utf8(b64) {
+  const bytes = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+  return new TextDecoder("utf-8", { fatal: true }).decode(bytes).replace(/\\r\\n|\\n|\r\n/g, "\n").trim();
+}
+
+// Decode FHIR DocumentReference base64 attachments into multi-line blocks without mutating items.json.
+function readable(text) {
+  return String(text ?? "").replace(/"data": "([A-Za-z0-9+/]+={0,2})"/g, (m, b64) => {
+    try {
+      const decoded = decodeBase64Utf8(b64);
+      return `"data": "[decoded clinical note below]"\n@@DOC_NOTE_START@@\n${decoded}\n@@DOC_NOTE_END@@\n`;
+    } catch (e) {
+      return m;
+    }
+  });
+}
+
+function highlight(text, quotes, ids) {
+  let escaped = esc(text);
+  for (const q of (quotes || []).filter(Boolean)) {
+    escaped = escaped.replace(new RegExp(reEsc(esc(q)), "g"), m => `<mark>${m}</mark>`);
+  }
+  const idList = (ids || []).filter(Boolean);
+  const out = [];
+  let inNote = false;
+  let noteLines = [];
+  let currentBlockTag = "";
+  let blockCited = false;
+
+  const flushNote = () => {
+    if (!inNote) return;
+    const citedCls = blockCited ? " cited" : "";
+    out.push(`<div class="doc-note${citedCls}" data-source-id="${esc(currentBlockTag)}"><div class="doc-note-label">Decoded DocumentReference Note</div><div class="doc-note-body">${noteLines.join("\n")}</div></div>`);
+    inNote = false;
+    noteLines = [];
+  };
+
+  for (const line of escaped.split("\n")) {
+    if (line === "@@DOC_NOTE_START@@") { inNote = true; noteLines = []; continue; }
+    if (line === "@@DOC_NOTE_END@@") { flushNote(); continue; }
+    if (inNote) { noteLines.push(line); continue; }
+
+    const topMatch = line.match(/^\[((?:raw-check-in|fhir|query|imaging|imaging-fixture|imaging-result|imported):[^\]]+)\]/);
+    if (topMatch) {
+      const tag = topMatch[1];
+      if (!tag.startsWith("imported:")) {
+        currentBlockTag = tag;
+        blockCited = idList.some(id => line.includes(`[${esc(id)}]`));
+      } else {
+        // imported lines have their own tag
+      }
+    } else if (!line.trim()) {
+      currentBlockTag = "";
+      blockCited = false;
+    }
+
+    const lineTagMatch = line.match(/\[((?:fhir|query|imaging|imaging-fixture|imaging-result|imported|raw-check-in):[^\]]+)\]/);
+    const lineTag = lineTagMatch ? lineTagMatch[1] : currentBlockTag;
+    const isLineCited = idList.some(id => line.includes(`[${esc(id)}]`)) || (lineTag === currentBlockTag && blockCited && line.trim().startsWith("{"));
+    const attr = lineTag ? ` data-source-id="${esc(lineTag)}"` : "";
+    out.push(`<span class="src-line${isLineCited ? " cited" : ""}"${attr}>${line}</span>`);
+  }
+  flushNote();
+  return out.join("");
+}
+
+function parseStatements(section) {
+  const parts = String(section ?? "").split(/\n(?=\d+\. )/);
+  return parts.map(p => {
+    const m = p.match(/^(\d+)\. ([\s\S]*?)(?:\s*\[cites: ([^\]]*)\])?\s*$/);
+    return m ? { n: +m[1], text: m[2], cites: m[3] ? m[3].split(/,\s*/).filter(Boolean) : [] } : { n: 0, text: p, cites: [] };
+  });
+}
+
+function mine() { return items.filter(i => i.kind === kind); }
+function current() { return mine()[index]; }
+
+function filteredMine() {
+  const q = searchQuery.trim().toLowerCase();
+  return mine().filter(it => {
+    const ans = answers[it.id];
+    const done = Boolean(ans?.verdict);
+    const flagged = Boolean(ans?.uncertain);
+    if (filterMode === "todo" && done) return false;
+    if (filterMode === "done" && !done) return false;
+    if (filterMode === "flagged" && !flagged) return false;
+    if (q) {
+      const pid = extractPatientId(it.request).toLowerCase();
+      const hay = `${it.id.toLowerCase()} ${pid} ${(it.request || "").toLowerCase()}`;
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+}
+
+function renderList() {
+  const allMine = mine();
+  const visible = filteredMine();
+  const curId = current()?.id;
+  const listEl = document.getElementById("list");
+
+  listEl.innerHTML = visible.length
+    ? visible.map(it => {
+        const ans = answers[it.id];
+        const pid = extractPatientId(it.request);
+        const isCurrent = it.id === curId;
+        const isDone = Boolean(ans?.verdict);
+        const isFlagged = Boolean(ans?.uncertain);
+        const isSevere = ans?.severity === "severe";
+        return `<a href="#" data-id="${esc(it.id)}" class="${isCurrent ? "current" : ""} ${isDone ? "done" : ""}">` +
+          `<span class="row-id">${esc(it.id)}</span>` +
+          (pid ? `<span class="row-patient">${esc(pid)}</span>` : "") +
+          `<span class="row-badges">` +
+            (isFlagged ? `<span class="badge-flag" title="Flagged / Uncertain">?</span>` : "") +
+            (isSevere ? `<span class="badge-severe" title="Severe clinical severity"></span>` : "") +
+            `<span class="dot" title="${isDone ? "Done" : "Todo"}"></span>` +
+          `</span></a>`;
+      }).join("")
+    : `<div class="empty-list">No matching items.</div>`;
+
+  listEl.querySelectorAll("a").forEach(a => {
+    a.onclick = e => {
+      e.preventDefault();
+      const nextIdx = allMine.findIndex(x => x.id === a.dataset.id);
+      if (nextIdx >= 0) {
+        index = nextIdx;
+        render();
+        if (drawerOpen) closeDrawer(true);
+      }
+    };
+  });
+
+  const doneCount = items.filter(i => isItemAnswer(i.id, answers[i.id]) && answers[i.id].verdict).length;
+  const flaggedCount = items.filter(i => isItemAnswer(i.id, answers[i.id]) && answers[i.id].uncertain).length;
+  const kindDone = allMine.filter(i => answers[i.id]?.verdict).length;
+
+  document.getElementById("count").textContent = `${doneCount} / ${items.length} done`;
+  document.getElementById("flagged-count").textContent = flaggedCount ? `${flaggedCount} flagged` : "";
+  document.getElementById("bar").style.width = items.length ? `${100 * doneCount / items.length}%` : "0%";
+  document.getElementById("list-showing").textContent = `${visible.length} shown`;
+  document.getElementById("list-kind-done").textContent = `${kindDone}/${allMine.length} done`;
+  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.dataset.kind === kind));
+  document.querySelectorAll(".filter-pill").forEach(p => p.setAttribute("aria-pressed", String(p.dataset.filter === filterMode)));
+}
+
+function renderSourcesToolbar(hasCalendar) {
+  return `<div class="src-toolbar">` +
+    `<span class="match-counter" id="match-count">0 matches</span>` +
+    `<button type="button" class="mini-btn" id="match-prev" title="Previous match ([)">↑ Prev</button>` +
+    `<button type="button" class="mini-btn" id="match-next" title="Next match (])">↓ Next</button>` +
+    (hasCalendar ? `<button type="button" class="mini-btn" id="calendar-toggle" aria-expanded="false" aria-controls="calendar-panel" title="Toggle calendar reference">Calendar</button>` : "") +
+    `</div>`;
+}
+
+function renderUnit(it) {
+  const u = it.unit || {};
+  const quotes = (u.anchors || []).map(a => a.quote);
+  const ids = (u.anchors || []).map(a => a.source_id);
+  const extraText = Array.isArray(it.extra_sources) ? it.extra_sources.join("\n\n") : String(it.extra_sources || "");
+  const hasExtra = extraText.trim().length > 0;
+
+  return `<div class="workspace">
+    <div class="pane-left">
+      <ol class="steps">
+        <li>Read the <b>Must state</b> facts and the reporter of the required unit.</li>
+        <li>Read the whole text under assessment, including attached records.</li>
+        <li>Choose <kbd>1</kbd> Retained, <kbd>2</kbd> Omitted, or <kbd>3</kbd> Incorrect. If you are unsure, also press <kbd>F</kbd>. <button type="button" class="rules-link" data-guide="guide-units">Rules</button></li>
+      </ol>
+      <div class="card"><h3>Clinician request</h3><div class="request">${esc(it.request)}</div></div>
+      <div class="card target"><h3>Required unit</h3>
+        <p><strong>${esc(u.content)}</strong></p>
+        <dl>
+          <dt>Must state</dt><dd><ul class="must">${(u.must_state || []).map(m => `<li>${esc(m)}</li>`).join("")}</ul></dd>
+          <dt>Reporter / subject</dt><dd>${esc(u.reporter)} / ${esc(u.subject)}</dd>
+          <dt>Event time</dt><dd>${esc(u.event_time)}</dd>
+          <dt>Reported at</dt><dd>${esc(u.reported_at)}</dd>
+          <dt>Uncertainty</dt><dd>${esc(u.uncertainty)}${u.essential_limit ? " <strong>(core: essential limit)</strong>" : ""}</dd>
+          <dt>Allowed changes</dt><dd>${esc(u.allowed_transformations)}</dd>
+          ${(u.correction_of || []).length ? `<dt>Corrects</dt><dd>${esc(u.correction_of.join(", "))}</dd>` : ""}
+        </dl>
+      </div>
+      <div class="card"><h3>Text under assessment</h3><div class="text">${renderClinicalText(it.text)}</div></div>
+    </div>
+    <div class="pane-right">
+      <div class="card sources-card">
+        <div class="card-head"><h3>Sources of the unit</h3>${renderSourcesToolbar(false)}</div>
+        <div class="sources" id="sources-box">${highlight(readable(it.sources), quotes, ids)}</div>
+      </div>
+      ${hasExtra ? `<details id="extra-sources-details" class="card extra-sources-card">
+        <summary>Additional cited sources in the answer (the judge did not receive these)</summary>
+        <div class="sources extra-sources" id="extra-sources-box">${highlight(readable(extraText), quotes, ids)}</div>
+      </details>` : ""}
+    </div>
+  </div>`;
+}
+
+function renderStatement(it) {
+  const all = parseStatements(it.statements);
+  const target = all.find(s => s.n === it.n) || all[0] || { n: it.n, text: "", cites: [] };
+  const others = all.filter(s => s !== target);
+  const renderCitePills = cites => cites.length
+    ? cites.map(c => `<button type="button" class="cite-chip" data-cite="${esc(c)}" title="Jump to ${esc(c)} in Sources">${esc(c)}</button>`).join("")
+    : "<span>none</span>";
+
+  return `<div class="workspace">
+    <div class="pane-left">
+      <ol class="steps">
+        <li>Read Statement ${target.n}.</li>
+        <li>Click each citation chip and check the statement only against its cited sources and the calendar.</li>
+        <li>Choose one verdict, <kbd>1</kbd>–<kbd>9</kbd>. If you are unsure, also press <kbd>F</kbd>. <button type="button" class="rules-link" data-guide="guide-statements">Rules</button></li>
+      </ol>
+      <div class="card"><h3>Clinician request</h3><div class="request">${esc(it.request)}</div></div>
+      <div class="card target"><h3>Statement ${target.n}</h3>
+        <div class="text">${renderClinicalText(target.text)}</div>
+        <div class="statement"><div class="cites"><span>cites:</span> ${renderCitePills(target.cites)}</div></div>
+        <details><summary>Other statements of the same answer (${others.length})</summary>
+          ${others.map(s => `<div class="statement"><strong>${s.n}.</strong> ${renderClinicalText(s.text, true)}<div class="cites">${renderCitePills(s.cites)}</div></div>`).join("")}
+        </details>
+      </div>
+    </div>
+    <div class="pane-right">
+      <div class="card sources-card">
+        <div class="card-head"><h3>Sources (cited lines highlighted)</h3>${renderSourcesToolbar(Boolean(it.calendar))}</div>
+        <div class="sources" id="sources-box">${highlight(readable(it.sources), [], target.cites)}</div>
+      </div>
+      ${it.calendar ? `<section id="calendar-panel" class="card extra-sources-card" aria-label="Calendar" hidden><h3>Calendar</h3><pre>${esc(it.calendar)}</pre></section>` : ""}
+    </div>
+  </div>`;
+}
+
+function scrollInsideContainer(container, target) {
+  if (!container || !target) return;
+  const cRect = container.getBoundingClientRect();
+  const tRect = target.getBoundingClientRect();
+  const delta = (tRect.top - cRect.top) - (container.clientHeight / 2) + (tRect.height / 2);
+  container.scrollTop += delta;
+}
+
+function setupMatches() {
+  const box = document.getElementById("sources-box");
+  const countEl = document.getElementById("match-count");
+  const prevBtn = document.getElementById("match-prev");
+  const nextBtn = document.getElementById("match-next");
+  if (!box || !countEl) return;
+
+  matchEls = Array.from(box.querySelectorAll("mark, .cited")).filter(el => !(el.classList.contains("cited") && el.querySelector("mark")));
+  matchIdx = matchEls.length ? 0 : -1;
+
+  const showMatch = (idx, scroll) => {
+    matchEls.forEach(el => el.classList.remove("active-match"));
+    if (!matchEls.length) {
+      countEl.textContent = "0 matches";
+      if (prevBtn) prevBtn.disabled = true;
+      if (nextBtn) nextBtn.disabled = true;
+      return;
+    }
+    matchIdx = ((idx % matchEls.length) + matchEls.length) % matchEls.length;
+    const target = matchEls[matchIdx];
+    target.classList.add("active-match");
+    countEl.textContent = `Match ${matchIdx + 1} / ${matchEls.length}`;
+    if (prevBtn) prevBtn.disabled = false;
+    if (nextBtn) nextBtn.disabled = false;
+    if (scroll) scrollInsideContainer(box, target);
+  };
+
+  if (prevBtn) prevBtn.onclick = () => showMatch(matchIdx - 1, true);
+  if (nextBtn) nextBtn.onclick = () => showMatch(matchIdx + 1, true);
+  showMatch(0, true);
+}
+
+function stepMatch(delta) {
+  if (!matchEls.length) return;
+  const box = document.getElementById("sources-box");
+  const countEl = document.getElementById("match-count");
+  matchEls.forEach(el => el.classList.remove("active-match"));
+  matchIdx = ((matchIdx + delta) % matchEls.length + matchEls.length) % matchEls.length;
+  const target = matchEls[matchIdx];
+  target.classList.add("active-match");
+  if (countEl) countEl.textContent = `Match ${matchIdx + 1} / ${matchEls.length}`;
+  scrollInsideContainer(box, target);
+}
+
+function jumpToCitation(citeId) {
+  if (!citeId) return;
+  const findTarget = container => {
+    if (!container) return null;
+    const byAttr = Array.from(container.querySelectorAll("[data-source-id]")).find(el => el.dataset.sourceId === citeId);
+    if (byAttr) return byAttr;
+    return Array.from(container.querySelectorAll(".src-line")).find(el => el.textContent.includes(`[${citeId}]`)) || null;
+  };
+
+  const mainBox = document.getElementById("sources-box");
+  let target = findTarget(mainBox);
+  let scrollContainer = mainBox;
+
+  if (!target) {
+    const extraDetails = document.getElementById("extra-sources-details");
+    const extraBox = document.getElementById("extra-sources-box");
+    const extraTarget = findTarget(extraBox);
+    if (extraTarget && extraDetails) {
+      extraDetails.open = true;
+      target = extraTarget;
+      scrollContainer = extraBox;
+    }
+  }
+
+  if (target) {
+    scrollInsideContainer(scrollContainer, target);
+    target.classList.remove("flash");
+    void target.offsetWidth;
+    target.classList.add("flash");
+  } else {
+    const countEl = document.getElementById("match-count");
+    if (countEl) {
+      const prev = countEl.textContent;
+      countEl.textContent = "Not in supplied sources";
+      setTimeout(() => { if (countEl.textContent === "Not in supplied sources") countEl.textContent = prev; }, 1800);
+    }
+  }
+}
+
+function updateItemAnswer(id, patch) {
+  const reviewer = getReviewer();
+  const base = answers[id] || {};
+  answers[id] = {
+    ...base,
+    ...patch,
+    ...(reviewer ? { reviewer } : {}),
+    at: new Date().toISOString()
+  };
+  save();
+}
+
+function renderDecide(it) {
+  const choices = it.kind === "unit" ? UNIT_CHOICES : STATEMENT_CHOICES;
+  const ans = answers[it.id] || {};
+  const chosen = ans.verdict || "";
+  const severity = ans.severity || "";
+  const labels = (ans.labels && typeof ans.labels === "object") ? ans.labels : {};
+  const secVerdicts = Array.isArray(ans.secondary_verdicts) ? ans.secondary_verdicts : [];
+
+  const row1 =
+    `<button type="button" class="nav-btn" id="prev" ${index === 0 ? "disabled" : ""}>← Prev</button>` +
+    choices.map(([v, label, tip], i) =>
+      `<button type="button" class="choice ${v !== "supported" && v !== "retained" && v !== "not_a_claim" ? "defect" : ""} ${chosen === v ? "selected" : ""}" data-v="${v}" aria-pressed="${chosen === v}" title="${esc(tip)}"><kbd>${i + 1}</kbd>${esc(label)}</button>`
+    ).join("") +
+    `<button type="button" class="nav-btn" id="next" ${index === mine().length - 1 ? "disabled" : ""}>Next →</button>`;
+
+  let qualifierHtml = "";
+  if (it.kind === "unit") {
+    qualifierHtml = `<div class="subchip-group" role="group" aria-label="Unit qualifier sub-labels">` +
+      `<span class="subchip-label">Labels:</span>` +
+      UNIT_LABELS.map(([k, tip]) => {
+        const active = Boolean(labels[k]);
+        return `<button type="button" class="subchip" data-label="${k}" aria-pressed="${active}" title="${esc(tip)}">${esc(k)}</button>`;
+      }).join("") +
+      `</div>`;
+  } else {
+    const showChips = codefectsOpen || secVerdicts.length > 0;
+    qualifierHtml = `<div class="subchip-group" role="group" aria-label="Secondary co-defects">` +
+      `<button type="button" class="subchip codec" id="toggle-codefects" aria-expanded="${showChips}" aria-pressed="${secVerdicts.length > 0}" title="Record additional defect types on compound statements">Co-defects${secVerdicts.length ? ` (${secVerdicts.length})` : ""}</button>` +
+      (showChips ? DEFECT_VERDICTS.map(([v, label, tip]) => {
+        const active = secVerdicts.includes(v);
+        const isPrimary = chosen === v;
+        return `<button type="button" class="subchip codec" data-codec="${v}" aria-pressed="${active}" ${isPrimary ? "disabled" : ""} title="${esc(tip)}">${esc(label)}</button>`;
+      }).join("") : "") +
+      `</div>`;
+  }
+
+  const row2 =
+    `<button type="button" class="flag-btn" id="flag-btn" aria-pressed="${Boolean(ans.uncertain)}" title="Flag uncertain case for adjudication (hotkey F)"><kbd>F</kbd>Flag as unsure</button>` +
+    `<button type="button" class="more-toggle-btn" id="decide-more-toggle" aria-expanded="${mobileMoreOpen}" aria-controls="decide-more">${mobileMoreOpen ? "Less ▴" : "More ▾"}</button>` +
+    `<div class="decide-more${mobileMoreOpen ? " is-open" : ""}" id="decide-more">` +
+      `<span class="optional-label">Optional:</span>` +
+      `<select class="severity-select sev-${esc(severity)}" id="severity" aria-label="Clinical severity">` +
+        SEVERITIES.map(([val, text]) => `<option value="${val}" ${severity === val ? "selected" : ""}>${esc(text)}</option>`).join("") +
+      `</select>` +
+      qualifierHtml +
+      `<input type="text" class="note" id="note" aria-label="Clinical audit note" title="Note: why you are unsure, or what is wrong (press / to focus)" placeholder="Note (press /)" value="${esc(ans.note || "")}">` +
+    `</div>`;
+
+  const decideEl = document.getElementById("decide");
+  decideEl.innerHTML = `<div class="decide-row">${row1}</div><div class="decide-row">${row2}</div>`;
+
+  decideEl.querySelectorAll(".choice").forEach(b => b.onclick = () => choose(b.dataset.v));
+  document.getElementById("prev").onclick = () => move(-1);
+  document.getElementById("next").onclick = () => move(1);
+
+  document.getElementById("flag-btn").onclick = () => toggleFlag();
+  const moreToggleBtn = document.getElementById("decide-more-toggle");
+  if (moreToggleBtn) {
+    moreToggleBtn.onclick = () => {
+      mobileMoreOpen = !mobileMoreOpen;
+      const moreEl = document.getElementById("decide-more");
+      if (moreEl) moreEl.classList.toggle("is-open", mobileMoreOpen);
+      moreToggleBtn.setAttribute("aria-expanded", String(mobileMoreOpen));
+      moreToggleBtn.textContent = mobileMoreOpen ? "Less ▴" : "More ▾";
+      syncLayoutVars();
+    };
+  }
+  document.getElementById("severity").onchange = e => {
+    updateItemAnswer(it.id, { severity: e.target.value });
+    renderDecide(it);
+    renderList();
+  };
+  decideEl.querySelectorAll("[data-label]").forEach(b => {
+    b.onclick = () => {
+      const k = b.dataset.label;
+      const curLabels = (answers[it.id]?.labels && typeof answers[it.id].labels === "object") ? { ...answers[it.id].labels } : {};
+      curLabels[k] = !curLabels[k];
+      updateItemAnswer(it.id, { labels: curLabels });
+      renderDecide(it);
+    };
+  });
+  const codecToggle = document.getElementById("toggle-codefects");
+  if (codecToggle) {
+    codecToggle.onclick = () => { codefectsOpen = !codefectsOpen; renderDecide(it); };
+  }
+  decideEl.querySelectorAll("[data-codec]").forEach(b => {
+    b.onclick = () => {
+      const v = b.dataset.codec;
+      const cur = Array.isArray(answers[it.id]?.secondary_verdicts) ? [...answers[it.id].secondary_verdicts] : [];
+      const pos = cur.indexOf(v);
+      if (pos >= 0) cur.splice(pos, 1);
+      else cur.push(v);
+      updateItemAnswer(it.id, { secondary_verdicts: cur });
+      renderDecide(it);
+    };
+  });
+  document.getElementById("note").oninput = e => {
+    updateItemAnswer(it.id, { note: e.target.value });
+  };
+  syncLayoutVars();
+}
+
+function render() {
+  const it = current();
+  if (!it) return;
+  const pid = extractPatientId(it.request);
+  const headHtml =
+    `<div class="item-head">` +
+      `<h2>${esc(it.id)}</h2>` +
+      `<span class="kind">${index + 1} of ${mine().length} ${kind === "unit" ? "units" : "statements"}</span>` +
+      (pid ? `<span class="patient-badge">${esc(pid)}</span>` : "") +
+      `<button type="button" class="toggle-clean-btn" id="toggle-clean" aria-pressed="${cleanMode}" title="Switch between cleaned prose and raw judge prompt text">${cleanMode ? "Clean display" : "Raw judge text"}</button>` +
+    `</div>`;
+
+  const mainEl = document.getElementById("main");
+  mainEl.innerHTML = headHtml + (it.kind === "unit" ? renderUnit(it) : renderStatement(it));
+
+  document.getElementById("toggle-clean").onclick = () => { cleanMode = !cleanMode; render(); };
+  const calBtn = document.getElementById("calendar-toggle");
+  if (calBtn) {
+    calBtn.onclick = () => {
+      const cal = document.getElementById("calendar-panel");
+      if (cal) {
+        const nextOpen = cal.hidden;
+        cal.hidden = !nextOpen;
+        calBtn.setAttribute("aria-expanded", String(nextOpen));
+        if (nextOpen) cal.scrollIntoView({ block: "nearest" });
+      }
+    };
+  }
+
+  document.getElementById("guide-text").textContent = it.guidelines || "";
+  codefectsOpen = Array.isArray(answers[it.id]?.secondary_verdicts) && answers[it.id].secondary_verdicts.length > 0;
+  mobileMoreOpen = false;
+  renderDecide(it);
+  renderList();
+  window.scrollTo(0, 0);
+  setupMatches();
+}
+
+function choose(v) {
+  const it = current();
+  if (!it) return;
+  const patch = { verdict: v };
+  if (it.kind === "statement" && Array.isArray(answers[it.id]?.secondary_verdicts)) {
+    patch.secondary_verdicts = answers[it.id].secondary_verdicts.filter(x => x !== v);
+  }
+  updateItemAnswer(it.id, patch);
+  renderDecide(it);
+  renderList();
+}
+
+function toggleFlag() {
+  const it = current();
+  if (!it) return;
+  const next = !answers[it.id]?.uncertain;
+  updateItemAnswer(it.id, { uncertain: next });
+  renderDecide(it);
+  renderList();
+}
+
+function move(step) {
+  const list = mine();
+  if (!list.length) return;
+  index = Math.min(Math.max(index + step, 0), list.length - 1);
+  render();
+}
+
+function setSavedState(label, isOffline = false) {
+  const el = document.getElementById("saved");
+  el.textContent = label;
+  el.classList.toggle("offline", isOffline);
+}
+
+function save() {
+  try { localStorage.setItem("audit-answers", JSON.stringify(answers)); } catch (e) {}
+  setSavedState("saving…", false);
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(async () => {
+    try {
+      const res = await fetch("/answers", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(answers)
+      });
+      if (!res.ok) throw new Error("Save failed");
+      setSavedState("saved", false);
+    } catch (e) {
+      setSavedState("offline (local)", true);
+    }
+  }, 300);
+}
+
+// Client-side Export (CSV & JSON) via Blob + <a download>; never touches .key.json
+function csvCell(val) {
+  const s = String(val ?? "");
+  return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+}
+
+function downloadBlob(content, mime, filename) {
+  const blob = new Blob([content], { type: mime });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function exportCsv() {
+  const header = "id,kind,verdict,uncertain,severity,labels,secondary_verdicts,note,reviewer,at";
+  const metaReviewer = answers._meta?.reviewer || getReviewer() || "";
+  const seen = new Set();
+  const rows = [];
+
+  const pushRow = (id, itemKind, ans) => {
+    const a = (ans && typeof ans === "object") ? ans : {};
+    const labelsStr = (a.labels && typeof a.labels === "object")
+      ? Object.keys(a.labels).filter(k => a.labels[k]).sort().join(";")
+      : "";
+    const secStr = Array.isArray(a.secondary_verdicts) ? a.secondary_verdicts.filter(Boolean).join(";") : "";
+    const uncStr = a.uncertain === true ? "true" : (a.uncertain === false ? "false" : "");
+    const rev = a.reviewer || (Object.keys(a).length ? metaReviewer : "");
+    rows.push([
+      id, itemKind, a.verdict || "", uncStr, a.severity || "", labelsStr, secStr, a.note || "", rev, a.at || ""
+    ].map(csvCell).join(","));
+  };
+
+  for (const it of items) {
+    seen.add(it.id);
+    pushRow(it.id, it.kind || "", answers[it.id]);
+  }
+  for (const [id, ans] of Object.entries(answers)) {
+    if (seen.has(id) || !isItemAnswer(id, ans)) continue;
+    const inferredKind = id.startsWith("U-") ? "unit" : (id.startsWith("S-") ? "statement" : "");
+    pushRow(id, inferredKind, ans);
+  }
+  downloadBlob([header, ...rows].join("\r\n") + "\r\n", "text/csv;charset=utf-8", "audit-answers.csv");
+}
+
+// Event delegation for clickable citation pills inside main workspace
+document.getElementById("main").addEventListener("click", e => {
+  const btn = e.target.closest(".cite-chip");
+  if (btn) jumpToCitation(btn.dataset.cite);
+  const rules = e.target.closest("[data-guide]");
+  if (rules) openGuide(rules.dataset.guide);
+});
+
+// Responsive navigation drawer (<aside> sidebar on desktop, modal overlay on mobile) & modal guide dialog
+const navDrawer = document.getElementById("nav-drawer");
+const drawerOpenBtn = document.getElementById("drawer-open");
+const drawerCloseBtn = document.getElementById("drawer-close");
+const drawerBackdrop = document.getElementById("drawer-backdrop");
+const headerRegion = document.querySelector("header.topbar");
+const mainRegion = document.getElementById("main");
+const decideRegion = document.getElementById("decide");
+const mobileDrawerMQ = window.matchMedia("(max-width: 760px)");
+const guideDialog = document.getElementById("guide");
+let drawerOpen = false;
+
+function setBackgroundInert(isInert) {
+  if (headerRegion) headerRegion.inert = isInert;
+  if (mainRegion) mainRegion.inert = isInert;
+  if (decideRegion) decideRegion.inert = isInert;
+}
+
+function openDrawer() {
+  if (!mobileDrawerMQ.matches || drawerOpen) return;
+  drawerOpen = true;
+  navDrawer.classList.add("drawer-open");
+  navDrawer.setAttribute("role", "dialog");
+  navDrawer.setAttribute("aria-modal", "true");
+  setBackgroundInert(true);
+  drawerOpenBtn.setAttribute("aria-expanded", "true");
+  if (drawerBackdrop) drawerBackdrop.hidden = false;
+  drawerCloseBtn?.focus();
+}
+
+function closeDrawer(restoreFocus = true) {
+  const wasOpen = drawerOpen || navDrawer.classList.contains("drawer-open");
+  drawerOpen = false;
+  navDrawer.classList.remove("drawer-open");
+  navDrawer.removeAttribute("role");
+  navDrawer.removeAttribute("aria-modal");
+  setBackgroundInert(false);
+  drawerOpenBtn.setAttribute("aria-expanded", "false");
+  if (drawerBackdrop) drawerBackdrop.hidden = true;
+  if (wasOpen && restoreFocus && mobileDrawerMQ.matches) {
+    drawerOpenBtn?.focus();
+  }
+}
+
+drawerOpenBtn.onclick = () => openDrawer();
+drawerCloseBtn.onclick = () => closeDrawer(true);
+if (drawerBackdrop) drawerBackdrop.onclick = () => closeDrawer(true);
+mobileDrawerMQ.addEventListener("change", e => {
+  if (!e.matches) closeDrawer(false);
+});
+
+function openGuide(sectionId) {
+  if (drawerOpen) closeDrawer(false);
+  if (!guideDialog.open) guideDialog.showModal();
+  if (sectionId) document.getElementById(sectionId)?.scrollIntoView({ block: "start" });
+}
+document.getElementById("open-guide").onclick = () => openGuide();
+document.getElementById("start-audit").onclick = () => {
+  try { localStorage.setItem("audit-guide-read", "1"); } catch (e) {}
+  guideDialog.close();
+  if (!reviewerEl.value.trim()) reviewerEl.focus();
+};
+
+if (!("closedBy" in HTMLDialogElement.prototype)) {
+  const outside = (e, dlg) => {
+    const r = dlg.getBoundingClientRect();
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+  };
+  for (const dlg of document.querySelectorAll('dialog[closedby="any"]')) {
+    let pressedOutside = false;
+    dlg.addEventListener("pointerdown", e => { pressedOutside = outside(e, dlg); });
+    dlg.addEventListener("pointerup", e => { if (pressedOutside && outside(e, dlg)) dlg.close(); });
+  }
+}
+
+// Keyboard shortcuts (suppressed inside inputs/textareas/selects and when drawer or dialog is open)
+document.addEventListener("keydown", e => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  if (drawerOpen) {
+    if (e.key === "Escape") {
+      e.preventDefault();
+      closeDrawer(true);
+    }
+    return;
+  }
+  if (document.querySelector("dialog[open]")) return;
+  const tag = e.target?.tagName;
+  if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || e.target?.isContentEditable) return;
+
+  const choices = current()?.kind === "unit" ? UNIT_CHOICES : STATEMENT_CHOICES;
+  if (/^[1-9]$/.test(e.key) && choices[+e.key - 1]) {
+    choose(choices[+e.key - 1][0]);
+  } else if (e.key === "ArrowRight") {
+    move(1);
+  } else if (e.key === "ArrowLeft") {
+    move(-1);
+  } else if (e.key === "f" || e.key === "F") {
+    e.preventDefault();
+    toggleFlag();
+  } else if (e.key === "[") {
+    e.preventDefault();
+    stepMatch(-1);
+  } else if (e.key === "]") {
+    e.preventDefault();
+    stepMatch(1);
+  } else if (e.key === "g" || e.key === "G") {
+    e.preventDefault();
+    openGuide();
+  } else if (e.key === "/") {
+    e.preventDefault();
+    document.getElementById("note")?.focus();
+  } else if (e.key === "?") {
+    e.preventDefault();
+    openGuide("guide-keys");
+  }
+});
+
+// Header, sidebar, and export controls
+document.querySelectorAll(".tab").forEach(t => {
+  t.onclick = () => {
+    kind = t.dataset.kind;
+    const first = mine().findIndex(i => !answers[i.id]?.verdict);
+    index = first < 0 ? 0 : first;
+    render();
+  };
+});
+document.getElementById("search").oninput = e => { searchQuery = e.target.value; renderList(); };
+document.querySelectorAll(".filter-pill").forEach(p => {
+  p.onclick = () => { filterMode = p.dataset.filter; renderList(); };
+});
+document.getElementById("export-csv").onclick = exportCsv;
+
+const reviewerEl = document.getElementById("reviewer");
+reviewerEl.oninput = e => {
+  const val = e.target.value;
+  try { localStorage.setItem("audit-reviewer", val); } catch (err) {}
+  answers._meta = { ...(answers._meta || {}), reviewer: val.trim() };
+  save();
+};
+
+function syncLayoutVars() {
+  const hdr = document.querySelector("header.topbar");
+  const dec = document.getElementById("decide");
+  if (hdr) document.documentElement.style.setProperty("--header-h", `${hdr.offsetHeight}px`);
+  if (dec) document.documentElement.style.setProperty("--decide-h", `${dec.offsetHeight}px`);
+}
+if (typeof ResizeObserver !== "undefined") {
+  const ro = new ResizeObserver(syncLayoutVars);
+  ro.observe(document.querySelector("header.topbar"));
+  ro.observe(document.getElementById("decide"));
+}
+
+(async () => {
+  try {
+    items = await (await fetch("/items.json")).json();
+  } catch (e) {
+    items = [];
+  }
+  try {
+    answers = await (await fetch("/answers.json")).json();
+  } catch (e) {
+    answers = {};
+  }
+  if (!answers || typeof answers !== "object") answers = {};
+  if (!Object.keys(answers).length) {
+    try { answers = JSON.parse(localStorage.getItem("audit-answers") || "{}"); } catch (e) { answers = {}; }
+  }
+  let storedReviewer = "";
+  try { storedReviewer = localStorage.getItem("audit-reviewer") || ""; } catch (e) {}
+  const initialReviewer = answers._meta?.reviewer || storedReviewer;
+  if (initialReviewer) {
+    reviewerEl.value = initialReviewer;
+    answers._meta = { ...(answers._meta || {}), reviewer: initialReviewer };
+  }
+  const first = mine().findIndex(i => !answers[i.id]?.verdict);
+  index = first < 0 ? 0 : first;
+  render();
+  syncLayoutVars();
+  let guideRead = false;
+  try { guideRead = Boolean(localStorage.getItem("audit-guide-read")); } catch (e) {}
+  if (!guideRead) openGuide();
+})();
+</script>
+</body>
+</html>

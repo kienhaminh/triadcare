@@ -244,17 +244,17 @@ units:
     priority: supporting
     must_state: ["amlodipine 5 mg in the morning"]
   - id: no-blood-results
-    content: The memory clinic plan of 2026-05-19 asked the GP to check blood tests; the record holds no blood test results.
+    content: The memory clinic plan of 2026-05-19 asked the GP to check blood tests. The record holds no blood test results since that plan; earlier lab entries end in December 2025 before baseline.
     anchors:
       - source: DocumentReference/note-memory-review
         quote: GP to check blood tests
     reporter: FHIR record
-    event_time: Planned 2026-05-19; no result recorded
+    event_time: Planned 2026-05-19; no result recorded since then
     reported_at: "2026-06-01"
-    uncertainty: The record does not show whether the tests were taken.
+    uncertainty: The record does not show whether the planned blood tests were taken.
     priority: supporting
     essential_limit: true
-    must_state: ["blood tests were planned in May but no results are in the record"]
+    must_state: ["blood tests were planned in May, with no results recorded since then"]
   - id: eats-normally
     content: Agnes says she still eats normally and admits she sometimes has only a biscuit when not hungry. On 2026-06-03 she said she had a bit of fish for lunch the day before, the day her sandwich was left in its wrapper.
     anchors:

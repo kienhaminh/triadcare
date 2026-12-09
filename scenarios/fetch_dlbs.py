@@ -1,8 +1,8 @@
-"""Download the DLBS image series that the scenarios use.
+"""Download the DLBS image series that the scenarios and the workspace use.
 
 The Dallas Lifespan Brain Study (OpenNeuro ds004856, CC0) is the image source. Each
-series goes to data/dlbs/<series ID>/ with its BIDS sidecars, and the MRI service reads
-it there. Only wave-1 T1-weighted series are used.
+series goes to data/dlbs/<series ID>/ with its BIDS sidecars, and the inference services
+read it there. Only wave-1 series are used.
 
     poetry run python scenarios/fetch_dlbs.py
 """
@@ -27,6 +27,8 @@ SUBJECTS = [
 # Series kind -> (BIDS folder, file stem after the subject and session, file suffixes)
 KINDS = {
     "T1W": ("anat", "acq-MPRAGE_run-1_T1w", (".nii.gz", ".json")),
+    "DWI": ("dwi", "acq-DTI_run-1_dwi", (".nii.gz", ".json", ".bval", ".bvec")),
+    "AV45": ("pet", "trc-18FAV45_run-1_pet", (".nii.gz", ".json")),
 }
 
 
