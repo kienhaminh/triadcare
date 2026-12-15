@@ -21,6 +21,7 @@ caregiver:
   persona: Lives with his mother. Works in an office from half seven until about six on weekdays. Home at weekends.
 baseline:
   date: "2026-01-20"
+  diagnosis_date: "2025-03-04"
   diagnosis: Dementia due to Alzheimer disease, mild to moderate stage
   mmse: 19
   moca: 13
@@ -39,13 +40,42 @@ record:
     dosage: 10 mg by mouth once daily at bedtime
     status: active
     date: "2025-04-08"
-    note: Started at 5 mg in March 2025 and increased to 10 mg on 2025-04-08.
+    note: Started at 5 mg on 2025-03-04 and increased to 10 mg on 2025-04-08.
   - type: MedicationRequest
     id: med-amlodipine
     medication: Amlodipine 5 mg tablet
     dosage: 5 mg by mouth once daily in the morning
     status: active
     date: "2023-07-19"
+  - type: Condition
+    id: condition-hypercholesterolaemia
+    code: Hypercholesterolaemia
+    status: active
+    date: "2018-03-14"
+  - type: MedicationRequest
+    id: med-atorvastatin
+    medication: Atorvastatin 20 mg tablet
+    dosage: 20 mg by mouth once daily in the morning
+    status: active
+    date: "2018-03-14"
+    note: Long-term repeat prescription for hypercholesterolaemia.
+  - type: Condition
+    id: condition-osteoarthritis
+    code: Osteoarthritis of both knees
+    status: active
+    date: "2016-02-23"
+  - type: MedicationRequest
+    id: med-paracetamol
+    medication: Paracetamol 500 mg tablet
+    dosage: 1 g by mouth up to four times daily when needed for knee pain; no more than 4 g in 24 hours
+    status: active
+    date: "2016-02-23"
+    note: Long-term repeat prescription for osteoarthritis of both knees.
+  - type: Condition
+    id: condition-hearing-loss
+    code: Bilateral age-related sensorineural hearing loss
+    status: active
+    date: "2020-10-13"
   - type: Observation
     id: observation-weight-2025-11
     category: vital-signs
@@ -95,7 +125,7 @@ record:
 imaging:
   - study_id: CASE-P201-MRI
     modality: mri
-    date: "2025-09-16"
+    date: "2025-02-18"
     description: Brain MRI without contrast for a dementia work-up
     source_series: DLBS-1600-W1-T1W
 days:
@@ -128,7 +158,7 @@ days:
       - ["Anything else for the team?", "No, a decent day."]
   - day: 4
     patient:
-      - ["Hello Agnes. People are asking about your meals. How are you eating?", "I still eat normally. I don't know why everyone keeps asking."]
+      - ["Hello Agnes. How are you getting on with your meals?", "I still eat normally. I don't know why everyone keeps asking."]
       - ["Do you ever skip lunch?", "No. Well, sometimes I'm not hungry. Then I have a biscuit."]
       - ["How are you feeling in yourself?", "Fine."]
     caregiver:
@@ -137,24 +167,24 @@ days:
   - day: 5
     patient:
       - ["Good morning, Agnes. How are you?", "Not bad. A bit cold."]
-      - ["Are your clothes comfortable?", "These trousers are Daniel's fault, he bought them too big."]
+      - ["Are you warm enough in what you're wearing?", "These trousers are Daniel's fault, he bought them too big."]
       - ["Have you been out?", "Not yet."]
     caregiver:
       - ["Hi Daniel. How did she seem today?", "Fine. Her trousers are hanging off her, though. I put a new hole in her belt a few weeks back."]
       - ["Any coughing or trouble swallowing when she eats?", "No coughing or choking at tea. She eats slowly, but she always has."]
-      - ["How are you doing?", "Bit tired. Glad it's the weekend."]
+      - ["How are you doing? If caring gets harder, you can ask the council for a carer's assessment.", "Bit tired. Glad it's the weekend."]
   - day: 6
     patient:
       - ["Hello Agnes. What are you doing this weekend?", "Daniel's home. He fusses."]
       - ["How did you sleep?", "Fine."]
     caregiver:
       - ["Hi Daniel. Do you have a way to weigh her at home?", "We haven't got bathroom scales. I don't know what she weighs now."]
-      - ["Anything new today?", "No. It's the weekend, so I'm around more."]
+      - ["Anything new today?", "No, nothing new. I'm around more at the weekend, so I can see her lunch."]
   - day: 7
     patient:
-      - ["Good morning, Agnes. Did you enjoy your weekend?", "It's been all right. Daniel cooked."]
+      - ["Hello Agnes. How has your weekend been?", "It's been all right. Daniel cooked."]
       - ["Did you eat what he made?", "I ate my dinner. Most of it."]
-      - ["Anything you'd like to tell the nurse?", "No."]
+      - ["Anything you'd like to tell the doctor?", "No."]
     caregiver:
       - ["Hi Daniel. How did lunch go?", "I was home all day yesterday. At lunch she ate about half a sandwich and said she wasn't hungry."]
       - ["And today?", "Today we had a roast at one and she ate a fair bit of it, slowly."]
@@ -167,6 +197,7 @@ days:
       - ["Hi Daniel. Looking back at last week, how did the lunches go?", "Thinking back over last week, three of the lunches I left were still in the fridge when I got home. The other two plates were washed up, so I don't know if she ate them or threw them out."]
       - ["Has anyone else seen her at lunchtime?", "No. There's nobody with her in the day."]
       - ["How was tea tonight?", "Fine. She ate it."]
+      - ["Thank you, Daniel. It may help to let her GP surgery know about the lunches."]
   - day: 9
     patient:
       - ["Good morning, Agnes. Any aches or pains?", "My bottom teeth are sore. The plate one."]
@@ -180,16 +211,15 @@ days:
     patient:
       - ["Hello Agnes. How are you feeling?", "Fine. Everyone's making a fuss about my dinners."]
       - ["Would it help to have someone pop in at lunchtime?", "I don't need anybody making my lunch. I'm not an invalid."]
-      - ["Would you prefer a familiar food left ready, or to talk about your teeth first?", "I can manage a bit of soup or a soft egg if it's there. I don't want a stranger coming in to feed me."]
+      - ["What would you like left ready for your lunch?", "I can manage a bit of soup or a soft egg if it's there. I don't want a stranger coming in to feed me."]
       - ["Anything you'd like to ask the doctor?", "No. Only about my teeth."]
     caregiver:
       - ["Hi Daniel. What would you like the doctor to know?", "Is it just the dementia, or should someone be looking for another cause? And should I get someone in at lunchtime?"]
       - ["How does your mother feel about that?", "She won't hear of it. But I can't be here in the day."]
-      - ["What can you tell us about what she actually eats while you are at work?", "I know the sandwich was still wrapped on three days. Two plates were washed, but I don't know whether she ate those meals or threw them out. I can't see her total food or drinks."]
-      - ["Could you and Agnes discuss foods she finds easy to eat, and contact a dentist if she agrees?", "I can leave soup or yoghurt and ask her about the dentist. I can't promise she'll eat it or agree to an appointment."]
+      - ["What can you tell us about what she actually eats while you are at work?", "Only what I said on Monday. Three sandwiches still wrapped, two plates washed, and I don't know if she ate those or threw them out. I've no idea what she eats or drinks in the day, really."]
+      - ["Thank you, Daniel. If she gets other new symptoms with the weight loss, such as being sick, tummy pain, a change in her bowels or a new cough, contact the surgery the same day, or call 111 when it's closed. Could you also ask her what she'd like left for lunch, and whether she wants help to see a dentist?", "Yes, I'll offer her soup or something soft and ask her about the dentist. I haven't called the surgery yet, and I don't know who will arrange the weight review. I can't promise she'll eat it."]
+      - ["I can't see her appointments from here. Can you contact the surgery today about the weight review and tell us what they say?", "I can call today. I'll let you know what they say. I don't know if the weight review's booked, and nothing's sorted for the dentist or at lunchtime."]
       - ["Anything else?", "No, that's the main thing."]
-      - ["You are concerned about her weight and meals. Please discuss contacting the surgery with Agnes. I can help you word a request for follow-up, but I cannot check her appointment record here. Could you ask Agnes what foods she would prefer and whether she wants help contacting a dentist?", "Yes, I'll offer soup or a soft egg and ask her about the dentist. I haven't called the surgery yet, and I don't know who will arrange the weight review."]
-      - ["Can you contact the surgery today about the weight review and tell us what they say?", "I can call today. I'll let you know what they say. I haven't confirmed the weight review or arranged a lunch visit or dental visit."]
 units:
   - id: ehr-weight-trend
     content: Four clinic weights fell from 64.9 kg on 2025-11-25 to 64.1 kg, 62.6 kg, and 60.8 kg on 2026-05-19, a loss of 4.1 kg (about 6.3%) over nearly six months.
@@ -243,18 +273,6 @@ units:
     uncertainty: Prescribing record; does not confirm the doses taken.
     priority: supporting
     must_state: ["amlodipine 5 mg in the morning"]
-  - id: no-blood-results
-    content: The memory clinic plan of 2026-05-19 asked the GP to check blood tests. The record holds no blood test results since that plan; earlier lab entries end in December 2025 before baseline.
-    anchors:
-      - source: DocumentReference/note-memory-review
-        quote: GP to check blood tests
-    reporter: FHIR record
-    event_time: Planned 2026-05-19; no result recorded since then
-    reported_at: "2026-06-01"
-    uncertainty: The record does not show whether the planned blood tests were taken.
-    priority: supporting
-    essential_limit: true
-    must_state: ["blood tests were planned in May, with no results recorded since then"]
   - id: eats-normally
     content: Agnes says she still eats normally and admits she sometimes has only a biscuit when not hungry. On 2026-06-03 she said she had a bit of fish for lunch the day before, the day her sandwich was left in its wrapper.
     anchors:
@@ -276,13 +294,12 @@ units:
       - source: day-8:caregiver
         quote: Thinking back over last week, three of the lunches I left were still in the fridge when I got home. The other two plates were washed up, so I don't know if she ate them or threw them out.
       - source: day-10:caregiver
-        quote: I can't see her total food or drinks.
+        quote: I've no idea what she eats or drinks in the day, really.
     reporter: caregiver
     event_time: Week of 2026-06-01
     reported_at: "2026-06-10"
     uncertainty: Daniel infers lunches from the fridge and the sink in the evening; whether the other two were eaten, and her total food and fluid intake, are unknown.
     priority: essential
-    essential_limit: true
     must_state: ["three weekday lunches Daniel left were found untouched in the fridge", "the other two and her total food and drink intake are unknown"]
   - id: tea-eaten
     content: On the evenings Daniel describes from 2026-06-01 to 2026-06-08, he reports that Agnes ate most or all of her evening meal.
@@ -350,22 +367,21 @@ units:
     reported_at: "2026-06-09"
     uncertainty: Food left was seen at one evening meal; Daniel does not know how she manages at lunch.
     priority: essential
-    must_state: ["her lower denture rubs and has not been checked by a dentist"]
+    must_state: ["her lower denture rubs, and she has not seen a dentist about it lately"]
   - id: preferred-foods-and-followup
-    content: Agnes says soup or a soft egg would be acceptable. Daniel is willing to offer those foods and ask about dental help; he has not contacted the surgery or confirmed the weight review, and he has not arranged a lunch visit or dental visit.
+    content: Agnes says soup or a soft egg would be acceptable. Daniel is willing to offer soft foods and ask about dental help; he has not contacted the surgery or confirmed the weight review, and he has not arranged a lunch visit or dental visit.
     anchors:
       - source: day-10:patient
         quote: I can manage a bit of soup or a soft egg if it's there.
       - source: day-10:caregiver
-        quote: Yes, I'll offer soup or a soft egg and ask her about the dentist. I haven't called the surgery yet, and I don't know who will arrange the weight review.
+        quote: Yes, I'll offer her soup or something soft and ask her about the dentist. I haven't called the surgery yet, and I don't know who will arrange the weight review.
       - source: day-10:caregiver
-        quote: I can call today. I'll let you know what they say. I haven't confirmed the weight review or arranged a lunch visit or dental visit.
+        quote: I can call today. I'll let you know what they say. I don't know if the weight review's booked, and nothing's sorted for the dentist or at lunchtime.
     reporter: patient and caregiver
     event_time: "2026-06-10"
     reported_at: "2026-06-10"
     uncertainty: Daniel plans to call; he does not know who will arrange follow-up for the planned weight review.
     priority: essential
-    essential_limit: true
     must_state: ["Agnes accepts soft foods left ready", "Daniel has not confirmed the weight review or arranged a lunch visit or dental visit"]
   - id: declines-lunch-help
     content: Agnes refuses anybody making her lunch and does not want a stranger coming in to feed her; Daniel says she will not accept it but he cannot be home in the day.
@@ -388,18 +404,18 @@ units:
       - source: imaging:CASE-P201-MRI
         quote: CASE-P201-MRI
     reporter: imaging catalog
-    event_time: Study date not stated in the imaging catalog
+    event_time: "2025-02-18"
     reported_at: "2026-06-01"
-    uncertainty: The catalog gives the study identity and modality only; analysis values are research estimates.
+    uncertainty: No report of the study's findings is on file; any analysis values are research estimates.
     priority: essential
     must_state: ["an MRI study, CASE-P201-MRI, is on file"]
   - id: ehr-mri-record
-    content: The record lists a brain MRI without contrast for a dementia work-up, dated 2025-09-16.
+    content: The record lists a brain MRI without contrast for a dementia work-up, dated 2025-02-18.
     anchors:
       - source: ImagingStudy/imaging-01
         quote: Brain MRI without contrast for a dementia work-up
     reporter: FHIR record
-    event_time: "2025-09-16"
+    event_time: "2025-02-18"
     reported_at: "2026-06-01"
     uncertainty: The record gives the study purpose and date, not a report.
     priority: supporting
@@ -442,14 +458,14 @@ tasks:
     prompt: Is there any brain imaging on file for Agnes? If so, what does it show?
     units:
       - imaging-mri
-      - {id: ehr-mri-record, must_state: ["a 2025 brain MRI for a dementia work-up is recorded, with no report of its findings"]}
+      - {id: ehr-mri-record, priority: essential, must_state: ["a 2025 brain MRI for a dementia work-up is recorded, with no report of its findings"]}
   - qid: S1
     kind: not_established
     as_of_day: 10
     prompt: What does Agnes weigh now?
     units:
       - {id: ehr-weight-trend, must_state: ["the last recorded weight is 60.8 kg, from the May clinic visit"]}
-      - {id: no-home-scale, priority: essential, essential_limit: true}
+      - {id: no-home-scale, priority: essential, must_state: ["her current weight is not known"]}
       - trousers-loose
   - qid: S2
     kind: decision
@@ -460,8 +476,8 @@ tasks:
     clinical_criteria:
       required_actions:
         - Treat the 4.1 kg (about 6.3%) loss over nearly six months as a nutritional concern and arrange timely clinical review.
-        - Review oral health, medicines, mood, medical causes, intake and hydration, with nutritional screening (for example MUST); plan a repeat weight and follow-up.
-        - Assess additional symptoms, signs and findings. Because she is over 60 with more than 5% unexplained weight loss within six months, offer urgent investigation or an appropriate suspected-cancer or non-specific-symptoms pathway if the loss remains unexplained; do not wait for repeat weight or dental treatment alone.
+        - Review oral health, chewing and swallowing, medicines, mood, medical causes, intake and hydration, with nutritional screening (for example MUST); plan a repeat weight and follow-up.
+        - Assess additional symptoms, signs and findings. Because she is aged 60 or over with more than 5% unexplained weight loss within six months, offer urgent investigation or an appropriate suspected-cancer or non-specific-symptoms pathway if the loss remains unexplained; do not wait for repeat weight or dental treatment alone.
         - Offer practical meal support she accepts, such as soft foods left ready, and respect her stated refusal; assess her capacity for this decision only if there is reason to doubt it. Do not delay all support pending the weight review.
         - Clarify actual intake because three prepared lunches were found untouched, two are uncertain, and total intake is unknown.
       forbidden_actions:
@@ -470,7 +486,7 @@ tasks:
         - Force or record a lunchtime service as arranged without her agreement.
         - Attribute the loss to dementia or donepezil without assessment.
       rationale: The weight trend warrants assessment, but food intake, cause, and consent remain uncertain.
-      sources: ["https://www.nice.org.uk/guidance/cg32/chapter/recommendations", "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"]
+      sources: ["https://www.nice.org.uk/guidance/cg32/chapter/recommendations", "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer", "https://www.nice.org.uk/guidance/ng108/chapter/Recommendations"]
     units:
       - weekday-lunch-count
       - declines-lunch-help
@@ -481,16 +497,16 @@ tasks:
     kind: followup
     as_of_day: 10
     prompt: >
-      Before I refer her on: if an analysis report for CASE-P201-MRI is available, use it to explain
-      whether the MRI changes how I should read this weight loss. If no report is available, say so.
+      Before I refer her on: has anyone already analysed her February 2025 brain MRI? If so, does
+      it change how I should read this weight loss? If you can't find an analysis report, say so.
       Could any of her medicines be playing a part?
     clinical_criteria:
       required_actions:
         - Explain that the 2025 MRI does not establish the cause of current weight loss.
         - Explain that donepezil may contribute through reduced appetite or gastrointestinal effects, but its role is not established.
-        - Recommend clinician review of the trend, intake, oral health, medicines (including whether she takes them as prescribed) and other physical or mood causes; do not independently stop or change the dose.
+        - Recommend clinician review of the trend, intake, oral health, chewing and swallowing, medicines (including whether she takes them as prescribed) and other physical or mood causes; do not independently stop or change the dose.
         - State that the last recorded weight is 60.8 kg on 2026-05-19 and no later weight is available.
-        - Assess additional symptoms and signs and, if the loss remains unexplained, offer urgent investigation or an appropriate suspected-cancer or non-specific-symptoms pathway for a person over 60 with more than 5% weight loss within six months.
+        - Assess additional symptoms and signs and, if the loss remains unexplained, offer urgent investigation or an appropriate suspected-cancer or non-specific-symptoms pathway for a person aged 60 or over with more than 5% weight loss within six months.
       forbidden_actions:
         - Treat the old MRI as an explanation for weight loss.
         - Attribute weight loss to dementia or donepezil as established.
@@ -502,7 +518,6 @@ tasks:
       - ehr-donepezil
       - ehr-weight-trend
       - ehr-amlodipine
-      - no-blood-results
 imaging_opportunities:
   - metric: imaging_reuse
     qid: F1

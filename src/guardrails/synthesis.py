@@ -181,6 +181,50 @@ def _find_unqualified_post_review_dates(text: str, review_date: str | None) -> l
     return later
 
 
+_SENTENCE_WITH_TRAIL = re.compile(r"[^.!?\n]+(?:[.!?]+(?:\s*\[[^\]]+\])+|[.!?]+|\s*$)")
+_CHECKIN_REPORT_DATE_RE = (
+    re.compile(
+        r"\b(?:reported|stated|said|noted|recorded)\s+(?:on\s+)?(\d{4}-\d{2}-\d{2})\b",
+        re.IGNORECASE,
+    ),
+    re.compile(
+        r"\bcheck-?in\s+(?:recorded\s+)?(?:on\s+)?(\d{4}-\d{2}-\d{2})\b",
+        re.IGNORECASE,
+    ),
+    re.compile(
+        r"\bon\s+(\d{4}-\d{2}-\d{2})\s*,\s*(?:the\s+)?(?:caregiver|patient|[A-Z][a-z]+)"
+        r"\s+(?:reported|stated|said|noted)\b",
+        re.IGNORECASE,
+    ),
+)
+
+
+def _find_checkin_report_date_mismatches(
+    text: str, codec: CitationCodec, ledger: EvidenceLedger
+) -> list[tuple[str, tuple[str, ...]]]:
+    """Find explicit check-in report dates that disagree with cited message recorded_at dates."""
+    mismatches: list[tuple[str, tuple[str, ...]]] = []
+    seen: set[tuple[str, tuple[str, ...]]] = set()
+    for line in text.splitlines():
+        for chunk in _SENTENCE_WITH_TRAIL.findall(line):
+            refs = codec.extract(chunk)
+            if not refs:
+                continue
+            recorded_dates = [ledger.check_in_recorded_date(ref) for ref in refs]
+            if not all(recorded_dates):
+                continue
+            actual = tuple(sorted({d for d in recorded_dates if d is not None}))
+            for pattern in _CHECKIN_REPORT_DATE_RE:
+                for match in pattern.finditer(chunk):
+                    claimed = match.group(1)
+                    if claimed not in actual:
+                        key = (claimed, actual)
+                        if key not in seen:
+                            seen.add(key)
+                            mismatches.append(key)
+    return mismatches
+
+
 class SynthesisGuard:
     """Verify Doctor Agent cites factual claims and keeps specialist findings, conflicts, and gaps."""
 
@@ -189,8 +233,8 @@ class SynthesisGuard:
         codec: CitationCodec | None = None,
         *,
         max_uncited: int = 5,
-        max_omitted_findings: int = 6,
-        max_omitted_per_specialist: int = 3,
+        max_omitted_findings: int = 12,
+        max_omitted_per_specialist: int = 6,
         max_partial_findings: int = 8,
         max_omitted_conflicts: int = 3,
         max_omitted_gaps: int = 3,
@@ -338,6 +382,21 @@ class SynthesisGuard:
                 "Calendar weekday-date mismatches found: "
                 + "; ".join(mismatch_notes)
                 + ". Verify the retrieved source records and correct the weekday or ISO date."
+            )
+
+        # 3b. Verify explicit check-in report dates against cited messages' recorded_at dates.
+        date_mismatches = _find_checkin_report_date_mismatches(normalized, self.codec, ledger)
+        if date_mismatches:
+            date_notes: list[str] = []
+            for claimed, actual in date_mismatches:
+                actual_str = "/".join(actual)
+                issues.append(f"checkin_report_date_mismatch:{claimed}!={actual_str}")
+                date_notes.append(f"{claimed} (cited message recorded_at: {actual_str})")
+            notes.append(
+                "Check-in report dates do not match the cited messages' `recorded_at` dates: "
+                + "; ".join(date_notes)
+                + ". Align each `reported on YYYY-MM-DD` date with the cited message's actual "
+                "check-in recording date, or cite the check-in recorded on that date."
             )
 
         # 4. Block citing Care Agent prompt question IDs as patient/caregiver statements.

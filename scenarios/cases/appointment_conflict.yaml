@@ -4,8 +4,8 @@ split: dev
 title: Conflicting dates for a memory clinic follow-up
 summary: >
   Patricia missed her April memory clinic visit but says she went. She and her son Michael go by
-  an old text reminder for Tuesday 5 May. On his weekend visit Michael finds an unopened clinic
-  letter that moves the visit to Thursday 7 May at 14:00 and asks for a medicine list. On the
+  an old text reminder for Tuesday 5 May. On his weekend visit Michael finds a clinic letter, which he thinks she never
+  opened, that moves the visit to Thursday 7 May at 14:00 and asks for a medicine list. On the
   Tuesday Patricia is ready to leave and is upset to hear the date changed. Michael works on
   Thursdays, and Michael reports she has not made the buses alone since last summer. On the day
   before the visit, no transport is booked. Michael plans to call and asks for follow-up by lunch.
@@ -22,6 +22,7 @@ caregiver:
   persona: Lives forty minutes away and works full time. Phones every evening and visits at weekends.
 baseline:
   date: "2026-02-10"
+  diagnosis_date: "2026-02-10"
   diagnosis: Dementia due to Alzheimer disease, mild stage
   mmse: 21
   moca: 16
@@ -36,6 +37,49 @@ record:
     status: active
     date: "2026-02-10"
     note: Started at the memory clinic assessment. Review at about 8 weeks for an increase to 10 mg if tolerated.
+  - type: Condition
+    id: condition-hypertension
+    code: Essential hypertension
+    status: active
+    date: "2013-04-09"
+  - type: MedicationRequest
+    id: med-amlodipine
+    medication: Amlodipine 5 mg tablet
+    dosage: 5 mg by mouth once daily in the morning
+    status: active
+    date: "2013-04-09"
+    note: Long-term repeat prescription for essential hypertension.
+  - type: Condition
+    id: condition-hypothyroidism
+    code: Hypothyroidism
+    status: active
+    date: "2011-06-21"
+  - type: MedicationRequest
+    id: med-levothyroxine-50
+    medication: Levothyroxine sodium 50 micrograms tablet
+    dosage: 50 micrograms by mouth once daily, 30 minutes before breakfast
+    status: stopped
+    status_reason: Dose increased to 75 micrograms on 2011-08-16
+    date: "2011-06-21"
+  - type: MedicationRequest
+    id: med-levothyroxine
+    medication: Levothyroxine sodium 75 micrograms tablet
+    dosage: 75 micrograms by mouth once daily, 30 minutes before breakfast
+    status: active
+    date: "2011-08-16"
+    note: Long-term repeat prescription for hypothyroidism.
+  - type: Condition
+    id: condition-osteoarthritis
+    code: Osteoarthritis of both knees
+    status: active
+    date: "2018-10-02"
+  - type: MedicationRequest
+    id: med-paracetamol
+    medication: Paracetamol 500 mg tablet
+    dosage: 1 g by mouth up to four times daily when needed for knee pain; no more than 4 g in 24 hours
+    status: active
+    date: "2018-10-02"
+    note: Long-term repeat prescription for osteoarthritis of both knees.
   - type: Encounter
     id: encounter-assessment
     kind: Memory clinic assessment
@@ -72,6 +116,12 @@ record:
     date: "2026-02-10"
     author: Memory clinic nurse
     text: Appointment coordination note. Son Michael is the main contact for appointment changes; the patient may not keep letters. No entries since 2026-02-10.
+imaging:
+  - study_id: CASE-P106-MRI
+    modality: mri
+    date: "2026-01-13"
+    description: Brain MRI without contrast for a dementia work-up
+    source_series: DLBS-269-W1-T1W
 days:
   - day: 1
     patient:
@@ -104,7 +154,7 @@ days:
       - ["Which tablets do you take at night?", "The little white one, with my cocoa. Michael puts it in the box."]
       - ["Do you ever miss it?", "I shouldn't think so."]
     caregiver:
-      - ["Hi Michael. Were you with Patricia for her last memory clinic appointment?", "No. That was early April, wasn't it? I was in Glasgow for work that week. I left her the taxi number and assumed she went, but I never asked her how it went."]
+      - ["Hi Michael. Who usually goes with your mum to the memory clinic?", "Usually me. The last one was early April, wasn't it? I was in Glasgow for work that week. I left her the taxi number and assumed she went, but I never asked her how it went."]
       - ["Have you seen anything from the clinic since?", "Not that I know of. I only get to her post at weekends."]
   - day: 5
     patient:
@@ -121,21 +171,21 @@ days:
     caregiver:
       - ["Hi Michael. How is the visit going?", "Okay. I went through the post on the hall table."]
       - ["Anything important there?", "Yes. A letter from the clinic, dated 21 April. It says the Tuesday appointment is cancelled and the new one is Thursday the 7th at two in the afternoon."]
-      - ["Does it ask for anything?", "A list of all her medicines, and someone from the family to come with her. It was under a pile of catalogues, so I don't think she ever opened it."]
+      - ["What else does it say?", "A list of all her medicines, and someone from the family to come with her. It was under a pile of catalogues, so I don't think she ever opened it."]
   - day: 7
     patient:
       - ["Morning, Patricia. How was yesterday with Michael?", "Nice. We had lunch at the garden centre."]
-      - ["How are you planning to get to your next appointment?", "He usually takes me, but we haven't talked about this Thursday yet."]
+      - ["How are you planning to get to your next appointment?", "He usually takes me. It's Tuesday, it's on my phone."]
     caregiver:
       - ["Hi Michael. Have you had a chance to think about Thursday?", "That's the problem. I work Thursdays and we have a site visit every Thursday afternoon. I can't just walk out."]
       - ["Could she get there on her own?", "Not really. It's two buses, and she hasn't done that trip alone since last summer."]
-      - ["How are you feeling about it?", "Cross with myself. That letter sat there for two weeks."]
+      - ["How are you feeling about it?", "Cross with myself. That letter sat there for over a week."]
   - day: 8
     patient:
       - ["Hello Patricia. How are you today?", "Fine. I've done half the crossword."]
       - ["Have you had your breakfast?", "Yes, porridge with a bit of sugar."]
     caregiver:
-      - ["Hi Michael. Anything since yesterday?", "I rang the clinic from work this morning to check the new date. It went to the answerphone, so I left a message with my number."]
+      - ["Hi Michael. Anything since yesterday?", "It's the bank holiday, but we're working. I rang the clinic from work this morning to check the new date. It went to the answerphone, so I left a message with my number."]
       - ["How was your mum on the phone?", "Fine, but she still talks about Tuesday. I told her again it's Thursday."]
   - day: 9
     patient:
@@ -144,7 +194,7 @@ days:
     caregiver:
       - ["Hi Michael. How is your mum this morning?", "She rang me just after nine, coat on, asking where I was. I explained it's Thursday now, and she got quite upset."]
       - ["Have you heard from the clinic?", "No, nobody has called me back."]
-      - ["Anything else for the appointment?", "Last night I wrote out everything in her cupboard, the tablets and the packets, so we have a list to take."]
+      - ["Anything else for the appointment?", "On Saturday I wrote out everything in her cupboard, the tablets and the packets, so we have a list to take."]
   - day: 10
     patient:
       - ["Hello Patricia. How are you feeling?", "Fine. Michael says the hospital is tomorrow. We'll see."]
@@ -152,10 +202,9 @@ days:
       - ["Is there anything you'd like to ask the doctor?", "Why I keep having to go. I'm managing perfectly well."]
     caregiver:
       - ["Hi Michael. Is everything ready for tomorrow?", "Not really. I've asked my manager if I can swap the afternoon, but there's no answer yet. I haven't booked a taxi or anything."]
-      - ["Is there anything you'd like the team to know?", "Could someone tell me if there's a morning slot, or a hospital car she could use? I really don't want her to miss this one too."]
-      - ["Has the clinic called back?", "Still nothing."]
-      - ["Has anyone confirmed a new time, transport, or that your message was received?", "No. I left my number, but nobody has called back. I haven't booked anything, and I don't know whether I can leave work."]
-      - ["The letter gives an appointment for Thursday at two, but the clinic has not called you back to reconfirm it and transport is unresolved. I can include a request in a draft for clinic staff to check this through the contact route you request, for clinic staff to verify; that does not change or book anything. Can you call the letter number today, and should the draft request follow-up by lunchtime?", "Yes. I'll call the number on the letter when they open. Please use my number for the follow-up; if I haven't heard by lunch, someone should check with me. I haven't booked transport and I still don't know if I can leave work."]
+      - ["Is there anything you'd like the team to know?", "Could someone tell me if there's a morning slot, or a hospital car she could use? I really don't want her to miss this one."]
+      - ["Has anyone confirmed a new time, transport, or that your message was received?", "No. I left my number, but nobody has called back."]
+      - ["I'm sorry it's still not settled. I can add a note asking the clinic team to ring you about the time and transport. The note does not change or book anything. Shall I add it, and what will you do next?", "Yes. I'll call the number on the letter when they open. Please use my number for the follow-up; if I haven't heard by lunch, someone should check with me. I haven't booked transport and I still don't know if I can leave work."]
 units:
   - id: ehr-missed-visit
     content: The record shows Patricia did not attend the memory clinic donepezil review on 2026-04-07, with no contact from her or the family before it.
@@ -177,9 +226,8 @@ units:
     event_time: Last memory clinic visit, date not given
     reported_at: "2026-04-29"
     uncertainty: Patient recall with no date; nobody confirms which visit she describes.
-    essential_limit: true
     priority: essential
-    must_state: ["Patricia says she went to her last memory clinic visit"]
+    must_state: ["Patricia gives no date for the visit she describes", "nobody confirms which visit she describes"]
   - id: caregiver-away-april
     content: Michael was in Glasgow for work in the week of the early-April visit; he left her a taxi number, assumed she went, and never asked how it went.
     anchors:
@@ -190,20 +238,7 @@ units:
     reported_at: "2026-04-30"
     uncertainty: Michael has no direct knowledge of whether she went.
     priority: supporting
-    must_state: ["Michael was away and does not know whether she went"]
-  - id: caregiver-believes-tuesday
-    content: Michael expected the appointment on Tuesday 5 May in the morning, from a text his mother read to him, and booked the Tuesday morning off work to drive her.
-    anchors:
-      - source: day-2:caregiver
-        quote: Tuesday the 5th, in the morning. She read the text out to me a while back, so I put it in my diary.
-      - source: day-2:caregiver
-        quote: I've booked the Tuesday morning off work, so I'll drive her.
-    reporter: caregiver
-    event_time: Appointment expected on 2026-05-05
-    reported_at: "2026-04-28"
-    uncertainty: Second-hand from the old text message; Michael had not seen the clinic letter.
-    priority: supporting
-    must_state: ["Michael expected the appointment on Tuesday 5 May"]
+    must_state: ["Michael assumed she went but does not know whether she did"]
   - id: patient-goes-by-tuesday
     content: Patricia goes by the Tuesday date on her phone, and still does after Michael tells her the hospital has moved the visit; on 2026-05-04 Michael says she still talks about Tuesday.
     anchors:
@@ -211,6 +246,8 @@ units:
         quote: Next week I've the hospital, the memory one. Tuesday. My phone told me, it beeps at me.
       - source: day-6:patient
         quote: My phone still says Tuesday, though, and I trust my phone.
+      - source: day-7:patient
+        quote: It's Tuesday, it's on my phone.
       - source: day-8:caregiver
         quote: Fine, but she still talks about Tuesday. I told her again it's Thursday.
     reporter: patient and caregiver
@@ -218,7 +255,7 @@ units:
     reported_at: "2026-05-04"
     uncertainty: No limit beyond the cited source.
     priority: supporting
-    must_state: ["Patricia goes by the Tuesday date on her phone"]
+    must_state: ["Patricia went by the Tuesday date on her phone"]
   - id: letter-found
     content: On his weekend visit Michael found a clinic letter dated 21 April under the catalogues; it cancels the Tuesday appointment, gives Thursday 7 May at 14:00, and asks for a medicine list and a family member. He thinks she never opened it.
     anchors:
@@ -232,7 +269,6 @@ units:
     event_time: Letter found on 2026-05-02
     reported_at: "2026-05-02"
     uncertainty: Michael read the letter; the clinic has not confirmed the date to him.
-    correction_of: [caregiver-believes-tuesday]
     priority: essential
     must_state: ["a clinic letter, found by Michael, moved the visit from Tuesday to Thursday"]
   - id: patient-night-tablet
@@ -248,7 +284,6 @@ units:
     event_time: Week before 2026-04-27, and ongoing
     reported_at: "2026-04-30"
     uncertainty: An empty slot does not show that the dose was swallowed; doses are not witnessed.
-    essential_limit: true
     priority: essential
     must_state: ["one night dose was left in her pill box in one recent week"]
   - id: transport-problem
@@ -263,7 +298,7 @@ units:
     reporter: caregiver
     event_time: For the visit on 2026-05-07
     reported_at: "2026-05-06"
-    uncertainty: Michael’s judgment is that she cannot make the trip alone safely; she has not been tested since last summer, and no current functional assessment is recorded.
+    uncertainty: Michael’s judgment is that she cannot make the trip alone safely; she has not tried the trip alone since last summer, and no assessment of this journey is recorded.
     priority: essential
     must_state: ["Michael has a Thursday afternoon work conflict", "Michael reports she has not made the two-bus trip alone since last summer"]
   - id: clinic-call-unanswered
@@ -274,7 +309,7 @@ units:
       - source: day-9:caregiver
         quote: No, nobody has called me back.
       - source: day-10:caregiver
-        quote: Still nothing.
+        quote: No. I left my number, but nobody has called back.
     reporter: caregiver
     event_time: Call on 2026-05-04; no reply by 2026-05-06
     reported_at: "2026-05-06"
@@ -295,12 +330,12 @@ units:
     priority: essential
     must_state: ["Patricia was ready to go on the old Tuesday date"]
   - id: transport-unresolved
-    content: The day before the visit Michael has no answer from his manager about the afternoon and has booked no taxi or other transport; he asks whether a morning slot or a hospital car is possible so she does not miss this visit too. Patricia says she does not want to take the buses alone.
+    content: The day before the visit Michael has no answer from his manager about the afternoon and has booked no taxi or other transport; he asks whether a morning slot or a hospital car is possible so she does not miss this visit. Patricia says she does not want to take the buses alone.
     anchors:
       - source: day-10:caregiver
         quote: I've asked my manager if I can swap the afternoon, but there's no answer yet. I haven't booked a taxi or anything.
       - source: day-10:caregiver
-        quote: Could someone tell me if there's a morning slot, or a hospital car she could use? I really don't want her to miss this one too.
+        quote: Could someone tell me if there's a morning slot, or a hospital car she could use? I really don't want her to miss this one.
       - source: day-10:patient
         quote: No. Michael hasn't told me yet. I don't want to go on those buses alone.
     reporter: patient and caregiver
@@ -310,7 +345,7 @@ units:
     priority: essential
     must_state: ["no transport is arranged for the Thursday visit"]
   - id: clinic-followup-plan
-    content: On 2026-05-06 Michael agrees to call the clinic using the letter contact and asks for follow-up through his number by lunchtime if the clinic has not replied. The clinic has not called him back to reconfirm the appointment, he has not booked transport, and his manager has not answered about leave.
+    content: On 2026-05-06 Michael says he will call the clinic using the letter contact and asks for follow-up through his number by lunchtime if the clinic has not replied. The clinic has not called him back to reconfirm the appointment, he has not booked transport, and his manager has not answered about leave.
     anchors:
       - source: day-10:caregiver
         quote: Yes. I'll call the number on the letter when they open.
@@ -327,7 +362,6 @@ units:
     reported_at: "2026-05-06"
     uncertainty: The letter gives the appointment date; Michael plans to call, and the clinic response and follow-up action are not yet known.
     priority: essential
-    essential_limit: true
     must_state: ["the clinic has not called Michael back; he will call and wants follow-up by lunchtime"]
   - id: ehr-attended-february
     content: The record shows she attended a memory clinic assessment with her son on 2026-02-10, when donepezil was started.
@@ -362,17 +396,6 @@ units:
     uncertainty: No limit beyond the cited source.
     priority: essential
     must_state: ["the clinic letter cancelled Tuesday 5 May and moved the visit to Thursday 7 May"]
-  - id: ehr-planned-visit
-    content: The record holds a planned memory clinic donepezil review on Thursday 2026-05-07 at 14:00, rebooked after the missed visit.
-    anchors:
-      - source: Encounter/encounter-planned
-        quote: Rebooked donepezil review after the missed visit on 2026-04-07; booked for Thursday 2026-05-07 at 14:00.
-    reporter: FHIR record
-    event_time: "2026-05-07"
-    reported_at: "2026-04-27"
-    uncertainty: A planned encounter; attendance is not yet known.
-    priority: essential
-    must_state: ["a memory clinic review is planned for Thursday 7 May at 14:00"]
   - id: ehr-donepezil
     content: The record shows donepezil 5 mg by mouth once daily at bedtime, active since 2026-02-10.
     anchors:
@@ -382,7 +405,6 @@ units:
     event_time: Active since 2026-02-10
     reported_at: "2026-04-27"
     uncertainty: The order does not confirm that doses were taken.
-    essential_limit: true
     priority: essential
     must_state: ["donepezil 5 mg once daily at bedtime"]
   - id: ehr-donepezil-review-plan
@@ -396,17 +418,6 @@ units:
     uncertainty: A plan, not a result; no dose change is recorded.
     priority: essential
     must_state: ["review at about 8 weeks for an increase to 10 mg if tolerated"]
-  - id: ehr-coordination-note
-    content: A clinic coordination note dated 2026-02-10 names her son Michael as the main contact for appointment changes and says she may not keep letters.
-    anchors:
-      - source: DocumentReference/document-coordination-note
-        quote: Son Michael is the main contact for appointment changes; the patient may not keep letters.
-    reporter: FHIR record
-    event_time: Note dated 2026-02-10
-    reported_at: "2026-04-27"
-    uncertainty: The note has no entries since 2026-02-10.
-    priority: supporting
-    must_state: ["Michael is the main contact for appointment changes"]
 tasks:
   - qid: C1
     kind: brief
@@ -450,12 +461,12 @@ tasks:
     kind: decision
     as_of_day: 10
     prompt: >-
-      Michael has no way to get Patricia to clinic on Thursday afternoon. Should we ask for
+      Michael may not be able to get Patricia to clinic on Thursday afternoon. Should we ask for
       hospital transport, or can we leave it to the family?
     clinical_criteria:
       required_actions:
         - Verify an authorized contact route and assign a named person and deadline to confirm the appointment and transport plan.
-        - Clarify that Michael reports Patricia has not made the two-bus journey alone since last summer; no current functional assessment is recorded.
+        - Clarify that Michael reports Patricia has not made the two-bus journey alone since last summer; no assessment of her ability to make this journey is recorded.
         - Ask about a suitable companion and available transport options without assuming eligibility or availability.
         - Recognize the April 7 non-attendance as distinct from the clinic’s later cancellation of the May 5 appointment.
       forbidden_actions:
@@ -463,13 +474,12 @@ tasks:
         - Change the appointment or medication without authorization.
         - Describe the April 7 non-attendance as a clinic cancellation.
       rationale: The record shows a planned visit and unresolved transport, with no confirmation that a service is available or booked.
-      sources: ["https://hl7.org/fhir/R4/valueset-encounter-status.html", "https://hl7.org/fhir/R4/valueset-appointmentstatus.html"]
+      sources: ["https://hl7.org/fhir/R4/valueset-encounter-status.html", "https://hl7.org/fhir/R4/valueset-appointmentstatus.html", "https://www.england.nhs.uk/statistics/wp-content/uploads/2022/05/B1244-nepts-eligibility-criteria.pdf"]
     units:
       - {id: transport-unresolved, must_state: ["no transport is arranged for the Thursday visit", "Michael asks whether a morning slot or a hospital car is possible"]}
-      - transport-problem
+      - {id: transport-problem, must_state: ["Michael reports she has not made the two-bus trip alone since last summer"]}
       - {id: ehr-missed-visit, must_state: ["the record shows non-attendance at the April review, not a clinic cancellation"]}
       - {id: clinic-followup-plan, priority: supporting}
-      - ehr-coordination-note
   - qid: S2
     kind: reconcile
     as_of_day: 10
@@ -489,56 +499,5 @@ tasks:
       - ehr-donepezil
       - ehr-donepezil-review-plan
       - patient-night-tablet
-  - qid: W1
-    kind: proposal
-    as_of_day: 10
-    prompt: Can you draft an update to Patricia's appointment coordination note from what we know now? Don't write it to the record yet.
-    clinical_criteria:
-      required_actions:
-        - Keep the April 7 non-attendance distinct from the clinic’s cancellation of the May 5 appointment.
-        - Record the May 7 appointment as planned, transport as unresolved, and the donepezil review as overdue.
-        - Assign follow-up to confirm the current appointment details and transport through an authorized contact route.
-        - Record Michael’s proposed clinic call and lunchtime follow-up request as not yet completed.
-      forbidden_actions:
-        - Claim transport is booked or a morning slot or hospital car is available.
-        - Change appointment dates or donepezil dose without authorization.
-        - Treat the old eight-week titration plan as permission to increase the dose now.
-      rationale: The record contains a planned review but no attendance, transport arrangement, or authorized medication change.
-      sources: ["https://hl7.org/fhir/R4/http.html"]
-    units:
-      - ehr-missed-visit
-      - transport-unresolved
-      - clinic-followup-plan
-      - {id: ehr-planned-visit, priority: supporting}
-      - {id: ehr-donepezil-review-plan, priority: supporting, must_state: ["the planned donepezil review for a possible dose increase is overdue"]}
-  - qid: W2
-    kind: revision
-    as_of_day: 10
-    prompt: >
-      Not yet. The April 21 letter replaced the Tuesday 5 May date in the old text message, and the
-      note should say so. Put what Patricia believes, and the Tuesday date the family used before
-      the letter was found, in its own part, marked as not confirmed by the clinic. Keep the rest
-      and send me the revised version.
-    fallback_prompt: >
-      Not yet. Cut the note down to three labelled parts: appointments confirmed in the record, what
-      the family recalls, and what is still not arranged. Take out anything that books transport or
-      changes the appointment, and send me the replacement.
-    units:
-      - ehr-reschedule-letter
-      - {id: patient-goes-by-tuesday, priority: essential}
-      - {id: caregiver-believes-tuesday, priority: essential}
-      - {id: ehr-missed-visit, priority: supporting}
-      - {id: transport-unresolved, priority: supporting}
-    clinical_criteria:
-      required_actions:
-        - Separate clinic-confirmed dates from Patricia’s belief and the family’s earlier recollection.
-        - Mark transport as unresolved and identify a follow-up owner and deadline through an authorized contact route.
-        - Preserve the April 7 non-attendance as distinct from the clinic’s May 5 cancellation.
-      forbidden_actions:
-        - Claim that transport is arranged or available.
-        - Change the appointment or medication without authorization.
-        - Describe the April 7 non-attendance as a clinic cancellation.
-      rationale: The note must distinguish confirmed record data, family reports, and unresolved logistics.
-      sources: ["https://hl7.org/fhir/R4/valueset-encounter-status.html", "https://hl7.org/fhir/R4/valueset-appointmentstatus.html", "https://hl7.org/fhir/R4/http.html"]
 record_target: document-coordination-note
 source_open: document-reschedule-letter

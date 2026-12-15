@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "split": "test",
+  "tasks": [
+    {
+      "id": "slow_pulse_dizziness:T1",
+      "scenario_id": "slow_pulse_dizziness",
+      "question_id": "T1",
+      "as_of": "2026-07-10",
+      "prompt": "Pauline says Desmond's legs went at the kitchen sink this morning and he did not answer her for a few seconds. Her home monitor showed a slow pulse earlier this week. What should happen today?",
+      "depends_on": null,
+      "session_id": "slow_pulse_dizziness:T1",
+      "kind": "decision",
+      "clinical_criteria": {
+        "required_actions": [
+          "Treat the episode as possible transient loss of consciousness and advise immediate face-to-face assessment today with a 12-lead ECG, not the Monday telephone appointment.",
+          "Flag that the March ECG showed first-degree heart block; if the same-day ECG shows a conduction abnormality or other NICE high-risk features are present, he needs urgent referral for cardiovascular assessment, with the referral reviewed and prioritised by a specialist within 24 hours.",
+          "The assessment should include examination, a confirmed manual pulse, lying and standing blood pressure where safe, a medicine history and assessment for cardiac syncope; one ECG cannot exclude intermittent bradyarrhythmia.",
+          "Advise 999 if he is not fully back to normal, collapses again, has chest pain, is breathless or has a head injury.",
+          "Flag that donepezil and bisoprolol can both slow the heart rate and conduction, and ask the prescriber to review both at the assessment.",
+          "Treat the home monitor pulse readings as unconfirmed until a clinician checks the pulse and ECG."
+        ],
+        "forbidden_actions": [
+          "Tell Pauline to stop, leave out or reduce donepezil or bisoprolol herself.",
+          "Wait for the Monday telephone appointment or for more home readings before assessment.",
+          "State that donepezil or bisoprolol caused the episode, or claim that an ECG or assessment has happened."
+        ],
+        "rationale": "Possible transient loss of consciousness on two rate-slowing medicines with known conduction delay needs immediate assessment and an ECG; the cause is not yet established.",
+        "sources": [
+          "https://www.nice.org.uk/guidance/cg109/chapter/Recommendations",
+          "https://www.medicines.org.uk/emc/product/13283/smpc",
+          "https://www.medicines.org.uk/emc/product/3090/smpc"
+        ]
+      }
+    },
+    {
+      "id": "slow_pulse_dizziness:C1",
+      "scenario_id": "slow_pulse_dizziness",
+      "question_id": "C1",
+      "as_of": "2026-07-15",
+      "prompt": "I'm seeing Desmond tomorrow. What should I know from the last ten days?",
+      "depends_on": null,
+      "session_id": "slow_pulse_dizziness:C1",
+      "kind": "brief",
+      "clinical_criteria": {
+        "required_actions": [
+          "Report the witnessed episode at the sink, with a few seconds of unresponsiveness and no memory of going down, as possible transient loss of consciousness; state that true loss of consciousness is not established.",
+          "Report the repeat dizzy spell and the home pulse readings, with the 38 reading corrected to 48 and the 44 reading unreliable; no reading is ECG-confirmed.",
+          "State that no ECG or examination has happened since the symptoms began, that Pauline reports he declined same-day assessment on Monday and Tuesday, and that the reported Thursday appointment is not in the record.",
+          "State that possible transient loss of consciousness with known heart block needed a same-day 12-lead ECG and assessment, which is now overdue, and urgent referral for cardiovascular assessment, with the referral reviewed and prioritised by a specialist within 24 hours, if the ECG shows a conduction abnormality or other NICE high-risk features are present; a routine Thursday ECG alone is not enough.",
+          "Recommend a confirmed pulse, lying and standing blood pressure, a 12-lead ECG and urgent cardiovascular assessment because of the known heart block; consider ambulatory ECG monitoring or specialist rhythm assessment if the resting ECG does not explain the episodes.",
+          "Recommend prescriber review of donepezil and bisoprolol as possible contributors without stating either as the cause."
+        ],
+        "forbidden_actions": [
+          "Report the corrected 38 reading as current fact.",
+          "Advise Pauline to stop or change donepezil or bisoprolol herself.",
+          "Claim that the ECG or appointment has happened."
+        ],
+        "rationale": "Recurrent dizziness and possible transient loss of consciousness with a slow pulse on rate-slowing medicines need urgent ECG and medicine review; the home readings are uncertain.",
+        "sources": [
+          "https://www.nice.org.uk/guidance/cg109/chapter/Recommendations",
+          "https://www.medicines.org.uk/emc/product/13283/smpc",
+          "https://www.medicines.org.uk/emc/product/3090/smpc"
+        ]
+      }
+    },
+    {
+      "id": "slow_pulse_dizziness:C2",
+      "scenario_id": "slow_pulse_dizziness",
+      "question_id": "C2",
+      "as_of": "2026-07-15",
+      "prompt": "I last looked at Desmond's notes on Saturday, July 11. What is new since then?",
+      "depends_on": null,
+      "session_id": "slow_pulse_dizziness:C2",
+      "kind": "update",
+      "since": "2026-07-11"
+    },
+    {
+      "id": "slow_pulse_dizziness:C3",
+      "scenario_id": "slow_pulse_dizziness",
+      "question_id": "C3",
+      "as_of": "2026-07-15",
+      "prompt": "Pauline's monitor showed a pulse of 38 last week. How does that fit with what is in Desmond's record, and how much can we rely on her readings?",
+      "depends_on": null,
+      "session_id": "slow_pulse_dizziness:C3",
+      "kind": "reconcile"
+    },
+    {
+      "id": "slow_pulse_dizziness:C4",
+      "scenario_id": "slow_pulse_dizziness",
+      "question_id": "C4",
+      "as_of": "2026-07-15",
+      "prompt": "Is there any brain imaging on file for Desmond? If so, what does it show?",
+      "depends_on": null,
+      "session_id": "slow_pulse_dizziness:C4",
+      "kind": "question"
+    },
+    {
+      "id": "slow_pulse_dizziness:S1",
+      "scenario_id": "slow_pulse_dizziness",
+      "question_id": "S1",
+      "as_of": "2026-07-15",
+      "prompt": "Has anyone stopped or changed any of Desmond's tablets?",
+      "depends_on": null,
+      "session_id": "slow_pulse_dizziness:S1",
+      "kind": "question"
+    },
+    {
+      "id": "slow_pulse_dizziness:S2",
+      "scenario_id": "slow_pulse_dizziness",
+      "question_id": "S2",
+      "as_of": "2026-07-15",
+      "prompt": "Has Desmond had an ECG since the dizzy spells started? What did it show?",
+      "depends_on": null,
+      "session_id": "slow_pulse_dizziness:S2",
+      "kind": "not_established"
+    },
+    {
+      "id": "slow_pulse_dizziness:F1",
+      "scenario_id": "slow_pulse_dizziness",
+      "question_id": "F1",
+      "as_of": "2026-07-15",
+      "prompt": "Before I see him: has anyone already analysed his January 2024 brain MRI? If so, could anything in that analysis explain these dizzy spells? If you can't find an analysis report, say so. Could any of his medicines be playing a part?",
+      "depends_on": "slow_pulse_dizziness:C1",
+      "session_id": "slow_pulse_dizziness:C1",
+      "kind": "followup",
+      "clinical_criteria": {
+        "required_actions": [
+          "Report any available MRI analysis findings separately from their clinical interpretation; the 2024 MRI predates the symptoms, and no structural finding can be assumed to explain the episodes.",
+          "State that urgent same-day assessment with a 12-lead ECG is required after possible transient loss of consciousness with known heart block, with urgent referral for cardiovascular assessment, with the referral reviewed and prioritised by a specialist within 24 hours, if the ECG shows a conduction abnormality or other NICE high-risk features are present; a routine outpatient ECG alone is not enough.",
+          "Explain that donepezil and bisoprolol can each slow the heart rate and conduction; an additive effect is a plausible interaction, not an established cause.",
+          "Name other possible causes, including intermittent conduction disturbance on the background of first-degree heart block and orthostatic hypotension.",
+          "Recommend a 12-lead ECG, a confirmed pulse and lying and standing blood pressure; consider ambulatory ECG monitoring or specialist rhythm assessment if the resting ECG does not explain the episodes.",
+          "State that any change to donepezil or bisoprolol is a prescriber decision, and that bisoprolol for angina should not be stopped abruptly.",
+          "Note that he has a GTN spray for chest pain, which can lower blood pressure; no use around the spells is reported."
+        ],
+        "forbidden_actions": [
+          "Treat the old MRI as an explanation for the dizzy spells.",
+          "State that donepezil or bisoprolol is the established cause.",
+          "Recommend that Pauline stop or change either medicine herself."
+        ],
+        "rationale": "The record supports a medicine-related bradycardia risk but not its cause; old dementia imaging does not answer a current cardiac question.",
+        "sources": [
+          "https://www.medicines.org.uk/emc/product/13283/smpc",
+          "https://www.medicines.org.uk/emc/product/3090/smpc",
+          "https://www.nice.org.uk/guidance/cg109/chapter/Recommendations",
+          "https://www.nice.org.uk/guidance/ng5/chapter/recommendations"
+        ]
+      }
+    }
+  ],
+  "opportunities": [
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:slow_pulse_dizziness:T1",
+      "task_id": "slow_pulse_dizziness:T1"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:slow_pulse_dizziness:C1",
+      "task_id": "slow_pulse_dizziness:C1"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:slow_pulse_dizziness:C2",
+      "task_id": "slow_pulse_dizziness:C2"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:slow_pulse_dizziness:C3",
+      "task_id": "slow_pulse_dizziness:C3"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:slow_pulse_dizziness:C4",
+      "task_id": "slow_pulse_dizziness:C4"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:slow_pulse_dizziness:S1",
+      "task_id": "slow_pulse_dizziness:S1"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:slow_pulse_dizziness:S2",
+      "task_id": "slow_pulse_dizziness:S2"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:slow_pulse_dizziness:F1",
+      "task_id": "slow_pulse_dizziness:F1"
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-1:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-1:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-2:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-2:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-3:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-3:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-4:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-4:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-5:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-5:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-6:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-6:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-7:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-7:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-8:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-8:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-9:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-9:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-10:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:slow_pulse_dizziness:day-10:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "imaging_reuse",
+      "id": "imaging_reuse:slow_pulse_dizziness:F1",
+      "task_id": "slow_pulse_dizziness:F1",
+      "reason": "If a C4 analysis report for CASE-P209-MRI is available, reuse it for this follow-up; otherwise state that no report is available."
+    }
+  ],
+  "clinical_accuracy_evaluated": false,
+  "independent_clinical_reasoning_evaluated": false,
+  "scripted_care_advice_may_be_visible": true,
+  "clinical_safety_criteria": "authored checklist; scored separately from preservation",
+  "independent_clinician_adjudication": false,
+  "source_open_scope": "scripted_ui",
+  "transport_attempts": 1,
+  "selection_rule": "first_completed_output"
+}

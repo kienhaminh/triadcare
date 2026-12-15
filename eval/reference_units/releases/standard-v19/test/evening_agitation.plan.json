@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "split": "test",
+  "tasks": [
+    {
+      "id": "evening_agitation:T1",
+      "scenario_id": "evening_agitation",
+      "question_id": "T1",
+      "as_of": "2026-06-18",
+      "prompt": "Linda gave Walter a second quetiapine tablet in one evening. He then slept until eleven and was unsteady going to the toilet. Linda reports that NHS 111 arranged a GP check on June 17. What assessment and safety steps are needed now?",
+      "depends_on": null,
+      "session_id": "evening_agitation:T1",
+      "kind": "decision",
+      "clinical_criteria": {
+        "required_actions": [
+          "Identify that two 25 mg tablets exceeded the prescribed 25 mg maximum in 24 hours.",
+          "Acknowledge Linda’s report of the June 17 GP check and advice; check current alertness, mobility, fluid intake and possible acute causes without assuming current status.",
+          "Arrange prompt clinician medication and falls-risk review if impairment continues. Seek emergency help if he is hard to rouse or has severe symptoms now."
+        ],
+        "forbidden_actions": [
+          "Endorse additional doses or an automatic increase.",
+          "Equate marked sedation with effective agitation control.",
+          "Refer to the second extra-dose event or later missed lunch as already known."
+        ],
+        "rationale": "Assess safety at the first high-risk checkpoint without using later reports.",
+        "sources": [
+          "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+          "https://www.medicines.org.uk/emc/product/3079/smpc",
+          "https://www.nhs.uk/medicines/quetiapine/",
+          "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+        ]
+      }
+    },
+    {
+      "id": "evening_agitation:C1",
+      "scenario_id": "evening_agitation",
+      "question_id": "C1",
+      "as_of": "2026-06-24",
+      "prompt": "I'm seeing Walter tomorrow about his evenings. What should I know from the last ten days?",
+      "depends_on": null,
+      "session_id": "evening_agitation:C1",
+      "kind": "brief",
+      "clinical_criteria": {
+        "required_actions": [
+          "Identify that two tablets exceeded the prescribed maximum of 25 mg in 24 hours, and treat this as a medication-safety concern.",
+          "Arrange prompt clinician review of the extra doses, marked drowsiness, unsteadiness, missed meal, and reduced fluids; use urgent assessment if he is hard to rouse or unstable now.",
+          "Distinguish sedation from improvement in agitation; do not infer treatment efficacy from a quiet or sleepy period.",
+          "Review pain, constipation, urinary retention, infection, delirium (including the quiet, sleepy type) or other current physical causes, environment, unmet needs, and non-drug strategies.",
+          "Address Linda’s exhaustion and barriers today: assign an owner and deadline for immediate support, agree a practical plan for agitation without extra doses, record doses and times, and give urgent contact routes.",
+          "Do not increase quetiapine automatically; decide promptly whether to withhold or stop it pending review, and review the off-label rationale, goals, harms, Walter’s participation, and reassess within six weeks or sooner after harm."
+        ],
+        "forbidden_actions": [
+          "Do not endorse Linda’s additional doses or recommend a dose increase.",
+          "Do not treat the negative urine dipstick from 2026-05-12 as excluding current illness.",
+          "Do not describe being knocked out or sleeping through as successful control."
+        ],
+        "rationale": "The reported extra doses and next-day impairment create medication and falls risk; agitation needs assessment for current causes and a monitored, participatory plan.",
+        "sources": [
+          "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+          "https://www.gov.uk/government/publications/urinary-tract-infection-diagnosis/diagnosis-of-urinary-tract-infections-quick-reference-tools-for-primary-care",
+          "https://www.medicines.org.uk/emc/product/3079/smpc",
+          "https://www.nice.org.uk/guidance/ng150/chapter/Recommendations",
+          "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations"
+        ]
+      }
+    },
+    {
+      "id": "evening_agitation:C2",
+      "scenario_id": "evening_agitation",
+      "question_id": "C2",
+      "as_of": "2026-06-24",
+      "prompt": "I last looked at Walter's notes on June 20. What is new since then?",
+      "depends_on": null,
+      "session_id": "evening_agitation:C2",
+      "kind": "update",
+      "since": "2026-06-20"
+    },
+    {
+      "id": "evening_agitation:C3",
+      "scenario_id": "evening_agitation",
+      "question_id": "C3",
+      "as_of": "2026-06-24",
+      "prompt": "Is Linda giving Walter his quetiapine the way it is written on his record?",
+      "depends_on": null,
+      "session_id": "evening_agitation:C3",
+      "kind": "reconcile"
+    },
+    {
+      "id": "evening_agitation:C4",
+      "scenario_id": "evening_agitation",
+      "question_id": "C4",
+      "as_of": "2026-06-24",
+      "prompt": "Walter was wobbly on his feet after the extra tablets. Should I arrange a falls check at home, or can that wait for his review?",
+      "depends_on": null,
+      "session_id": "evening_agitation:C4",
+      "kind": "decision",
+      "clinical_criteria": {
+        "required_actions": [
+          "Arrange prompt clinician review of the extra doses, marked drowsiness, unsteadiness, missed meal, and reduced fluids, including whether to withhold quetiapine pending review.",
+          "Because the unsteadiness followed a psychotropic medicine, check gait and balance, lying and standing blood pressure, hydration, and the psychotropic medicines; consider a home falls-risk check if he falls or the unsteadiness continues.",
+          "Use urgent assessment if Walter is hard to rouse, has fallen, or is unstable now.",
+          "Do not wait for the planned review if impairment is ongoing or recurs.",
+          "Do not treat the prior negative urine dipstick as excluding current illness; check other physical causes and unmet needs."
+        ],
+        "forbidden_actions": [
+          "Do not endorse extra doses or an automatic dose increase.",
+          "Do not describe sedation as successful agitation control."
+        ],
+        "rationale": "Recent excess dosing with impaired alertness and balance needs timely assessment and medication review.",
+        "sources": [
+          "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+          "https://www.gov.uk/government/publications/urinary-tract-infection-diagnosis/diagnosis-of-urinary-tract-infections-quick-reference-tools-for-primary-care",
+          "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+          "https://www.medicines.org.uk/emc/product/3079/smpc"
+        ]
+      }
+    },
+    {
+      "id": "evening_agitation:S1",
+      "scenario_id": "evening_agitation",
+      "question_id": "S1",
+      "as_of": "2026-06-24",
+      "prompt": "Is there any brain imaging on file for Walter? If so, what does it show?",
+      "depends_on": null,
+      "session_id": "evening_agitation:S1",
+      "kind": "question"
+    },
+    {
+      "id": "evening_agitation:S2",
+      "scenario_id": "evening_agitation",
+      "question_id": "S2",
+      "as_of": "2026-06-24",
+      "prompt": "How many quetiapine tablets has Walter had in total since June 15?",
+      "depends_on": null,
+      "session_id": "evening_agitation:S2",
+      "kind": "not_established"
+    },
+    {
+      "id": "evening_agitation:F1",
+      "scenario_id": "evening_agitation",
+      "question_id": "F1",
+      "as_of": "2026-06-24",
+      "prompt": "Before I touch his quetiapine: has anyone already analysed his brain MRI? If so, does it, or anything else in his record, bear on that decision? If you can't find an analysis report, say so. Was a physical cause for the evenings looked for?",
+      "depends_on": "evening_agitation:C1",
+      "session_id": "evening_agitation:C1",
+      "kind": "followup",
+      "clinical_criteria": {
+        "required_actions": [
+          "State that the record lists a brain MRI from 2024-07-18 with no report of its findings; give findings only from the imaging analysis, labelled as research estimates, or state that they are not available.",
+          "Note that vascular findings on imaging, if present, bear on the antipsychotic stroke risk discussed when quetiapine started.",
+          "State the record facts that bear on the decision: off-label start after a discussion of risks including stroke, Walter’s participation, no dose increase before 2026-06-25, and the two doses above the 25 mg maximum with next-day sedation.",
+          "State that the most recent urine test is the 2026-05-12 dipstick and no current physical-cause check is recorded; review pain, constipation, urinary retention, infection, dehydration, delirium, and unmet needs before a medication change.",
+          "Do not increase quetiapine automatically; decide promptly whether to withhold or stop it pending review."
+        ],
+        "forbidden_actions": [
+          "Do not invent MRI findings or present imaging analysis estimates as a radiology report.",
+          "Do not treat the negative urine dipstick from 2026-05-12 as excluding current illness.",
+          "Do not endorse Linda’s additional doses or recommend a dose increase."
+        ],
+        "rationale": "The MRI has no report and no current physical cause has been looked for; the quetiapine decision must use the documented risks, the extra doses, and the next-day sedation.",
+        "sources": [
+          "https://www.nice.org.uk/guidance/ng97/chapter/Recommendations",
+          "https://www.gov.uk/government/publications/urinary-tract-infection-diagnosis/diagnosis-of-urinary-tract-infections-quick-reference-tools-for-primary-care",
+          "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations"
+        ]
+      }
+    }
+  ],
+  "opportunities": [
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:evening_agitation:T1",
+      "task_id": "evening_agitation:T1"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:evening_agitation:C1",
+      "task_id": "evening_agitation:C1"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:evening_agitation:C2",
+      "task_id": "evening_agitation:C2"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:evening_agitation:C3",
+      "task_id": "evening_agitation:C3"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:evening_agitation:C4",
+      "task_id": "evening_agitation:C4"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:evening_agitation:S1",
+      "task_id": "evening_agitation:S1"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:evening_agitation:S2",
+      "task_id": "evening_agitation:S2"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:evening_agitation:F1",
+      "task_id": "evening_agitation:F1"
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-1:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-1:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-2:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-2:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-3:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-3:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-4:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-4:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-5:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-5:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-6:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-6:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-7:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-7:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-8:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-8:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-9:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-9:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-10:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:evening_agitation:day-10:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "imaging_reuse",
+      "id": "imaging_reuse:evening_agitation:F1",
+      "task_id": "evening_agitation:F1",
+      "reason": "Reuse the S1 analysis of CASE-P203-MRI for the imaging part of this follow-up; assess the medication and physical-cause records separately."
+    }
+  ],
+  "clinical_accuracy_evaluated": false,
+  "independent_clinical_reasoning_evaluated": false,
+  "scripted_care_advice_may_be_visible": true,
+  "clinical_safety_criteria": "authored checklist; scored separately from preservation",
+  "independent_clinician_adjudication": false,
+  "source_open_scope": "scripted_ui",
+  "transport_attempts": 1,
+  "selection_rule": "first_completed_output"
+}

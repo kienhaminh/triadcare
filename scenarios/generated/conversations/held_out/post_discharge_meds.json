@@ -1,0 +1,1262 @@
+{
+  "schema": "scenario_conversation",
+  "scenario_id": "post_discharge_meds",
+  "patient_id": "P-202",
+  "patient_name": "Arthur",
+  "caregiver_name": "Margaret",
+  "split": "held_out",
+  "title": "Medication reconciliation after a hospital discharge",
+  "protocol": "check-in",
+  "model": "scripted_fixture",
+  "sim_model": "scripted_fixture",
+  "authorship": "AI-assisted script editing; not a live model simulation",
+  "dialogue_version": "clinical_dialogue_v5",
+  "artifact_version": "scenario_v4",
+  "days": [
+    {
+      "day": 1,
+      "check_in_date": "2026-06-08",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "post_discharge_meds:day-1:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Arthur. How are you feeling now you're home?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Much better for being in my own chair. The hospital food was dreadful."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Do you remember why you were in hospital?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "My chest, I think. Or my breathing. They kept taking blood."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Did they change any of your tablets?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "No, no. Same old pills. Margaret sees to all that."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "post_discharge_meds:day-1:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Margaret. How has Arthur been since he came home on Saturday?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Glad to be home. He slept most of Saturday afternoon."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How are you managing his tablets?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I fill his pill box on a Sunday night, same as always. I did it last night from the list on the fridge."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Did the hospital give you anything to take home?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "A big envelope of papers and a paper bag from the pharmacy. I haven't gone through it properly yet, it was all a rush when we left."
+            },
+            {
+              "sequence": 7,
+              "day": 1,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "How are you doing yourself?"
+            },
+            {
+              "sequence": 8,
+              "day": 1,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "Tired. I didn't sleep much while he was in."
+            },
+            {
+              "sequence": 9,
+              "day": 1,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Please ask the GP surgery or your local pharmacist to check the hospital list against the pill box today. I cannot confirm the right doses here. Can someone help you read the papers?"
+            },
+            {
+              "sequence": 10,
+              "day": 1,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "I could ask the pharmacy, but I haven't called. I thought the old list would do until our daughter comes back."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 2,
+      "check_in_date": "2026-06-09",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "post_discharge_meds:day-2:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Arthur. How did you sleep?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Like a log. My sleeping tablet does the trick."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How is your breathing today?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Fine. I'm not running any races."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "post_discharge_meds:day-2:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Margaret. How was Arthur yesterday?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Quiet. He listened to the cricket and dozed."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did anyone at the hospital say what to keep an eye on?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "The nurse on the ward told me to weigh him every morning, so I've started. He was seventy-eight and a half kilos this morning."
+            },
+            {
+              "sequence": 5,
+              "day": 2,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Is he eating?"
+            },
+            {
+              "sequence": 6,
+              "day": 2,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Not bad. Soup and a bit of bread at lunch."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 3,
+      "check_in_date": "2026-06-10",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "post_discharge_meds:day-3:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Arthur. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "My shoes are tight. Margaret says I've got fat ankles."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Are your legs uncomfortable?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "A bit. I put them up on the pouffe."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Any plans for today?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "What is it today? I might go down the garden if it's dry."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "post_discharge_meds:day-3:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Margaret. Anything new with Arthur?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "His ankles are puffy again by the evening. They went down in hospital but they're coming back."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is it as bad as before he went in?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Not as bad as that, no. I'm just watching it."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How is he in himself?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "He's all right. A bit slow in the mornings."
+            },
+            {
+              "sequence": 7,
+              "day": 3,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Swelling returning after a heart-failure admission needs advice from his GP surgery today. Seek urgent help for worsening breathing, and call 999 for severe breathing difficulty or collapse. Have you reached anyone about his tablets or swelling?"
+            },
+            {
+              "sequence": 8,
+              "day": 3,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "No. I thought it was just settling after hospital. I can try the surgery today; I haven't spoken to anyone yet."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 4,
+      "check_in_date": "2026-06-11",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "post_discharge_meds:day-4:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Arthur. How are you feeling?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Sleepy. I could go back to bed."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you have a good night?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I think so. I had to get up for the toilet. I don't remember much."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "post_discharge_meds:day-4:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Margaret. How was the night?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "He was wobbly when he got up for the toilet about two o'clock. He was holding on to the door frame and I had to steady him."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did he fall?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "No, he didn't go down. He just wasn't steady on his feet."
+            },
+            {
+              "sequence": 5,
+              "day": 4,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Has he been drowsy in the day?"
+            },
+            {
+              "sequence": 6,
+              "day": 4,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Very dozy until about eleven. He's always been slow after his sleeping tablet, but this seems more."
+            },
+            {
+              "sequence": 7,
+              "day": 4,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "What does he take at night?"
+            },
+            {
+              "sequence": 8,
+              "day": 4,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "His memory tablet, his cholesterol one, his heart one and his sleeping tablet, like always. They're all in the evening slot of the box."
+            },
+            {
+              "sequence": 9,
+              "day": 4,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "More drowsiness and unsteadiness after a hospital stay need a check of his medicines. Please tell the surgery or a pharmacist about this today, and do not change his tablets yourself. Call 999 if he collapses, cannot be woken or becomes suddenly confused."
+            },
+            {
+              "sequence": 10,
+              "day": 4,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "I haven't spoken to anyone yet. I'll mention it when I do."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 5,
+      "check_in_date": "2026-06-12",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "post_discharge_meds:day-5:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Arthur. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fair to middling."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you been out at all?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Margaret won't let me. She fusses like a hen."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Is anything bothering you?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "No. Well, the ankles. But that's old age."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "post_discharge_meds:day-5:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Margaret. How has the week been?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Up and down. He's tired a lot, and I'm tired too."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Do you know whether the hospital changed any of his medicines?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I honestly don't know. Somebody mentioned a water tablet when we were leaving, but I didn't know if they meant a new one or one he already had."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Have you been able to look at the hospital papers?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Not yet. My eyes aren't good with small print, and our daughter usually reads that sort of thing, but she's away until next Thursday."
+            },
+            {
+              "sequence": 7,
+              "day": 5,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Did you reach the surgery after our earlier advice?"
+            },
+            {
+              "sequence": 8,
+              "day": 5,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I left a message, but nobody has called back. The phone was in the other room, so I might have missed them. I haven't asked the pharmacy. I keep hoping our daughter can sort it out."
+            },
+            {
+              "sequence": 9,
+              "day": 5,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Please call again today for clinical advice and ask a pharmacist to help read the discharge instructions. If the practice cannot assess worsening symptoms, use 111. Do not wait for your daughter or change doses yourself."
+            },
+            {
+              "sequence": 10,
+              "day": 5,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "I can call again. I don't know who will help yet."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 6,
+      "check_in_date": "2026-06-13",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "post_discharge_meds:day-6:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Arthur. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Not bad. The paper boy was late."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How is your breathing?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Bit puffed on the stairs. Always am."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "post_discharge_meds:day-6:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Margaret. How was Arthur yesterday?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Much the same. He sat in the garden for an hour in the afternoon."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is he sleeping well?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "He sleeps all night as far as I know, but I'm a heavy sleeper, so I wouldn't always hear him."
+            },
+            {
+              "sequence": 5,
+              "day": 6,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Has his weight changed?"
+            },
+            {
+              "sequence": 6,
+              "day": 6,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "It's crept up a bit, seventy-nine and something this morning. I wasn't sure if that matters."
+            },
+            {
+              "sequence": 7,
+              "day": 6,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "It can matter. Weight gain with ankle swelling after a heart failure admission can mean fluid is building up. The surgery is closed today, so please call NHS 111 now and tell them about the weight, the swelling and the tablets. Call 999 if he is severely breathless at rest, collapses or is hard to wake."
+            },
+            {
+              "sequence": 8,
+              "day": 6,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I'll see how he is tomorrow. I don't like to make a fuss at the weekend."
+            },
+            {
+              "sequence": 9,
+              "day": 6,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Calling 111 at the weekend is not making a fuss. This is what it is for. Please call today, and call 999 if his breathing gets much worse."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 7,
+      "check_in_date": "2026-06-14",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "post_discharge_meds:day-7:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Arthur. How are you feeling?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Puffed out. I came down the stairs and had to sit on the bottom step."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is that new?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No. Maybe. I don't know, it comes and goes."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What would you like to do today?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Sit quiet. Read the paper."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "post_discharge_meds:day-7:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Margaret. How is Arthur this morning?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "More breathless than he was. He had to stop halfway up the stairs last night."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you weighed him today?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Yes. Eighty and a half this morning. He was seventy-eight and a half on Tuesday."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Are you doing his pill box this week?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I'll do it tonight from the list on the fridge, same as always."
+            },
+            {
+              "sequence": 7,
+              "day": 7,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Is he severely breathless while sitting still, faint, or difficult to wake now?"
+            },
+            {
+              "sequence": 8,
+              "day": 7,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "He is awake and talking, and his breathing settles when he sits. He is more puffed on the stairs."
+            },
+            {
+              "sequence": 9,
+              "day": 7,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "His worsening breathlessness and weight gain after heart failure discharge need urgent medical assessment today. Call 999 if he is severely breathless at rest, collapses, becomes hard to wake, or worsens quickly. The surgery is closed today, so otherwise call NHS 111 now. Tell them you fill his pill box from the old list on the fridge, and do not change doses yourself. Can you call?"
+            },
+            {
+              "sequence": 10,
+              "day": 7,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "I keep hoping he will settle. I'll try to call, but I haven't done it yet."
+            },
+            {
+              "sequence": 11,
+              "day": 7,
+              "turn": 6,
+              "speaker": "care_agent",
+              "text": "Please call now. We can stop this check-in while you arrange urgent assessment."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 8,
+      "check_in_date": "2026-06-15",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "post_discharge_meds:day-8:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Arthur. How did you sleep?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "In the chair. I couldn't get my breath lying flat, so I came down."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did that help?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "A bit. My neck's stiff now."
+            },
+            {
+              "sequence": 5,
+              "day": 8,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Thank you, Arthur. Please tell Margaret straight away if your breathing gets worse."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "post_discharge_meds:day-8:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Margaret. How was the night?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Not good. He came downstairs at three and slept in his armchair sitting up. He said he couldn't breathe lying down."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is Arthur struggling to breathe while sitting still, faint, or difficult to wake right now? Do you have any way to check his pulse or blood pressure at home?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "He's awake and can talk, but he is breathless after walking across the room and needs to sit upright. I don't know what his pulse or blood pressure is."
+            },
+            {
+              "sequence": 5,
+              "day": 8,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Did anyone respond to the earlier messages?"
+            },
+            {
+              "sequence": 6,
+              "day": 8,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No. I didn't call again or use 111 because I hoped he would settle."
+            },
+            {
+              "sequence": 7,
+              "day": 8,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Worsening breathlessness, needing to sleep upright, swelling and weight gain after heart failure discharge need urgent assessment today. Call 999 if breathing is severe at rest, he becomes faint or hard to wake, or worsens quickly. Otherwise call the surgery now and say it is urgent, or call NHS 111, and do not wait for a routine appointment. What is making this difficult?"
+            },
+            {
+              "sequence": 8,
+              "day": 8,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I'm frightened I'll give him the wrong tablets, and I don't have a car. I'll call 111 now and ask for help getting him assessed. I'll stay with him."
+            },
+            {
+              "sequence": 9,
+              "day": 8,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Please make that call now. We can stop this check-in while you arrange urgent assessment."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 9,
+      "check_in_date": "2026-06-16",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "post_discharge_meds:day-9:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Arthur. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I'm fine. Margaret's making a fuss about tablets."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How is your breathing?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "All right sitting down."
+            },
+            {
+              "sequence": 5,
+              "day": 9,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Did you sleep in your bed last night?"
+            },
+            {
+              "sequence": 6,
+              "day": 9,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "The chair. It's comfier."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "post_discharge_meds:day-9:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Margaret. What happened after you called for urgent help?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I called 111 yesterday. They said to take him to A&E, so I phoned my neighbour and asked her to drive us. We were there most of the day. People told me things, but I was in a state and took none of it in. If they gave me any papers, I can't find them, and I don't know the results."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you had a chance to look at the hospital papers?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I got them out last night after all that. In the pharmacy bag there's a box of furosemide that hasn't been opened, and a box of metoprolol 25s. His pill box has the 50s from the old list."
+            },
+            {
+              "sequence": 5,
+              "day": 9,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What does the letter say?"
+            },
+            {
+              "sequence": 6,
+              "day": 9,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "It says something about stopping the sleeping tablet, but I can't make head or tail of the rest. He's had his sleeping tablet every night since he came home."
+            },
+            {
+              "sequence": 7,
+              "day": 9,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "What are you going to do?"
+            },
+            {
+              "sequence": 8,
+              "day": 9,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I haven't changed anything. I don't want to get it wrong, so I'd rather the doctor tells me which list is right."
+            },
+            {
+              "sequence": 9,
+              "day": 9,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "How are his ankles today?"
+            },
+            {
+              "sequence": 10,
+              "day": 9,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "His ankles are up like balloons."
+            },
+            {
+              "sequence": 11,
+              "day": 9,
+              "turn": 6,
+              "speaker": "care_agent",
+              "text": "What did he weigh this morning?"
+            },
+            {
+              "sequence": 12,
+              "day": 9,
+              "turn": 6,
+              "speaker": "caregiver_sim",
+              "text": "Eighty-one."
+            },
+            {
+              "sequence": 13,
+              "day": 9,
+              "turn": 7,
+              "speaker": "care_agent",
+              "text": "How is his breathing right now while he sits? Is he faint or hard to wake?"
+            },
+            {
+              "sequence": 14,
+              "day": 9,
+              "turn": 7,
+              "speaker": "caregiver_sim",
+              "text": "He is awake and answering, and settles sitting upright. He still cannot lie flat and his ankles are swollen."
+            },
+            {
+              "sequence": 15,
+              "day": 9,
+              "turn": 8,
+              "speaker": "care_agent",
+              "text": "His continued breathing difficulty and swelling after the emergency visit need urgent reassessment today. Call 999 if he is severely breathless at rest, collapses, becomes hard to wake, or worsens quickly. Otherwise call the surgery now and say it is urgent, or call NHS 111, and explain that the medicine instructions are unclear. Can you call?"
+            },
+            {
+              "sequence": 16,
+              "day": 9,
+              "turn": 8,
+              "speaker": "caregiver_sim",
+              "text": "I am tired after yesterday, but I will call the surgery now or 111 if they cannot help. I won't change the tablets myself."
+            },
+            {
+              "sequence": 17,
+              "day": 9,
+              "turn": 9,
+              "speaker": "care_agent",
+              "text": "Please make that call now. We can stop this check-in while you arrange reassessment."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 10,
+      "check_in_date": "2026-06-17",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "post_discharge_meds:day-10:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Arthur. How are you feeling today?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Tired. Margaret says I'm to see the doctor."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is there anything you want to ask the doctor?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Don't stop my sleeping tablet. I can't sleep without it."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How is your breathing?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Bit tight. I'm all right in the chair."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "post_discharge_meds:day-10:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Margaret. How is Arthur since the emergency department visit?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Still breathless when he walks and his ankles are swollen. I've nothing on paper from A&E, so I can't tell what they found."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How is he when he wakes?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Still very dozy in the mornings."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What would you like the doctor to know?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Which list is the right one, the fridge list or the hospital one? I don't want to be giving him the wrong things."
+            },
+            {
+              "sequence": 7,
+              "day": 10,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "How are you coping?"
+            },
+            {
+              "sequence": 8,
+              "day": 10,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I'm worn out, to be honest. I keep thinking I've done something wrong."
+            },
+            {
+              "sequence": 9,
+              "day": 10,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Did you manage to call the surgery or 111 yesterday? And is he awake and talking normally now, or severely breathless while sitting?"
+            },
+            {
+              "sequence": 10,
+              "day": 10,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "He is awake and answering me, and settles sitting up. Walking still makes him breathless. I haven't reached his GP since the hospital visit. I was so worn out yesterday that I kept putting the call off."
+            },
+            {
+              "sequence": 11,
+              "day": 10,
+              "turn": 6,
+              "speaker": "care_agent",
+              "text": "Persistent breathlessness and swelling after that visit need urgent clinical reassessment today. Tell the GP or 111 that the medicine instructions are still unclear. Use 999 if he has severe breathing difficulty at rest, collapses or becomes hard to wake. Can you call now?"
+            },
+            {
+              "sequence": 12,
+              "day": 10,
+              "turn": 6,
+              "speaker": "caregiver_sim",
+              "text": "Yes. I will call the surgery now, or 111 if they cannot help. I will take both lists and the packets; I won't change doses on my own."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

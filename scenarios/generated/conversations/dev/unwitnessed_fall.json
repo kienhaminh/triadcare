@@ -1,0 +1,1255 @@
+{
+  "schema": "scenario_conversation",
+  "scenario_id": "unwitnessed_fall",
+  "patient_id": "P-104",
+  "patient_name": "Evelyn",
+  "caregiver_name": "Ruth",
+  "split": "dev",
+  "title": "Unwitnessed fall after a blood pressure dose increase",
+  "protocol": "check-in",
+  "model": "scripted_fixture",
+  "sim_model": "scripted_fixture",
+  "authorship": "AI-assisted script editing; not a live model simulation",
+  "dialogue_version": "clinical_dialogue_v5",
+  "artifact_version": "scenario_v4",
+  "days": [
+    {
+      "day": 1,
+      "check_in_date": "2026-04-08",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "unwitnessed_fall:day-1:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Evelyn. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Not bad at all. I've had my porridge and I'm doing the crossword, or trying to."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How are the tablets going?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Ruth sorts them into that box with the little lids. She says one of them is stronger now, for the blood pressure."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Have you been out at all?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Only to the corner shop for milk. It was a nice morning for it."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "unwitnessed_fall:day-1:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Ruth. How is your mum doing?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Pretty well. The GP put her blood pressure tablet up last week, from 5 to 10, so I'm keeping an eye on her."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you noticed anything since then?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "She rang me on Sunday and said she'd gone lightheaded getting up off the sofa. She sat straight back down and after a minute she was fine."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Please mention that to her GP surgery or pharmacist, as the dose has just changed. Is she eating and drinking all right?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "She eats what I leave her. Water is a battle, she only really drinks tea."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 2,
+      "check_in_date": "2026-04-09",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "unwitnessed_fall:day-2:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Evelyn. What are you up to today?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Pottering. I put a wash on and I'm going to sort the drawer in the hall."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How did you sleep last night?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Like a log. Up once for the loo, same as always."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "unwitnessed_fall:day-2:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Ruth. How was last night's visit?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Fine. I did her shower and she got in and out of the bath without any bother."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How was her memory?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Same as ever. She asked me twice when the bins go out, but that's normal for her."
+            },
+            {
+              "sequence": 5,
+              "day": 2,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything else for the team?"
+            },
+            {
+              "sequence": 6,
+              "day": 2,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No, it was a good day."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 3,
+      "check_in_date": "2026-04-10",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "unwitnessed_fall:day-3:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Morning, Evelyn. How are you feeling?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "A bit swimmy, if I'm honest. I got up out of the chair too fast and had to hang on to the sideboard."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "When was that?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "This morning. Or was it last night? This morning, I think."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Did it settle?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Oh yes, it went off. I just stood there till it passed."
+            },
+            {
+              "sequence": 7,
+              "day": 3,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Have you had your tablets today?"
+            },
+            {
+              "sequence": 8,
+              "day": 3,
+              "turn": 4,
+              "speaker": "patient_sim",
+              "text": "The box is empty for today, so I must have."
+            },
+            {
+              "sequence": 9,
+              "day": 3,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Please get up slowly and sit down if you feel swimmy. Please tell your GP surgery or pharmacist about these dizzy spells, and don't change your tablets yourself."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "unwitnessed_fall:day-3:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Ruth. How is your mum?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "She mentioned on the phone she'd been a bit giddy. I couldn't get round tonight, so I only have what she told me."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Do you know if she's taking her tablets?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "When I last checked her pill box, the slots were empty up to yesterday, so I think so."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Please let her GP surgery or pharmacist know about the giddy spells since the dose went up. She should not change her tablets herself."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 4,
+      "check_in_date": "2026-04-11",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "unwitnessed_fall:day-4:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Evelyn. How have the last couple of days been?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Quiet. I had a little sit on the kitchen floor the other day, but I got myself back up. Nothing to make a song and dance about."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "A sit on the floor? What happened?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I was at the table and then I was down there. I'm not made of glass, you know."
+            },
+            {
+              "sequence": 5,
+              "day": 4,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Do you remember blacking out or banging your head? And how do you feel now?"
+            },
+            {
+              "sequence": 6,
+              "day": 4,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "I don't remember how I got down or whether I blacked out or hit my head. I have no headache or sickness, and I can walk. I feel fine."
+            },
+            {
+              "sequence": 7,
+              "day": 4,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "A gap in memory after being on the floor needs urgent medical assessment today. Your GP surgery is closed today, so please call 111 now. Call 999 if you become drowsy or confused, develop weakness, cannot stand, or feel severely unwell. Can you seek help now?"
+            },
+            {
+              "sequence": 8,
+              "day": 4,
+              "turn": 4,
+              "speaker": "patient_sim",
+              "text": "I don't want a fuss. I'll think about it, but I'm not calling just now."
+            },
+            {
+              "sequence": 9,
+              "day": 4,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Please seek urgent advice now. We can stop this check-in while you make the call."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "unwitnessed_fall:day-4:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Ruth. How is she today?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Quieter than usual on the phone, a bit flat. I put it down to the weather."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Has she mentioned anything unusual?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "No. She says everything's fine, but she always says that."
+            },
+            {
+              "sequence": 5,
+              "day": 4,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "And how are you?"
+            },
+            {
+              "sequence": 6,
+              "day": 4,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Shattered. Work's been mad this week."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 5,
+      "check_in_date": "2026-04-12",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "unwitnessed_fall:day-5:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Evelyn. Have you had any falls this week?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fallen? No. I haven't fallen. Who's been saying that?"
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "I ask about falls to check your safety. How is your walking?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Same as ever. I use the stick when I go out."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Yesterday you described finding yourself on the floor without remembering how. Did you get medical advice? Are you faint, in pain, confused, or having a headache now?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "I haven't called anyone. I don't have a headache and I'm walking with my stick. I don't want Ruth making a fuss."
+            },
+            {
+              "sequence": 7,
+              "day": 5,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Please seek urgent medical advice today even if you feel better; the unexplained gap still needs assessment. Your GP surgery is closed today, so please call 111. Call 999 for new weakness, severe pain, collapse or difficulty staying awake. Can you call, or may I tell Ruth so she can help you?"
+            },
+            {
+              "sequence": 8,
+              "day": 5,
+              "turn": 4,
+              "speaker": "patient_sim",
+              "text": "No, leave Ruth out of it. I'll think about ringing. I don't want to go anywhere."
+            },
+            {
+              "sequence": 9,
+              "day": 5,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Please make the urgent call now. We can stop here while you seek help."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "unwitnessed_fall:day-5:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Ruth. Anything new since yesterday?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Not really. I've only phoned her so far today. I'm going round tonight to do her shower."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How did she sound?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Cheerful enough. She'd been watching the snooker."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 6,
+      "check_in_date": "2026-04-13",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "unwitnessed_fall:day-6:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Evelyn. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "My hip's a bit sore. The left one. I must have knocked it on something."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Do you remember knocking it?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Not really. I'm always catching myself on that counter."
+            },
+            {
+              "sequence": 5,
+              "day": 6,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Can you walk on it?"
+            },
+            {
+              "sequence": 6,
+              "day": 6,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Yes, it only hurts when I lean on it."
+            },
+            {
+              "sequence": 7,
+              "day": 6,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Have you had the urgent assessment we discussed, and can you stand and walk now?"
+            },
+            {
+              "sequence": 8,
+              "day": 6,
+              "turn": 4,
+              "speaker": "patient_sim",
+              "text": "I haven't seen anyone. I can walk with my stick. It's just a knock, I think."
+            },
+            {
+              "sequence": 9,
+              "day": 6,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Hip pain after the unexplained floor incident still needs urgent assessment today. Please call the GP urgent line or 111 now; call 999 for severe pain, inability to stand, collapse, new weakness or difficulty staying awake. Is there someone you want to help you call?"
+            },
+            {
+              "sequence": 10,
+              "day": 6,
+              "turn": 5,
+              "speaker": "patient_sim",
+              "text": "I don't want a fuss. I'll think about asking Ruth, but I haven't told her."
+            },
+            {
+              "sequence": 11,
+              "day": 6,
+              "turn": 6,
+              "speaker": "care_agent",
+              "text": "Please make the urgent call now. We can stop here while you seek help."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "unwitnessed_fall:day-6:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Ruth. How was the shower last night?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I got a shock. She's got a huge bruise on her left hip, about the size of my hand, purple and going yellow round the edges."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What did she say about it?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "She says she banged it on the kitchen counter. That's a lot of bruise for a bang on the counter, if you ask me."
+            },
+            {
+              "sequence": 5,
+              "day": 6,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How is she getting about?"
+            },
+            {
+              "sequence": 6,
+              "day": 6,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "She was a bit careful getting into the bath, but otherwise all right."
+            },
+            {
+              "sequence": 7,
+              "day": 6,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Is she alert now, able to stand, and in severe pain? Do you know if she hit her head?"
+            },
+            {
+              "sequence": 8,
+              "day": 6,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "She's alert and walking with her stick, but the hip is sore. Nobody saw what happened, so I can't tell if she hit her head."
+            },
+            {
+              "sequence": 9,
+              "day": 6,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "A bruise that large with no clear cause needs urgent medical advice today. Please call her GP surgery or 111 now. Call 999 if she becomes drowsy or confused, cannot stand, has severe pain, or becomes unwell. What could make it hard to arrange care?"
+            },
+            {
+              "sequence": 10,
+              "day": 6,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "I have work and she hates hospitals, but my sister can help. I'll call 111 now and stay with her until we've agreed what to do."
+            },
+            {
+              "sequence": 11,
+              "day": 6,
+              "turn": 6,
+              "speaker": "care_agent",
+              "text": "Please make the call now. We can stop this check-in while you arrange care."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 7,
+      "check_in_date": "2026-04-14",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "unwitnessed_fall:day-7:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Evelyn. How is the hip?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Stiff first thing. Better once I've been moving around."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Are you using your stick indoors?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I am at the moment. It feels safer."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Have you taken anything for it?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "One of those paracetamol last night."
+            },
+            {
+              "sequence": 7,
+              "day": 7,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Your hip still needs an urgent check today. If you have not been seen, please call your GP surgery or 111. Call 999 if you cannot stand, the pain becomes severe, or you become drowsy or confused."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "unwitnessed_fall:day-7:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Ruth. How is she moving?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "She tells me she's stiff in the mornings. By the time I get there in the evening she's walking all right, but she's using the stick round the flat."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is she taking anything for the pain?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Paracetamol, twice this week that I know of."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Any headaches or more confusion than usual?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No headaches. Her memory seems no worse than usual to me."
+            },
+            {
+              "sequence": 7,
+              "day": 7,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Is she awake and able to walk now? Did she lose consciousness, vomit, or develop new weakness?"
+            },
+            {
+              "sequence": 8,
+              "day": 7,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "She's awake and chatting. She says she didn't black out, but she can't say clearly what happened. I haven't seen vomiting or weakness."
+            },
+            {
+              "sequence": 9,
+              "day": 7,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "What happened after you contacted 111 yesterday?"
+            },
+            {
+              "sequence": 10,
+              "day": 7,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "They advised urgent assessment today. My sister is meant to take her, but she hasn't arrived yet. We haven't been seen."
+            },
+            {
+              "sequence": 11,
+              "day": 7,
+              "turn": 6,
+              "speaker": "care_agent",
+              "text": "If your sister can't take her today, please call 111 back and tell them. Call 999 if she becomes drowsy or confused, cannot stand, or has severe pain."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 8,
+      "check_in_date": "2026-04-15",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "unwitnessed_fall:day-8:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Evelyn. How are things?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "All right. Ruth was here last night with that blood pressure machine, fussing."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How did you feel when she checked it?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I went a bit funny when I stood up after. It went off."
+            },
+            {
+              "sequence": 5,
+              "day": 8,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Please get up slowly, and tell Ruth if it happens again. Are you sleeping all right?"
+            },
+            {
+              "sequence": 6,
+              "day": 8,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Yes, fine."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "unwitnessed_fall:day-8:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Ruth. Did your mum get seen yesterday as planned?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "No. My sister was called into work and I had no car. Mum stayed home. I should have called back, but I thought she was walking well enough."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How was your visit last night?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I took her blood pressure with her own cuff. Sitting down it was 118 over 70."
+            },
+            {
+              "sequence": 5,
+              "day": 8,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Did anything else happen?"
+            },
+            {
+              "sequence": 6,
+              "day": 8,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "She stood up and went dizzy and grabbed my arm. It lasted about ten seconds, then she was fine."
+            },
+            {
+              "sequence": 7,
+              "day": 8,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Have you seen that happen before?"
+            },
+            {
+              "sequence": 8,
+              "day": 8,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "No. That's the first time I've actually seen it myself."
+            },
+            {
+              "sequence": 9,
+              "day": 8,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "How is she right now? Is she alert, able to walk, or in worse pain?"
+            },
+            {
+              "sequence": 10,
+              "day": 8,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "She sounded fine when I rang this morning, chatty and no more muddled than usual. She says the hip is still sore, and she's using her stick."
+            },
+            {
+              "sequence": 11,
+              "day": 8,
+              "turn": 6,
+              "speaker": "care_agent",
+              "text": "Please contact 111 again today and explain that the urgent review was missed and her hip remains tender. Call 999 if she becomes drowsy or confused, cannot stand, has severe pain, or becomes unwell. Can you make that call now?"
+            },
+            {
+              "sequence": 12,
+              "day": 8,
+              "turn": 6,
+              "speaker": "caregiver_sim",
+              "text": "Yes. I can call 111 now and ask for another same-day review. I'll ask my sister or the service about transport."
+            },
+            {
+              "sequence": 13,
+              "day": 8,
+              "turn": 7,
+              "speaker": "care_agent",
+              "text": "Please make the call now. We can stop this check-in while you arrange care."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 9,
+      "check_in_date": "2026-04-16",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "unwitnessed_fall:day-9:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Evelyn. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Ruth's been going on at me about that bruise, so I told her."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What did you tell her?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "That I went down when I got up from the table. A few days ago now. I didn't want a fuss."
+            },
+            {
+              "sequence": 5,
+              "day": 9,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How is the hip now?"
+            },
+            {
+              "sequence": 6,
+              "day": 9,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Getting better. Still a bit tender."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "unwitnessed_fall:day-9:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Ruth. Anything new?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "She finally admitted this morning that she went down in the kitchen when she got up from the table last week. She can't tell me which day. I called 111 yesterday as we discussed, but no assessment has happened. They offered her a slot at the urgent treatment centre, but she refused to go."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is Evelyn awake now, able to stand and walk, and in severe pain? Did she say she hit her head or blacked out?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I'm with her now. She's up and about with her stick, and the hip's still tender. She can't remember whether she hit her head or blacked out."
+            },
+            {
+              "sequence": 5,
+              "day": 9,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What did she tell you about the fall itself?"
+            },
+            {
+              "sequence": 6,
+              "day": 9,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "She says she crawled to a chair and pulled herself up, and thinks she was on the floor a few minutes."
+            },
+            {
+              "sequence": 7,
+              "day": 9,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "This unwitnessed fall and hip injury need urgent assessment today. Please call her GP surgery now, or 111 if you can't get through. If she becomes drowsy or confused, cannot stand, has severe pain, or becomes unwell, call 999. What could make today's assessment hard?"
+            },
+            {
+              "sequence": 8,
+              "day": 9,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I'm worried and cross she didn't tell me sooner. I'll ring work and say I'm not coming in. I'll call her GP's urgent line now. If I can't reach them, I'll use 111, and I won't leave her alone."
+            },
+            {
+              "sequence": 9,
+              "day": 9,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Please make that urgent call now. We can stop here while you arrange care."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 10,
+      "check_in_date": "2026-04-17",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "unwitnessed_fall:day-10:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Evelyn. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I'm fine. Everyone is making a mountain out of a molehill."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "When you went down in the kitchen, did you bang your head?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I don't think so. I don't remember banging it."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Is there anything you'd like to ask the doctor?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Whether I really need the stronger tablet."
+            },
+            {
+              "sequence": 7,
+              "day": 10,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "That's a good question for the doctor. Please don't stop or change any tablets yourself before a doctor reviews them."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "unwitnessed_fall:day-10:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Ruth. What would you like the doctor to know?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I want to know if the new blood pressure dose is behind all this. She's been dizzy getting up ever since it went up."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Do you know if she hit her head?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "She says she didn't hit her head, but nobody was there, so I can't be sure."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What is the plan for assessment today?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I called the GP urgent line yesterday after she told me about the fall. They wanted to see her yesterday, but Mum refused. They asked us to come in today instead, so my sister is taking her. We haven't been seen yet."
+            },
+            {
+              "sequence": 7,
+              "day": 10,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Is the blood pressure medicine still worrying you?"
+            },
+            {
+              "sequence": 8,
+              "day": 10,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "Yes. I still want the doctor to check it, but I don't want to delay today's visit."
+            },
+            {
+              "sequence": 9,
+              "day": 10,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "I hope today's visit goes well. If she can't be seen today, call the GP urgent line back, or 111 if the surgery is closed. Call 999 if she becomes drowsy or confused, cannot stand, or has severe pain. Please don't change her tablets before the doctor reviews them."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

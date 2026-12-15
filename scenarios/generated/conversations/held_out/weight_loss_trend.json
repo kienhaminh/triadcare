@@ -1,0 +1,1024 @@
+{
+  "schema": "scenario_conversation",
+  "scenario_id": "weight_loss_trend",
+  "patient_id": "P-201",
+  "patient_name": "Agnes",
+  "caregiver_name": "Daniel",
+  "split": "held_out",
+  "title": "Gradual weight loss with unobserved weekday lunches",
+  "protocol": "check-in",
+  "model": "scripted_fixture",
+  "sim_model": "scripted_fixture",
+  "authorship": "AI-assisted script editing; not a live model simulation",
+  "dialogue_version": "clinical_dialogue_v5",
+  "artifact_version": "scenario_v4",
+  "days": [
+    {
+      "day": 1,
+      "check_in_date": "2026-06-01",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "weight_loss_trend:day-1:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Agnes. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine. Same as always."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you had some breakfast?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Daniel made me toast. I had some of it."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What are your plans for the day?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Oh, the telly. Maybe the garden if it stays dry."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "weight_loss_trend:day-1:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Daniel. How has your mother been?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Much the same. The clinic said last month she's lost weight, so I'm trying to keep an eye on it."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How do her meals usually go?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I'm out at work from half seven until about six, so I only see her breakfast and her tea. I leave her a sandwich in the fridge for lunch."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How was her tea tonight?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "She ate most of it. Fish fingers and peas."
+            },
+            {
+              "sequence": 7,
+              "day": 1,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "And how are you managing?"
+            },
+            {
+              "sequence": 8,
+              "day": 1,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "Fine. Work's busy, that's all."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 2,
+      "check_in_date": "2026-06-02",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "weight_loss_trend:day-2:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Agnes. How did you sleep?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "All right. I woke up once."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What did you do yesterday afternoon?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Sat in the garden. It was nice."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "weight_loss_trend:day-2:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Daniel. How was today?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "When I got in tonight the sandwich I'd left was still in the fridge, still in its wrapper."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did she say anything about it?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "She said she'd had something. I don't know what, there wasn't anything else missing."
+            },
+            {
+              "sequence": 5,
+              "day": 2,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Did she eat her tea?"
+            },
+            {
+              "sequence": 6,
+              "day": 2,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Yes, she ate her tea fine."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 3,
+      "check_in_date": "2026-06-03",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "weight_loss_trend:day-3:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Agnes. Did you have lunch yesterday?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Yes. A bit of fish, I think."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How is your appetite these days?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Fine. I'm not a big eater."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything bothering you?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "No. My knees, a bit."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "weight_loss_trend:day-3:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Daniel. How has she been?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Good mood. She ate all her tea tonight, shepherd's pie, and had pudding as well."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What about lunch?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I haven't looked yet, to be honest. I'll check the fridge."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything else for the team?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No, a decent day."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 4,
+      "check_in_date": "2026-06-04",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "weight_loss_trend:day-4:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Agnes. How are you getting on with your meals?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I still eat normally. I don't know why everyone keeps asking."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Do you ever skip lunch?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No. Well, sometimes I'm not hungry. Then I have a biscuit."
+            },
+            {
+              "sequence": 5,
+              "day": 4,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How are you feeling in yourself?"
+            },
+            {
+              "sequence": 6,
+              "day": 4,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Fine."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "weight_loss_trend:day-4:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Daniel. Any news?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "The lunch plate was in the sink tonight, washed. So maybe she ate it, I can't tell."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How was the evening?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Quiet. We watched a quiz show."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 5,
+      "check_in_date": "2026-06-05",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "weight_loss_trend:day-5:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Agnes. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Not bad. A bit cold."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Are you warm enough in what you're wearing?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "These trousers are Daniel's fault, he bought them too big."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Have you been out?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Not yet."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "weight_loss_trend:day-5:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Daniel. How did she seem today?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Fine. Her trousers are hanging off her, though. I put a new hole in her belt a few weeks back."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Any coughing or trouble swallowing when she eats?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "No coughing or choking at tea. She eats slowly, but she always has."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How are you doing? If caring gets harder, you can ask the council for a carer's assessment."
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Bit tired. Glad it's the weekend."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 6,
+      "check_in_date": "2026-06-06",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "weight_loss_trend:day-6:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Agnes. What are you doing this weekend?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Daniel's home. He fusses."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How did you sleep?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Fine."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "weight_loss_trend:day-6:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Daniel. Do you have a way to weigh her at home?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "We haven't got bathroom scales. I don't know what she weighs now."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Anything new today?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "No, nothing new. I'm around more at the weekend, so I can see her lunch."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 7,
+      "check_in_date": "2026-06-07",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "weight_loss_trend:day-7:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Agnes. How has your weekend been?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "It's been all right. Daniel cooked."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you eat what he made?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I ate my dinner. Most of it."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything you'd like to tell the doctor?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "No."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "weight_loss_trend:day-7:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Daniel. How did lunch go?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I was home all day yesterday. At lunch she ate about half a sandwich and said she wasn't hungry."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "And today?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Today we had a roast at one and she ate a fair bit of it, slowly."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything else?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No, a calm weekend."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 8,
+      "check_in_date": "2026-06-08",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "weight_loss_trend:day-8:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Agnes. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine, dear."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you had a drink this morning?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "A cup of tea."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "weight_loss_trend:day-8:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Daniel. Looking back at last week, how did the lunches go?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Thinking back over last week, three of the lunches I left were still in the fridge when I got home. The other two plates were washed up, so I don't know if she ate them or threw them out."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Has anyone else seen her at lunchtime?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "No. There's nobody with her in the day."
+            },
+            {
+              "sequence": 5,
+              "day": 8,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How was tea tonight?"
+            },
+            {
+              "sequence": 6,
+              "day": 8,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Fine. She ate it."
+            },
+            {
+              "sequence": 7,
+              "day": 8,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Thank you, Daniel. It may help to let her GP surgery know about the lunches."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 9,
+      "check_in_date": "2026-06-09",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "weight_loss_trend:day-9:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Agnes. Any aches or pains?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "My bottom teeth are sore. The plate one."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What do you notice when you wear it, and have you had it checked?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Sometimes it rubs at the bottom. I take it out. I haven't been to the dentist for it lately."
+            },
+            {
+              "sequence": 5,
+              "day": 9,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Have you been out today?"
+            },
+            {
+              "sequence": 6,
+              "day": 9,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Not yet."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "weight_loss_trend:day-9:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Daniel. How was today?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "She took her bottom denture out at tea again tonight and said it rubs. She left the crusts and most of the meat."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How long has that been going on?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I've noticed it a few times, maybe the last couple of weeks. I don't know how she manages at lunch."
+            },
+            {
+              "sequence": 5,
+              "day": 9,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything else?"
+            },
+            {
+              "sequence": 6,
+              "day": 9,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 10,
+      "check_in_date": "2026-06-10",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "weight_loss_trend:day-10:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Agnes. How are you feeling?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine. Everyone's making a fuss about my dinners."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Would it help to have someone pop in at lunchtime?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I don't need anybody making my lunch. I'm not an invalid."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What would you like left ready for your lunch?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "I can manage a bit of soup or a soft egg if it's there. I don't want a stranger coming in to feed me."
+            },
+            {
+              "sequence": 7,
+              "day": 10,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Anything you'd like to ask the doctor?"
+            },
+            {
+              "sequence": 8,
+              "day": 10,
+              "turn": 4,
+              "speaker": "patient_sim",
+              "text": "No. Only about my teeth."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "weight_loss_trend:day-10:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Daniel. What would you like the doctor to know?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Is it just the dementia, or should someone be looking for another cause? And should I get someone in at lunchtime?"
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How does your mother feel about that?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "She won't hear of it. But I can't be here in the day."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What can you tell us about what she actually eats while you are at work?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Only what I said on Monday. Three sandwiches still wrapped, two plates washed, and I don't know if she ate those or threw them out. I've no idea what she eats or drinks in the day, really."
+            },
+            {
+              "sequence": 7,
+              "day": 10,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Thank you, Daniel. If she gets other new symptoms with the weight loss, such as being sick, tummy pain, a change in her bowels or a new cough, contact the surgery the same day, or call 111 when it's closed. Could you also ask her what she'd like left for lunch, and whether she wants help to see a dentist?"
+            },
+            {
+              "sequence": 8,
+              "day": 10,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "Yes, I'll offer her soup or something soft and ask her about the dentist. I haven't called the surgery yet, and I don't know who will arrange the weight review. I can't promise she'll eat it."
+            },
+            {
+              "sequence": 9,
+              "day": 10,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "I can't see her appointments from here. Can you contact the surgery today about the weight review and tell us what they say?"
+            },
+            {
+              "sequence": 10,
+              "day": 10,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "I can call today. I'll let you know what they say. I don't know if the weight review's booked, and nothing's sorted for the dentist or at lunchtime."
+            },
+            {
+              "sequence": 11,
+              "day": 10,
+              "turn": 6,
+              "speaker": "care_agent",
+              "text": "Anything else?"
+            },
+            {
+              "sequence": 12,
+              "day": 10,
+              "turn": 6,
+              "speaker": "caregiver_sim",
+              "text": "No, that's the main thing."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

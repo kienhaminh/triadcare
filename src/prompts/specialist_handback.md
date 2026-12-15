@@ -46,8 +46,13 @@ Return a single JSON object and no text outside the JSON object. Use these four 
 Rules for the JSON output:
 - Write all text fields in English.
 - Put every claim in `findings` with at least one exact full ID in `source_ids`.
-- Set `"relevance"` to `"core"` for findings that directly answer or materially inform the physician's request, and `"background"` for historical or secondary context (such as older completed orders or unrelated baseline records).
-- Preserve exact medication doses/schedules, protective actions or refusals, subject ownership, dates, values, doubts, and short verbatim quotes (`<= 15` words) for key requests, distress remarks, or clarifications.
-- Set `"source_perspective"` accurately: use `relayed_by_caregiver` when a caregiver relays what the patient said, and `third_party_via_reporter` when a third party observed an event.
-- Use `query:` IDs only for `query:query_fhir/<ResourceType>` or `query:list_imaging_studies`; never shorten a `message_id` to `:seq-K` and never cite an agent name as a source.
+- Set `"relevance"` to `"core"` for findings that directly answer or materially inform the physician's request.
+- Include all acute changes, urgent/emergency visits, new medications, care barriers, and delays within the current episode as `"core"`.
+- Use `"background"` only for older pre-episode history (such as prior completed repeat orders or unrelated baseline labs).
+- Put each distinct clinical event, care barrier, or delay reason in its own finding entry rather than inside another finding's qualifiers.
+- Preserve exact medication doses, protective actions, refusals, subject ownership, dates, values, and doubts.
+- Preserve key distress remarks and any later clarifications or withdrawals in `claim` and as short verbatim quotes (`<= 15` words).
+- Set `"source_perspective"` to `relayed_by_caregiver` when a caregiver relays patient remarks, and `third_party_via_reporter` for third-party accounts.
+- Use `query:` IDs only for `query:query_fhir/<ResourceType>` or `query:list_imaging_studies`.
+- Never shorten a `message_id` to `:seq-K` and never cite an agent name as a source.
 - Record gaps in `not_established`, disagreements in `conflicts`, and uninspected areas in `not_read` (use `[]` when empty).

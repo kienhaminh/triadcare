@@ -1,0 +1,1073 @@
+{
+  "schema": "scenario_conversation",
+  "scenario_id": "pill_organizer_error",
+  "patient_id": "P-206",
+  "patient_name": "Rosemary",
+  "caregiver_name": "Lorna",
+  "split": "held_out",
+  "title": "Weekly pill organizer errors and an old memantine supply at home",
+  "protocol": "check-in",
+  "model": "scripted_fixture",
+  "sim_model": "scripted_fixture",
+  "authorship": "AI-assisted script editing; not a live model simulation",
+  "dialogue_version": "clinical_dialogue_v5",
+  "artifact_version": "scenario_v4",
+  "days": [
+    {
+      "day": 1,
+      "check_in_date": "2026-07-06",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "pill_organizer_error:day-1:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Rosemary. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Not bad. Lorna rang already, she always does."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you had your morning tablets?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Yes, while she was on the phone. Monday's little box."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What are you doing today?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "A bit of gardening, if it stays dry."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "pill_organizer_error:day-1:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Lorna. How has your mum been?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Fine. I rang at nine as usual and she said she'd had them."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you check her pill box?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "When I went round after work the Monday morning compartment was empty and the lid was shut. The evening one was still full, which is right."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything else?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No, a normal day."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 2,
+      "check_in_date": "2026-07-07",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "pill_organizer_error:day-2:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Rosemary. How has your morning been?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Clumsy. I knocked my glass of water over on the counter, right by the pill box."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What happened to your tablets?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I mopped it up with the tea towel. I took my tablets, I think. They were a bit wet."
+            },
+            {
+              "sequence": 5,
+              "day": 2,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Are you all right in yourself?"
+            },
+            {
+              "sequence": 6,
+              "day": 2,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Yes, only cross with myself."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "pill_organizer_error:day-2:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Lorna. How was today?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Mum spilt water over the pill box this morning. When I got there tonight the Tuesday morning lid was open, the compartment was damp, and there was a bit of crumbled white tablet stuck in the corner. The other lids were shut and dry."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Could you tell which tablet it was?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "No. Once they're soggy I can't tell one from the other, or whether she swallowed them or they just went to mush."
+            },
+            {
+              "sequence": 5,
+              "day": 2,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What did you do?"
+            },
+            {
+              "sequence": 6,
+              "day": 2,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I didn't give her anything extra. I rang the chemist and they said not to double up, just carry on with the next dose."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 3,
+      "check_in_date": "2026-07-08",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "pill_organizer_error:day-3:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Rosemary. You mentioned the spilt water. Did you take your morning tablets yesterday?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Oh, I didn't take those. They were soggy, so I threw them in the bin."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Thank you. Yesterday you thought you might have taken them. It's easy to mix up mornings. Do you know which it was?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Did I say that? Well, I'm not sure now. One or the other."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How are you today?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Fine. Bit tired."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "pill_organizer_error:day-3:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Lorna. Rosemary says she put the wet tablets in the bin. Did you see any?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I looked in the kitchen bin tonight and didn't see any tablets. That doesn't prove much, it was full of tea bags."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How has she been otherwise?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Same as usual. Wednesday's morning one was empty and shut when I got there."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 4,
+      "check_in_date": "2026-07-09",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "pill_organizer_error:day-4:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Rosemary. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Very well. Lorna's coming tonight."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you had your tablets this morning?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Yes, all done."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "pill_organizer_error:day-4:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Lorna. How was your visit?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I found her old memantine box in the kitchen drawer, the 10 milligram ones from before they changed it. I thought I'd taken that back to the chemist in May."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Has any of it been used?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "It looks full to me. I don't think she's touched it."
+            },
+            {
+              "sequence": 5,
+              "day": 4,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What did Rosemary say about it?"
+            },
+            {
+              "sequence": 6,
+              "day": 4,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "She said they're her spares, in case she runs out. I left it there for now, she got upset when I picked it up."
+            },
+            {
+              "sequence": 7,
+              "day": 4,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Thank you. Please ask her chemist what to do with the old box. If she seems unwell, ring the surgery, or 111 if it is closed."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 5,
+      "check_in_date": "2026-07-10",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "pill_organizer_error:day-5:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Rosemary. How are you this morning?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I've a funny head. Swimmy, when I stand up."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you taken your morning tablets?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Yes, as usual. I always do."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Please sit down and stay sitting until the swimmy feeling passes. Have you fallen or blacked out? Is anyone with you?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "No, nothing like that. I'm on my own. I'll sit in my chair."
+            },
+            {
+              "sequence": 7,
+              "day": 5,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Please ring Lorna now to tell her, and keep your phone by you. If it does not settle this morning, ring 111. Call 999 if you fall, black out, or get chest pain or trouble breathing. Will you ring Lorna?"
+            },
+            {
+              "sequence": 8,
+              "day": 5,
+              "turn": 4,
+              "speaker": "patient_sim",
+              "text": "She's at work, I don't like to bother her there. I'll tell her tonight. I've got the phone by me."
+            },
+            {
+              "sequence": 9,
+              "day": 5,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Lorna would want to know, even at work. Please stay sitting, and if the swimmy feeling does not settle this morning, ring 111."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "pill_organizer_error:day-5:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Lorna. How was your mum today?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Not great. When I got there at half five she was asleep in the chair, and she was more muddled than usual when she woke up. She didn't know it was Friday."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did she fall or hurt herself?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "No fall that I know of. She said she'd been dizzy this morning."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How is she now?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "She's awake and talking, she ate her tea. She seems a bit slow. I'm staying tonight."
+            },
+            {
+              "sequence": 7,
+              "day": 5,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Confusion and sleepiness that came on suddenly today need checking in hospital tonight, even though she is talking and has eaten. Please take her to A&E now, or call 999 if she is hard to wake, collapses, or gets more confused. Take her tablets with you, and the old memantine box. Can you do that?"
+            },
+            {
+              "sequence": 8,
+              "day": 5,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I've tried. She won't go. She says she's only tired and she's not sitting in A&E all night."
+            },
+            {
+              "sequence": 9,
+              "day": 5,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "If she won't go to A&E, please call 999 for an urgent ambulance assessment. Tell them she has refused A&E, and tell them about the old memantine box. Stay with her tonight."
+            },
+            {
+              "sequence": 10,
+              "day": 5,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "She won't have an ambulance either, not with the neighbours watching. I'll ring 111 and see what they say. I'm staying with her."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 6,
+      "check_in_date": "2026-07-11",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "pill_organizer_error:day-6:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Rosemary. How do you feel today?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Better. Lorna stayed over, she fusses."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What did she fuss about?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "My tablets, the other day. I'd never take two lots. I'm careful with my tablets."
+            },
+            {
+              "sequence": 5,
+              "day": 6,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How is the dizziness?"
+            },
+            {
+              "sequence": 6,
+              "day": 6,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "A bit, first thing. Not like yesterday."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "pill_organizer_error:day-6:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Lorna. How is she today?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Brighter than yesterday. She's eaten breakfast and she's chatting."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you get through to 111 last night? Did anyone see her?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Yes. They said she should go to A&E. Mum still wouldn't go, she said she was only tired and wanted her own bed. So I sat up with her, and they said to ring 999 if she got worse or I couldn't wake her. Nobody examined her."
+            },
+            {
+              "sequence": 5,
+              "day": 6,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Even though she is brighter, nobody has examined her since the sudden change, so she still needs a clinician to see her today. Please ring 111 again, or take her to A&E if she will go. Is there anything else I should know?"
+            },
+            {
+              "sequence": 6,
+              "day": 6,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Something I should have said on Thursday. When I got there that night, Friday's morning lid was open as well as Thursday's, and both were empty. I was in a flap about the old box and it went out of my head until I was sitting up with her."
+            },
+            {
+              "sequence": 7,
+              "day": 6,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Do you know whether she took both?"
+            },
+            {
+              "sequence": 8,
+              "day": 6,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "No. She might have taken both lots on Thursday morning, or dropped some. Then on Friday she told me on the phone she'd had her tablets, and I don't know where they came from."
+            },
+            {
+              "sequence": 9,
+              "day": 6,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Please tell 111 about the two empty compartments as well, and ask them about her next tablets. Don't give her anything extra. Call 999 if she is hard to wake, collapses, or gets more confused. Will you ring them today?"
+            },
+            {
+              "sequence": 10,
+              "day": 6,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "I'll ring. She'll not want to go anywhere, mind. She keeps saying there's nothing wrong with her."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 7,
+      "check_in_date": "2026-07-12",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "pill_organizer_error:day-7:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Rosemary. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine, dear. No swimmy head today."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What have you been doing?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Lorna did my pill box. And she took my spare tablets away. I wasn't pleased."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "After your dizzy spell on Friday, a doctor should check you before Thursday. Would you let the surgery see you sooner?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "I'm right as rain now. Thursday will do. I don't want a fuss."
+            },
+            {
+              "sequence": 7,
+              "day": 7,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "That is your choice. If you feel swimmy or muddled again, please sit down and ring Lorna straight away. Call 999 if you fall or black out."
+            },
+            {
+              "sequence": 8,
+              "day": 7,
+              "turn": 4,
+              "speaker": "patient_sim",
+              "text": "All right, dear. I'll sit down if it happens."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "pill_organizer_error:day-7:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Lorna. How did today go? Did you ring 111 again yesterday?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Better. No dizziness today and she was steady on her feet. I filled her pill box for the week. I didn't ring 111 in the end. By teatime yesterday she was much brighter, and she'd made up her mind she wasn't seeing anyone before Thursday. I didn't want another row."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "She is better, but a clinician still needs to check her. Please ring her surgery tomorrow, tell them about the empty compartments, and ask how soon she should be seen. Call 999 if she collapses, is hard to wake, or suddenly becomes very drowsy or muddled. If the dizziness comes back, ring the surgery that day, or 111 if it is closed. What happened with the old box?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I've taken it home with me. I said it looked full, but it isn't. One strip has four empty blisters."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Do you know when those were used?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No idea. They could be from before the change in May, or this week. I never counted them."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 8,
+      "check_in_date": "2026-07-13",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "pill_organizer_error:day-8:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Rosemary. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine. Lorna watched me take my tablets on the phone with the picture."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How did that go?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "It's a palaver. But it's all right."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "pill_organizer_error:day-8:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Lorna. Anything new?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I've started video calling her at nine so I can see her open the right lid and take them. Today she did Monday's and swallowed both."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you ring the surgery about last week?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I rang the surgery and left a message for the practice pharmacist. Mum won't see a doctor any sooner, she says Thursday's review will do. Nobody has called back yet."
+            },
+            {
+              "sequence": 5,
+              "day": 8,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "She has still not been checked since Friday's sudden muddle. If she will agree, a doctor should see her before Thursday. The same signs as yesterday apply: 999 if she collapses, is hard to wake or very drowsy; 999 or A&E if she is suddenly muddled again; the surgery that day, or 111 if it is closed, if the dizziness comes back. How has she been?"
+            },
+            {
+              "sequence": 6,
+              "day": 8,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Fine today. Steady and bright."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 9,
+      "check_in_date": "2026-07-14",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "pill_organizer_error:day-9:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Rosemary. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I had a bit of a headache yesterday evening. Gone now."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "I'm glad it's gone. Did you bump your head or have a fall? If it comes back, please tell Lorna. Is there anything else?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No. I'd like my spare tablets back."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "pill_organizer_error:day-9:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Lorna. How was today?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Good. Video call again, she took Tuesday's while I watched."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did the pharmacist ring back?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Yes, this afternoon. I only asked her about the tablets, not about Friday. She said keep to the usual dose, don't give anything extra to make up, and take the old tablets back to the chemist. She said the chemist could do blister packs instead of the pill box."
+            },
+            {
+              "sequence": 5,
+              "day": 9,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What did you decide?"
+            },
+            {
+              "sequence": 6,
+              "day": 9,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Nothing yet. Mum has to agree. And the old box is still in my car, I haven't taken it back yet."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 10,
+      "check_in_date": "2026-07-15",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "pill_organizer_error:day-10:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Rosemary. The doctor is reviewing your tablets tomorrow. Is there anything you would like them to know?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I can manage my own tablets. I don't want a machine bleeping at me or locked boxes."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Would chemist blister packs or Lorna's calls suit you better?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Lorna ringing is all right. I don't know about these packs. I'll think about it."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything else for the doctor?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Only that I want my spares back."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "pill_organizer_error:day-10:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Lorna. What would you like the doctor to know?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I want to know if last week did her any harm, and whether we should change how she gets her tablets."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What do you know now about the doses last week?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I still don't know what she took on the Tuesday after the spill, or on Thursday and Friday. I only know what I found in the box."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Have you arranged anything yet?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No. I've read about the dispensers that lock and beep, but she said no. The old box is still in my car."
+            },
+            {
+              "sequence": 7,
+              "day": 10,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "How is she today?"
+            },
+            {
+              "sequence": 8,
+              "day": 10,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "Fine. Bright, steady, no dizziness since the weekend."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

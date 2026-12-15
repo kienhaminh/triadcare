@@ -24,9 +24,9 @@ class ListImagingStudiesTool(BaseTool[ListStudiesArguments]):
     name = "list_imaging_studies"
     description = (
         "List catalogued MRI, PET, and DTI studies for an explicit patient_id. "
-        "Returns study IDs and modalities; use only the requested study, and ask when it is "
-        "unclear. Catalog presence does not confirm that processing is available. Check "
-        "data_context for synthetic fixtures."
+        "Returns study IDs and modalities only (no scan acquisition dates or hospital radiology reports). "
+        "Use only the requested study, and ask when it is unclear. Catalog presence does not confirm "
+        "that processing is available. Check data_context for synthetic fixtures."
     )
     kind = ToolKind.EVIDENCE_READ
     args_model = ListStudiesArguments
@@ -58,7 +58,9 @@ class ReadStoredImagingResultsTool(_StudyTool):
     name = "read_imaging_results"
     description = (
         "Read earlier stored analysis results for one listed study (newest first), without running "
-        "a new analysis. Reuse a stored result when it answers the question."
+        "a new analysis. Reuse a stored result when it answers the question. Results are research "
+        "estimates, not hospital radiology reports. analyzed_at is the model run timestamp, not the "
+        "scan acquisition date."
     )
     _handler = staticmethod(read_stored_imaging_results)
 
@@ -69,8 +71,10 @@ class AnalyzeImagingStudyTool(_StudyTool):
     name = "analyze_imaging_study"
     description = (
         "Run a new MRI, PET, or DTI analysis for a listed study_id and store the result. "
-        "Returns processed measurements, units, method, confidence, and limitations (not hospital "
-        "diagnoses). Run only when no stored result answers the question or reanalysis is requested."
+        "Returns execution_mode: fresh_runtime_analysis with processed measurements, units, method, "
+        "confidence, and limitations (not hospital diagnoses). analyzed_at is the model run timestamp, "
+        "not the scan acquisition date. Run only when no stored result answers the question or "
+        "reanalysis is requested."
     )
     _handler = staticmethod(analyze_imaging_study)
 

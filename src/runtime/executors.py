@@ -319,12 +319,14 @@ class InlineConsultationExecutor:
         conversation: Sequence[TurnMessage | dict[str, Any]] | None = None,
         include_unquoted_index: bool | None = None,
         handback_governance: bool = True,
+        include_source_records: bool | None = None,
     ) -> None:
         self._factory = specialist_factory
         self._stream = stream
         self._conversation = list(conversation) if conversation is not None else None
         self._include_unquoted_index = include_unquoted_index
         self._handback_governance = handback_governance
+        self._include_source_records = include_source_records
         self._sessions = ConsultationSessionStore()
 
     async def consult(
@@ -385,6 +387,11 @@ class InlineConsultationExecutor:
             if self._include_unquoted_index is None
             else self._include_unquoted_index
         )
+        use_source_records = (
+            ExperimentConfig.from_env().source_attachment
+            if self._include_source_records is None
+            else self._include_source_records
+        )
         handback = ConsultationHandback.build(
             agent=agent.name,
             consultation_id=consultation_id,
@@ -393,6 +400,7 @@ class InlineConsultationExecutor:
             governed=ctx.governed,
             include_unquoted_index=use_index,
             include_handback_attachments=self._handback_governance,
+            include_source_records=use_source_records,
         )
         ctx.evidence.merge_handback(handback)
         self._sessions.put(
@@ -764,6 +772,7 @@ class BackgroundTaskExecutor:
                 ledger=ctx.evidence,
                 governed=governed,
                 include_unquoted_index=use_index,
+                include_source_records=ExperimentConfig.from_env().source_attachment,
             )
             self._sessions.put(
                 task["task_id"],

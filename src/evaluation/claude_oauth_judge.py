@@ -28,6 +28,14 @@ CREDENTIAL_DIR = Path.home() / ".config" / "medical-agent" / "claude-judge"
 TOKEN_FILE = CREDENTIAL_DIR / "oauth.json"
 
 
+def _strip_code_fence(text: str) -> str:
+    """Remove a Markdown code fence that the judge can put around its JSON answer."""
+    text = text.strip()
+    if text.startswith("```") and text.endswith("```"):
+        return text[3:-3].removeprefix("json")
+    return text
+
+
 @contextmanager
 def credential_lock():
     CREDENTIAL_DIR.mkdir(mode=0o700, parents=True, exist_ok=True)
@@ -126,19 +134,27 @@ RETRIES = 6
 class ClaudeOAuthJudge(Judge):
     def _post(self, body: dict) -> httpx.Response:
         for attempt in range(RETRIES + 1):
-            response = httpx.post(
-                "https://api.anthropic.com/v1/messages", json=body, timeout=self.timeout,
-                headers={
-                    "Authorization": f"Bearer {access_token()}",
-                    "anthropic-version": "2023-06-01",
-                    "anthropic-beta": "claude-code-20250219,oauth-2025-04-20",
-                    "user-agent": "claude-cli/1.0.0", "x-app": "cli",
-                },
-            )
+            try:
+                response = httpx.post(
+                    "https://api.anthropic.com/v1/messages", json=body, timeout=self.timeout,
+                    headers={
+                        "Authorization": f"Bearer {access_token()}",
+                        "anthropic-version": "2023-06-01",
+                        "anthropic-beta": "claude-code-20250219,oauth-2025-04-20",
+                        "user-agent": "claude-cli/1.0.0", "x-app": "cli",
+                    },
+                )
+            except httpx.HTTPError:
+                if attempt == RETRIES:
+                    raise
+                time.sleep(min(60, 5 * 2**attempt))
+                continue
             if response.status_code not in RETRY_STATUSES or attempt == RETRIES:
                 return response
             wait = response.headers.get("retry-after", "")
-            time.sleep(float(wait) if wait.replace(".", "", 1).isdigit() else 10 * 2**attempt)
+            time.sleep(
+                float(wait) if wait.replace(".", "", 1).isdigit() else min(60, 10 * 2**attempt)
+            )
         return response
 
     def identity(self) -> dict:
@@ -174,7 +190,7 @@ class ClaudeOAuthJudge(Judge):
             if result.get("stop_reason") != "end_turn":
                 raise ValueError(f"Unexpected stop reason: {result.get('stop_reason')}")
             content = "".join(b["text"] for b in result["content"] if b["type"] == "text")
-            answer = json.loads(content)
+            answer = json.loads(_strip_code_fence(content))
             if not isinstance(answer, dict):
                 raise TypeError("Judge answer is not a JSON object")
             return answer

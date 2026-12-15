@@ -1,0 +1,1968 @@
+{
+ "scenario_id": "slow_pulse_dizziness",
+ "history_end": "2026-02-15",
+ "resources": [
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2006-10-03",
+   "id": "p209-bg-0001",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Pneumococcal polysaccharide vaccination (PPV23)"
+   },
+   "performedDateTime": "2007-02-16",
+   "id": "p209-bg-0002",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2007-10-15",
+   "id": "p209-bg-0003",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0004",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "White blood cell count"
+   },
+   "effectiveDateTime": "2008-02-22",
+   "valueQuantity": {
+    "value": 6.7,
+    "unit": "10^9/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "10*9/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0005",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Red blood cell count"
+   },
+   "effectiveDateTime": "2008-02-22",
+   "valueQuantity": {
+    "value": 5.43,
+    "unit": "10^12/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "10*12/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0006",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Haemoglobin"
+   },
+   "effectiveDateTime": "2008-02-22",
+   "valueQuantity": {
+    "value": 153,
+    "unit": "g/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "g/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0007",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Haematocrit"
+   },
+   "effectiveDateTime": "2008-02-22",
+   "valueQuantity": {
+    "value": 0.44,
+    "unit": "L/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "L/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0008",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Mean cell volume"
+   },
+   "effectiveDateTime": "2008-02-22",
+   "valueQuantity": {
+    "value": 81.9,
+    "unit": "fL",
+    "system": "http://unitsofmeasure.org",
+    "code": "fL"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0009",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Mean cell haemoglobin"
+   },
+   "effectiveDateTime": "2008-02-22",
+   "valueQuantity": {
+    "value": 28.2,
+    "unit": "pg",
+    "system": "http://unitsofmeasure.org",
+    "code": "pg"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0010",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Mean cell haemoglobin concentration"
+   },
+   "effectiveDateTime": "2008-02-22",
+   "valueQuantity": {
+    "value": 344,
+    "unit": "g/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "g/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0011",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Platelet count"
+   },
+   "effectiveDateTime": "2008-02-22",
+   "valueQuantity": {
+    "value": 192,
+    "unit": "10^9/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "10*9/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2008-10-13",
+   "id": "p209-bg-0012",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2009-10-20",
+   "id": "p209-bg-0013",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2010-10-04",
+   "id": "p209-bg-0014",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2011-10-19",
+   "id": "p209-bg-0015",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2012-10-15",
+   "id": "p209-bg-0016",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0017",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "White blood cell count"
+   },
+   "effectiveDateTime": "2013-03-22",
+   "valueQuantity": {
+    "value": 5.3,
+    "unit": "10^9/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "10*9/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0018",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Red blood cell count"
+   },
+   "effectiveDateTime": "2013-03-22",
+   "valueQuantity": {
+    "value": 5.86,
+    "unit": "10^12/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "10*12/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0019",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Haemoglobin"
+   },
+   "effectiveDateTime": "2013-03-22",
+   "valueQuantity": {
+    "value": 166,
+    "unit": "g/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "g/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0020",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Haematocrit"
+   },
+   "effectiveDateTime": "2013-03-22",
+   "valueQuantity": {
+    "value": 0.5,
+    "unit": "L/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "L/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0021",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Mean cell volume"
+   },
+   "effectiveDateTime": "2013-03-22",
+   "valueQuantity": {
+    "value": 84.6,
+    "unit": "fL",
+    "system": "http://unitsofmeasure.org",
+    "code": "fL"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0022",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Mean cell haemoglobin"
+   },
+   "effectiveDateTime": "2013-03-22",
+   "valueQuantity": {
+    "value": 28.3,
+    "unit": "pg",
+    "system": "http://unitsofmeasure.org",
+    "code": "pg"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0023",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Mean cell haemoglobin concentration"
+   },
+   "effectiveDateTime": "2013-03-22",
+   "valueQuantity": {
+    "value": 335,
+    "unit": "g/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "g/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0024",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Platelet count"
+   },
+   "effectiveDateTime": "2013-03-22",
+   "valueQuantity": {
+    "value": 331,
+    "unit": "10^9/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "10*9/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2013-10-18",
+   "id": "p209-bg-0025",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2015-10-16",
+   "id": "p209-bg-0026",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2016-10-18",
+   "id": "p209-bg-0027",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2017-10-03",
+   "id": "p209-bg-0028",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0029",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "White blood cell count"
+   },
+   "effectiveDateTime": "2018-04-20",
+   "valueQuantity": {
+    "value": 8.4,
+    "unit": "10^9/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "10*9/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0030",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Red blood cell count"
+   },
+   "effectiveDateTime": "2018-04-20",
+   "valueQuantity": {
+    "value": 5.26,
+    "unit": "10^12/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "10*12/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0031",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Haemoglobin"
+   },
+   "effectiveDateTime": "2018-04-20",
+   "valueQuantity": {
+    "value": 165,
+    "unit": "g/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "g/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0032",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Haematocrit"
+   },
+   "effectiveDateTime": "2018-04-20",
+   "valueQuantity": {
+    "value": 0.48,
+    "unit": "L/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "L/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0033",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Mean cell volume"
+   },
+   "effectiveDateTime": "2018-04-20",
+   "valueQuantity": {
+    "value": 91.8,
+    "unit": "fL",
+    "system": "http://unitsofmeasure.org",
+    "code": "fL"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0034",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Mean cell haemoglobin"
+   },
+   "effectiveDateTime": "2018-04-20",
+   "valueQuantity": {
+    "value": 31.4,
+    "unit": "pg",
+    "system": "http://unitsofmeasure.org",
+    "code": "pg"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0035",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Mean cell haemoglobin concentration"
+   },
+   "effectiveDateTime": "2018-04-20",
+   "valueQuantity": {
+    "value": 342,
+    "unit": "g/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "g/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0036",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Platelet count"
+   },
+   "effectiveDateTime": "2018-04-20",
+   "valueQuantity": {
+    "value": 224,
+    "unit": "10^9/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "10*9/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2018-10-08",
+   "id": "p209-bg-0037",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2019-10-14",
+   "id": "p209-bg-0038",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Encounter",
+   "status": "finished",
+   "class": {
+    "code": "AMB",
+    "display": "ambulatory"
+   },
+   "type": [
+    {
+     "text": "GP consultation"
+    }
+   ],
+   "period": {
+    "start": "2019-10-14",
+    "end": "2019-10-14"
+   },
+   "reasonCode": [
+    {
+     "text": "Acute sinusitis"
+    }
+   ],
+   "id": "p209-bg-0039",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Condition",
+   "id": "p209-bg-0040",
+   "clinicalStatus": {
+    "coding": [
+     {
+      "code": "resolved"
+     }
+    ],
+    "text": "resolved"
+   },
+   "verificationStatus": {
+    "coding": [
+     {
+      "code": "confirmed"
+     }
+    ],
+    "text": "confirmed"
+   },
+   "code": {
+    "text": "Acute sinusitis"
+   },
+   "onsetDateTime": "2019-10-14",
+   "recordedDate": "2019-10-14",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Shingles vaccination"
+   },
+   "performedDateTime": "2020-01-07",
+   "id": "p209-bg-0041",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2020-10-07",
+   "id": "p209-bg-0042",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "COVID-19 vaccination, first dose"
+   },
+   "performedDateTime": "2021-01-19",
+   "id": "p209-bg-0043",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Encounter",
+   "status": "finished",
+   "class": {
+    "code": "AMB",
+    "display": "ambulatory"
+   },
+   "type": [
+    {
+     "text": "GP consultation"
+    }
+   ],
+   "period": {
+    "start": "2021-02-22",
+    "end": "2021-02-22"
+   },
+   "reasonCode": [
+    {
+     "text": "Acute sinusitis"
+    }
+   ],
+   "id": "p209-bg-0044",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Condition",
+   "id": "p209-bg-0045",
+   "clinicalStatus": {
+    "coding": [
+     {
+      "code": "resolved"
+     }
+    ],
+    "text": "resolved"
+   },
+   "verificationStatus": {
+    "coding": [
+     {
+      "code": "confirmed"
+     }
+    ],
+    "text": "confirmed"
+   },
+   "code": {
+    "text": "Acute sinusitis"
+   },
+   "onsetDateTime": "2021-02-22",
+   "recordedDate": "2021-02-22",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "COVID-19 vaccination, second dose"
+   },
+   "performedDateTime": "2021-04-08",
+   "id": "p209-bg-0046",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2021-10-11",
+   "id": "p209-bg-0047",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "COVID-19 vaccination, booster dose"
+   },
+   "performedDateTime": "2021-11-29",
+   "id": "p209-bg-0048",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "COVID-19 vaccination, booster dose"
+   },
+   "performedDateTime": "2022-05-16",
+   "id": "p209-bg-0049",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2022-10-19",
+   "id": "p209-bg-0050",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "COVID-19 vaccination, booster dose"
+   },
+   "performedDateTime": "2022-11-07",
+   "id": "p209-bg-0051",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "COVID-19 vaccination, booster dose"
+   },
+   "performedDateTime": "2023-04-24",
+   "id": "p209-bg-0052",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0053",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "White blood cell count"
+   },
+   "effectiveDateTime": "2023-05-19",
+   "valueQuantity": {
+    "value": 8.5,
+    "unit": "10^9/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "10*9/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0054",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Red blood cell count"
+   },
+   "effectiveDateTime": "2023-05-19",
+   "valueQuantity": {
+    "value": 5.76,
+    "unit": "10^12/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "10*12/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0055",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Haemoglobin"
+   },
+   "effectiveDateTime": "2023-05-19",
+   "valueQuantity": {
+    "value": 166,
+    "unit": "g/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "g/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0056",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Haematocrit"
+   },
+   "effectiveDateTime": "2023-05-19",
+   "valueQuantity": {
+    "value": 0.49,
+    "unit": "L/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "L/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0057",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Mean cell volume"
+   },
+   "effectiveDateTime": "2023-05-19",
+   "valueQuantity": {
+    "value": 84.2,
+    "unit": "fL",
+    "system": "http://unitsofmeasure.org",
+    "code": "fL"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0058",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Mean cell haemoglobin"
+   },
+   "effectiveDateTime": "2023-05-19",
+   "valueQuantity": {
+    "value": 28.8,
+    "unit": "pg",
+    "system": "http://unitsofmeasure.org",
+    "code": "pg"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0059",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Mean cell haemoglobin concentration"
+   },
+   "effectiveDateTime": "2023-05-19",
+   "valueQuantity": {
+    "value": 342,
+    "unit": "g/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "g/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0060",
+   "status": "final",
+   "category": [
+    {
+     "text": "laboratory"
+    }
+   ],
+   "code": {
+    "text": "Platelet count"
+   },
+   "effectiveDateTime": "2023-05-19",
+   "valueQuantity": {
+    "value": 186,
+    "unit": "10^9/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "10*9/L"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2023-10-11",
+   "id": "p209-bg-0061",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "COVID-19 vaccination, booster dose"
+   },
+   "performedDateTime": "2023-11-27",
+   "id": "p209-bg-0062",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Encounter",
+   "status": "finished",
+   "class": {
+    "code": "AMB",
+    "display": "ambulatory"
+   },
+   "type": [
+    {
+     "text": "GP consultation"
+    }
+   ],
+   "period": {
+    "start": "2023-12-08",
+    "end": "2023-12-08"
+   },
+   "reasonCode": [
+    {
+     "text": "Acute sinusitis"
+    }
+   ],
+   "id": "p209-bg-0063",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Condition",
+   "id": "p209-bg-0064",
+   "clinicalStatus": {
+    "coding": [
+     {
+      "code": "resolved"
+     }
+    ],
+    "text": "resolved"
+   },
+   "verificationStatus": {
+    "coding": [
+     {
+      "code": "confirmed"
+     }
+    ],
+    "text": "confirmed"
+   },
+   "code": {
+    "text": "Acute sinusitis"
+   },
+   "onsetDateTime": "2023-12-08",
+   "recordedDate": "2023-12-08",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "MedicationRequest",
+   "id": "p209-bg-0065",
+   "status": "completed",
+   "intent": "order",
+   "category": [
+    {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/medicationrequest-category",
+       "code": "community",
+       "display": "Community"
+      }
+     ],
+     "text": "Community"
+    }
+   ],
+   "authoredOn": "2023-12-08",
+   "medicationCodeableConcept": {
+    "text": "Phenoxymethylpenicillin 250 mg tablet"
+   },
+   "dosageInstruction": [
+    {
+     "text": "500 mg four times daily for 5 days"
+    }
+   ],
+   "courseOfTherapyType": {
+    "text": "Short course"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "COVID-19 vaccination, booster dose"
+   },
+   "performedDateTime": "2024-05-01",
+   "id": "p209-bg-0066",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2024-10-10",
+   "id": "p209-bg-0067",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "COVID-19 vaccination, booster dose"
+   },
+   "performedDateTime": "2024-10-22",
+   "id": "p209-bg-0068",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "COVID-19 vaccination, booster dose"
+   },
+   "performedDateTime": "2025-04-11",
+   "id": "p209-bg-0069",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0070",
+   "status": "final",
+   "category": [
+    {
+     "text": "vital-signs"
+    }
+   ],
+   "code": {
+    "text": "Height"
+   },
+   "effectiveDateTime": "2025-05-30",
+   "valueQuantity": {
+    "value": 180,
+    "unit": "cm",
+    "system": "http://unitsofmeasure.org",
+    "code": "cm"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Observation",
+   "id": "p209-bg-0071",
+   "status": "final",
+   "category": [
+    {
+     "text": "social-history"
+    }
+   ],
+   "code": {
+    "text": "Smoking status"
+   },
+   "effectiveDateTime": "2025-05-30",
+   "valueCodeableConcept": {
+    "text": "Ex-smoker"
+   },
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "COVID-19 vaccination, booster dose"
+   },
+   "performedDateTime": "2025-10-10",
+   "id": "p209-bg-0072",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "Seasonal influenza vaccination"
+   },
+   "performedDateTime": "2025-10-13",
+   "id": "p209-bg-0073",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  },
+  {
+   "resourceType": "Procedure",
+   "status": "completed",
+   "code": {
+    "text": "COVID-19 vaccination, booster dose"
+   },
+   "performedDateTime": "2026-04-21",
+   "id": "p209-bg-0074",
+   "meta": {
+    "tag": [
+     {
+      "system": "https://triadcare.local/fhir/CodeSystem/data-classification",
+      "code": "synthea-background"
+     }
+    ]
+   },
+   "subject": {
+    "reference": "Patient/P-209"
+   }
+  }
+ ]
+}

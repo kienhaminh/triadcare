@@ -1,0 +1,877 @@
+{
+  "schema": "scenario_conversation",
+  "scenario_id": "day_program_plan",
+  "patient_id": "P-210",
+  "patient_name": "Winifred",
+  "caregiver_name": "Tessa",
+  "split": "held_out",
+  "title": "Support plan that keeps daily walks when the caregiver cannot drive on two weekdays",
+  "protocol": "check-in",
+  "model": "scripted_fixture",
+  "sim_model": "scripted_fixture",
+  "authorship": "AI-assisted script editing; not a live model simulation",
+  "dialogue_version": "clinical_dialogue_v5",
+  "artifact_version": "scenario_v4",
+  "days": [
+    {
+      "day": 1,
+      "check_in_date": "2026-06-29",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "day_program_plan:day-1:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Win. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Very well. I've been round the park already."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How was your walk?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Lovely. Same way as always, past the pond and back by the church. I like to see the ducks."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What does the walk mean to you?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "It's my bit of the day. I've walked that way every morning for thirty years and I'm not stopping now."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "day_program_plan:day-1:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Tessa. How has your mum been today?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Fine. She was out the door by half nine and back for coffee about forty minutes later, same as usual."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Any news since the social worker's visit?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "The social worker put her name down for Oakfield day centre. Mum hasn't said much about it."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "And how are you?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Busy, but all right."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 2,
+      "check_in_date": "2026-06-30",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "day_program_plan:day-2:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Win. Did you get out this morning?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Yes, round the park. Tessa's at work today, so I had the place to myself."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Has anyone talked to you about the day centre?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Tessa keeps mentioning it. I'm not going to that centre. Sitting in a room doing quizzes all day isn't for me."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "day_program_plan:day-2:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Tessa. How was today?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I was on a long shift, so I only rang her at lunch. She said she'd had her walk and was making soup."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did she mention the centre?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "She told me on the phone she isn't going. I'll try her again at the weekend."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 3,
+      "check_in_date": "2026-07-01",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "day_program_plan:day-3:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Win. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Grand. I bumped into Joyce from next door by the pond."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What did you talk about?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "She goes to a walking group on Wednesday mornings, from the park gates. She said I should come."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How do you feel about that?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Maybe. I don't know any of them except Joyce."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "day_program_plan:day-3:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Tessa. How did today go?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Good day. She had her walk and did the crossword with me after."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How would getting to Oakfield work if she agreed to go?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I can drive her most days, that's not the problem. The problem is getting her to agree to go."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything else?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No, all quiet."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 4,
+      "check_in_date": "2026-07-02",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "day_program_plan:day-4:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Win. How was this morning?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Wet. I went anyway, but only to the end of the road and back."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How have you been otherwise?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Fine. My knees don't like the rain, that's all."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "day_program_plan:day-4:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Tessa. How has today been?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I was at work again. When I rang at lunchtime she said she'd only gone a short way because of the rain."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Anything else this week?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Yes. On Monday she couldn't find her keys, and I had to remind her twice to put her walking shoes on. After that she went off and came back fine."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 5,
+      "check_in_date": "2026-07-03",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "day_program_plan:day-5:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Win. How was your walk?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Very nice. I sat on a bench by the bandstand in the sun and talked to a lady with a spaniel."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "That sounds nice. Did that make you later back than usual?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "A bit, maybe. I wasn't lost, if that's what anyone thinks. I know that park like my own kitchen."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "day_program_plan:day-5:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Tessa. How was today?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "A bit of a fright. She was gone nearly two hours this morning instead of her usual forty minutes."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What happened?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "She said she sat on a bench by the bandstand talking to someone with a dog. She came back cheerful and wasn't hurt, but I was about to go out looking for her. I don't know where she was the whole time."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Has that happened before?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Not that long, no. She's sometimes ten minutes late."
+            },
+            {
+              "sequence": 7,
+              "day": 5,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "I'm glad she's back safe. If she's ever overdue and you can't reach her or find her nearby, call 999 straight away and tell them she has dementia. Don't wait."
+            },
+            {
+              "sequence": 8,
+              "day": 5,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "Right. I'll remember that."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 6,
+      "check_in_date": "2026-07-04",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "day_program_plan:day-6:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Win. Has anyone talked to you about a watch that shows where you are?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I'm not wearing a tag like a parcel. I'll take my mobile phone with me, that's enough."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Will you keep the phone in your coat?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Yes, in my coat pocket. Tessa can ring me if she's fretting."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "day_program_plan:day-6:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Tessa. How did today go?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I asked her about one of those GPS watches. She won't have it. She's agreed to take her mobile on her walks instead."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Does she use the phone?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "She can answer it. Whether she remembers to charge it is another matter."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 7,
+      "check_in_date": "2026-07-05",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "day_program_plan:day-7:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Win. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine. Tessa and I had a talk about that centre."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What did she say?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "She can't drive me anywhere on Tuesdays or Thursdays. So that's the end of the centre, isn't it."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "day_program_plan:day-7:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Tessa. How's the weekend been?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Fine. I need to put something right, though."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Go ahead."
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I told the social worker in May I could drive Mum on any weekday, and I told you most days. That's wrong. I work long shifts on Tuesdays and Thursdays and I take the car. I can't drive her on Tuesdays or Thursdays. I thought I could swap my shifts, but work won't let me."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What does that mean for Oakfield?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Oakfield only has places on Tuesdays and Thursdays. So I can't get her there, even if she wanted to go."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 8,
+      "check_in_date": "2026-07-06",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "day_program_plan:day-8:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Win. How was your walk?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Lovely. I took my phone like I said."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you thought more about the day centre or the walking group?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I'll keep my own walks every morning. I might try Joyce's Wednesday walk if she calls for me. I'm not going to the centre."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "day_program_plan:day-8:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Tessa. Any news on Oakfield?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "No. I haven't rung them. As far as I know they're still holding the Tuesday and Thursday place."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How was her walk today?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Forty minutes, back on time. She had her phone in her pocket."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 9,
+      "check_in_date": "2026-07-07",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "day_program_plan:day-9:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Win. Did you get out?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Yes, round by the church. Short and sweet."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you have your phone with you?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I think so. It's in my coat somewhere."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "day_program_plan:day-9:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Tessa. How was today?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I was at work. I rang her at lunch and it went straight to voicemail. The phone was flat when I got home."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you reach her in the end?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Yes, on the house phone about half one. She'd been back from her walk for ages and was fine."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 10,
+      "check_in_date": "2026-07-08",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "day_program_plan:day-10:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Win. How was your morning?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Quiet. Joyce and I were going to try her walking group, but she had a hospital appointment, so we didn't go. Maybe next week."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What would you like me to pass on before the review next week?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "That I want to keep my walks. I don't want the centre. I'll try the walking group with Joyce, but nobody needs to book me into anything."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything else?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "No, dear."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "day_program_plan:day-10:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Tessa. What would you like the doctor to know before the social work review?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "That Mum won't go to Oakfield, and I can't drive her on the days they have. I'd like the doctor's view on whether her walks on her own are still sensible."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What has been arranged so far?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Nothing. I haven't rung Oakfield or the social worker. She hasn't been to the walking group yet, Joyce couldn't go today."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Could you take her on other days?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I'm off on Mondays, Wednesdays and Fridays. I don't know whether Oakfield has a place on any of those days, and Mum would still say no."
+            },
+            {
+              "sequence": 7,
+              "day": 10,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "I'll pass that on. Could you keep her phone charged and let us know if a walk runs much longer than usual? If she is overdue and you can't reach her or find her nearby, call 999 straight away and tell them she has dementia."
+            },
+            {
+              "sequence": 8,
+              "day": 10,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "Yes, I'll charge it each night. I can't promise she'll take it every time."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

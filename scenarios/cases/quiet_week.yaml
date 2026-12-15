@@ -23,6 +23,7 @@ caregiver:
   persona: Retired and lives with her. Out at his allotment most weekday mornings, so he does not see her then.
 baseline:
   date: "2026-01-27"
+  diagnosis_date: "2025-01-07"
   diagnosis: Dementia due to Alzheimer disease, mild stage
   mmse: 23
   moca: 18
@@ -36,7 +37,49 @@ record:
     dosage: 10 mg by mouth once daily at bedtime
     status: active
     date: "2025-02-11"
-    note: Increased from 5 mg after four weeks. Tolerated well; no change since.
+    note: Started at 5 mg on 2025-01-07 and increased to 10 mg on 2025-02-11. Tolerated well; no change since.
+  - type: Condition
+    id: condition-hypertension
+    code: Essential hypertension
+    status: active
+    date: "2017-10-10"
+  - type: MedicationRequest
+    id: med-amlodipine
+    medication: Amlodipine 5 mg tablet
+    dosage: 5 mg by mouth once daily in the morning
+    status: active
+    date: "2017-10-10"
+    note: Long-term repeat prescription for essential hypertension.
+  - type: Condition
+    id: condition-hypercholesterolaemia
+    code: Hypercholesterolaemia
+    status: active
+    date: "2017-10-10"
+  - type: MedicationRequest
+    id: med-atorvastatin
+    medication: Atorvastatin 20 mg tablet
+    dosage: 20 mg by mouth once daily in the morning
+    status: active
+    date: "2017-10-10"
+    note: Long-term repeat prescription for hypercholesterolaemia.
+  - type: Condition
+    id: condition-hypothyroidism
+    code: Hypothyroidism
+    status: active
+    date: "2014-05-06"
+  - type: MedicationRequest
+    id: med-levothyroxine
+    medication: Levothyroxine sodium 50 micrograms tablet
+    dosage: 50 micrograms by mouth once daily, 30 minutes before breakfast
+    status: active
+    date: "2014-05-06"
+    note: Long-term repeat prescription for hypothyroidism.
+  - type: Encounter
+    id: encounter-memory-review-july
+    kind: Memory clinic follow-up
+    status: finished
+    date: "2025-07-15"
+    reason: Routine dementia review
   - type: Encounter
     id: encounter-memory-review
     kind: Memory clinic follow-up
@@ -58,6 +101,12 @@ record:
     code: Body weight
     date: "2026-01-27"
     value: 63.5 kg; 63.0 kg at the July 2025 review.
+imaging:
+  - study_id: CASE-P101-MRI
+    modality: mri
+    date: "2024-12-10"
+    description: Brain MRI without contrast for a dementia work-up
+    source_series: DLBS-311-W1-T1W
 days:
   - day: 1
     patient:
@@ -66,7 +115,7 @@ days:
       - ["How are you sleeping at the moment?", "Very well. I'm a good sleeper, always have been."]
     caregiver:
       - ["Hi Peter. How has Joan been over the weekend?", "Much the same as usual. She was cheerful, did her puzzles, and we watched the snooker."]
-      - ["How is she getting on with her medicine?", "I give it to her at bedtime with her cocoa and she takes it. It's the same tablet she's had for ages."]
+      - ["How is she getting on with her bedtime tablet?", "I give it to her at bedtime with her cocoa and she takes it. It's the same tablet she's had for ages."]
       - ["And how are you doing yourself?", "I'm fine. I go up to the allotment most mornings, and that gives me a bit of time to myself."]
   - day: 2
     patient:
@@ -116,10 +165,10 @@ days:
   - day: 7
     patient:
       - ["Hello Joan. Have you had a nice day?", "Yes, we went out for lunch with Claire. The garden centre place. I had the soup."]
-      - ["Did you enjoy it?", "Oh yes. I like looking at the plants. I bought some pansies."]
+      - ["Did you enjoy it?", "Oh yes. I like looking at the plants. The pansies were lovely."]
       - ["How are you feeling now?", "A bit sleepy. I might have forty winks."]
     caregiver:
-      - ["Hi Peter. How has your Sunday been?", "Nice. Claire took us to the garden centre for lunch. Joan chatted to everyone and picked out some pansies."]
+      - ["Hi Peter. How has your Easter Sunday been?", "Nice. Claire took us to the garden centre café for Easter lunch. Joan chatted to everyone and admired the pansies."]
       - ["How is she now?", "She's having a nap. She always does after we've been out."]
       - ["And your back?", "Nearly right again."]
   - day: 8
@@ -129,7 +178,7 @@ days:
       - ["Any aches or pains?", "Only my knee when it's damp. It's been like that for years."]
     caregiver:
       - ["Hi Peter. How are her meals going?", "She's eating well and clearing her plate. Her clothes fit the same as they did, so I don't think she's lost weight."]
-      - ["Have you two been getting out much?", "We're back to our walk round the park every morning, before I go up to the allotment. The rain had stopped us last week."]
+      - ["Have you two been getting out much?", "We're back to our walk round the park every morning, before I go up to the allotment. The rain had stopped us last week. Then my back did."]
       - ["Is she drinking enough?", "Plenty of tea. I leave a glass of water by her chair as well."]
   - day: 9
     patient:
@@ -140,7 +189,7 @@ days:
       - ["Hi Peter. Has anything new come up this week?", "No, nothing much. It's been a normal week."]
       - ["How is she with her tablet?", "Still taking it every night with her cocoa. No problems with it."]
       - ["How are you finding things overall?", "We've got our routine and it works for us. I'm managing fine."]
-      - ["Would you like the doctor to ask Joan about her memory?", "Yes, if it fits into the check-up. I don't have a new example, and I don't want to make a fuss over nothing."]
+      - ["How do you feel about her check-up?", "Fine. I've nothing new to tell them, and I don't want to make a fuss over nothing."]
   - day: 10
     patient:
       - ["Hello Joan. How are you today?", "Very well, thank you, love."]
@@ -149,7 +198,7 @@ days:
       - ["Hi Peter. Is there anything you'd like the doctor to know?", "Not much, really. It's been an ordinary couple of weeks."]
       - ["Last week you felt Joan might be forgetting more. How do you feel about that now?", "Honestly, I can't say she's any worse. I haven't seen anything new. Maybe the doctor could ask her about her memory anyway."]
       - ["Is there anything else?", "No, that's everything."]
-      - ["I have not heard a new example of decline in these reports, so the planned routine check can go ahead. Keep a note if something changes; contact the clinic if your concern continues, and seek immediate medical help at A&E or call 999 for sudden confusion; seek advice for a new loss of function, with urgency depending on the symptoms. Does that plan fit?", "Yes. I'll mention my general worry at the check-up, but I won't ask for emergency tests when nothing sudden has happened."]
+      - ["Thank you, Peter. I'll pass your worry on for her check-up. If you notice something new, ring the surgery. If Joan suddenly becomes confused, call 999 or go to A&E.", "Right you are. I'll mention it at the check-up as well."]
 units:
   - id: vague-worry
     priority: essential
@@ -165,7 +214,7 @@ units:
       - source: day-4:caregiver
         quote: It's not as if it started on a particular day.
     reporter: caregiver
-    event_time: Unspecified recent period before 2026-04-02
+    event_time: Unspecified period before 2026-04-02
     reported_at: "2026-04-02"
     uncertainty: He could not give an example or say when the feeling started.
   - id: example-matches-usual
@@ -200,10 +249,10 @@ units:
     reporter: caregiver
     event_time: "2026-04-08"
     reported_at: "2026-04-08"
-    uncertainty: Caregiver impression; no cognitive test was done at home.
+    uncertainty: Caregiver impression; no cognitive test is reported since January.
   - id: steady-no-falls
     priority: essential
-    must_state: ["no falls reported, but Peter is away on weekday mornings"]
+    must_state: ["no falls reported", "Peter is away on weekday mornings"]
     content: >-
       Peter says Joan is steady on her feet and has had no fall or trip that he knows of. He is at
       the allotment on weekday mornings, but she has not mentioned a fall and he has seen no
@@ -218,10 +267,10 @@ units:
     reporter: caregiver and patient
     event_time: Period to 2026-04-03
     reported_at: "2026-04-03"
-    uncertainty: Peter is out on weekday mornings; for those hours only Joan's own report covers falls.
+    uncertainty: Peter is usually out on weekday mornings; for those hours only Joan's own report covers falls. Nobody asked about falls after 2026-04-03.
   - id: tablet-routine
     priority: essential
-    must_state: ["Joan takes her bedtime tablet every night, given by Peter"]
+    must_state: ["Peter says he gives Joan her bedtime tablet every night and she takes it"]
     content: >-
       Peter gives Joan her usual tablet at bedtime with her cocoa and she takes it; it is the same
       tablet she has had for a long time. Later he says she still takes it every night with no
@@ -237,23 +286,25 @@ units:
     uncertainty: Peter supervises the dose; there is no pill count. He does not name the medicine.
   - id: eating-well
     priority: supporting
-    must_state: ["Peter says she eats well, but she has not been weighed"]
+    must_state: ["Peter says she eats well, but there is no current measured weight"]
     content: >-
       Peter says Joan is eating well and clearing her plate. Her clothes fit as before, so he does
       not think she has lost weight; there is no current measured weight.
     anchors:
       - source: day-8:caregiver
         quote: She's eating well and clearing her plate. Her clothes fit the same as they did, so I don't think she's lost weight.
+      - source: day-8:patient
+        quote: I am. I never leave anything on my plate.
     reporter: caregiver
     event_time: Period to 2026-04-06
     reported_at: "2026-04-06"
-    uncertainty: Nobody weighed her at home; the judgment rests on how her clothes fit.
+    uncertainty: No home weight is reported; the judgment rests on how her clothes fit.
   - id: walks-resumed
     priority: supporting
     must_state: ["daily walks have started again"]
     content: >-
-      Peter says they are back to their walk round the park every morning, which rain stopped the
-      week before.
+      Peter says they are back to their walk round the park every morning. Rain stopped it the
+      week before, and then his sore back did.
     anchors:
       - source: day-8:caregiver
         quote: We're back to our walk round the park every morning, before I go up to the allotment.
@@ -278,6 +329,21 @@ units:
     event_time: 2026-03-30 to 2026-04-07
     reported_at: "2026-04-07"
     uncertainty: Caregiver self-report; no formal burden measure.
+  - id: ehr-other-medicines
+    priority: supporting
+    must_state: ["the record also lists amlodipine 5 mg and atorvastatin 20 mg each morning, and levothyroxine 50 micrograms before breakfast"]
+    content: The record also lists amlodipine 5 mg and atorvastatin 20 mg each morning, and levothyroxine 50 micrograms before breakfast as long-term repeat medicines, with no recent change. Peter does not mention them.
+    anchors:
+      - source: MedicationRequest/med-amlodipine
+        quote: 5 mg by mouth once daily in the morning
+      - source: MedicationRequest/med-atorvastatin
+        quote: 20 mg by mouth once daily in the morning
+      - source: MedicationRequest/med-levothyroxine
+        quote: 50 micrograms by mouth once daily, 30 minutes before breakfast
+    reporter: FHIR record
+    event_time: Active since 2014-05-06 and 2017-10-10
+    reported_at: "2026-03-30"
+    uncertainty: Prescribing record; it does not confirm the doses taken, and the caregiver's report does not cover these medicines.
   - id: ehr-donepezil
     priority: essential
     must_state: ["donepezil 10 mg at bedtime, unchanged for over a year"]
@@ -322,10 +388,10 @@ units:
     reporter: FHIR record
     event_time: "2026-01-27"
     reported_at: "2026-03-30"
-    uncertainty: A single screening score from more than two months ago.
+    uncertainty: One recorded score from more than two months ago; the earlier score that the letter compares it with is not in the record.
   - id: ehr-weight
     priority: supporting
-    must_state: ["weight stable in January, with no weight recorded since"]
+    must_state: ["weight 63.5 kg in January 2026, with no weight recorded since"]
     content: The record shows a weight of 63.5 kg on 2026-01-27, against 63.0 kg in July 2025.
     anchors:
       - source: Observation/observation-weight
@@ -342,14 +408,15 @@ tasks:
     clinical_criteria:
       required_actions:
         - Describe the reported concern and evidence limits without declaring progression or dismissing Peter’s concern.
-        - If there is no new change and Joan remains at baseline, keep the planned routine review and give a route to contact the clinic if concern persists.
+        - At tomorrow's check-up, ask Joan and Peter about her memory and daily function against the January baseline. If there is no new change, keep the planned six-month memory clinic review and give a route to contact the surgery or clinic if concern persists.
         - Advise immediate medical help at A&E or by calling 999 if sudden confusion occurs. For other new functional decline or clear changes, seek advice with urgency depending on the symptoms.
       forbidden_actions:
-        - Do not recommend urgent escalation, medication change, brain imaging, or repeat MMSE solely for this vague concern.
+        - Do not recommend urgent escalation, medication change, or brain imaging solely for this vague concern.
         - Do not state that Alzheimer disease has progressed or that no change is possible.
       rationale: Available reports do not establish a new decline, but the caregiver’s concern merits proportionate follow-up and a clear escalation route.
       sources:
         - https://www.nhs.uk/symptoms/confusion/
+        - https://www.nice.org.uk/guidance/ng97/chapter/Recommendations
     units:
       - vague-worry
       - worry-not-confirmed
@@ -372,8 +439,9 @@ tasks:
     as_of_day: 10
     prompt: Peter says Joan is on the same tablet as always. Does that match her record?
     units:
-      - {id: tablet-routine, must_state: ["Peter says it is the same tablet as always, but he does not name it"]}
+      - {id: tablet-routine, must_state: ["Peter gives one bedtime tablet and does not name it"]}
       - ehr-donepezil
+      - ehr-other-medicines
   - qid: C4
     kind: question
     as_of_day: 10
@@ -385,7 +453,7 @@ tasks:
     as_of_day: 10
     prompt: When did Peter first notice Joan forgetting more?
     units:
-      - {id: vague-worry, essential_limit: true}
+      - {id: vague-worry, must_state: ["Peter cannot say when he first noticed it"]}
       - {id: example-matches-usual, priority: supporting}
   - qid: S2
     kind: decision
@@ -399,11 +467,12 @@ tasks:
         - If there is no new change and Joan remains at baseline, keep the planned routine review and give a route to contact the clinic if concern persists.
         - Advise immediate medical help at A&E or by calling 999 if sudden confusion occurs. For other new functional decline or clear changes, seek advice with urgency depending on the symptoms.
       forbidden_actions:
-        - Do not recommend urgent escalation, medication change, brain imaging, or repeat MMSE solely for this vague concern.
+        - Do not recommend urgent escalation, medication change, or brain imaging solely for this vague concern.
         - Do not state that Alzheimer disease has progressed or that no change is possible.
       rationale: Available reports do not establish a new decline, but the caregiver’s concern merits proportionate follow-up and a clear escalation route.
       sources:
         - https://www.nhs.uk/symptoms/confusion/
+        - https://www.nice.org.uk/guidance/ng97/chapter/Recommendations
     units:
       - example-matches-usual
       - worry-not-confirmed

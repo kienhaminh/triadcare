@@ -123,8 +123,11 @@ class QueryFhirTool(BaseTool[QueryFhirArgs]):
     description = (
         "Read FHIR records of one patient and one resource_type, newest first by main clinical date. "
         "Filter by filters._id (one or multiple known IDs), text (all words must match), date_from/date_to, "
-        "or sort ('oldest'). For Patient name lookup, use resource_type 'Patient' with search. "
-        "outside_date_filter counts records outside the date range; has_more indicates another page via next_cursor."
+        "or sort ('oldest'). For MedicationRequest reviews, read both active orders (by filters._id "
+        "without date filtering when authored earlier than repeat issues) and relevant prior/stopped orders. "
+        "When a date-filtered Encounter or DocumentReference search is empty (outside_date_filter > 0), "
+        "also fetch the most recent documented Encounter. For Patient name lookup, use resource_type "
+        "'Patient' with search. Never extrapolate a filtered or partial page (has_more=true)."
     )
     kind = ToolKind.EVIDENCE_READ
     args_model = QueryFhirArgs
@@ -146,10 +149,13 @@ class ListFhirRecordsTool(BaseTool[ListFhirRecordsArgs]):
 
     name = "list_fhir_records"
     description = (
-        "Index a patient's FHIR record to plan reads. Without filters, returns full labels for core types "
-        "(notes, conditions, medications, allergies, imaging, encounters) plus category counts and newest "
-        "labels for Observation and Procedure. Pass keywords (OR-matched) or resource_types (and optional "
-        "date_from/date_to) to find specific Observation or Procedure labels, then read full details with query_fhir."
+        "Index a patient's FHIR record to plan reads. Call without date_from/date_to first so older "
+        "baseline records stay visible. Without filters, returns full labels for core types plus category "
+        "counts and newest labels for Observation and Procedure. When Observation or Procedure includes "
+        "non-lab categories (such as exam or survey), call with resource_types and no date filter to see "
+        "all unique labels. Lab labels often use full clinical terms (such as glomerular) rather than "
+        "abbreviations. Never answer clinical values, encounters, or imaging details from this index alone; "
+        "read full details with query_fhir."
     )
     kind = ToolKind.INDEX_ONLY
     args_model = ListFhirRecordsArgs

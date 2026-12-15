@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import asyncio
 import json
 import logging
+import os
 from time import monotonic
 from typing import TYPE_CHECKING, Any
 
@@ -105,49 +107,63 @@ class GroundingVerifierGuard:
             return GuardDecision(passed=True)
 
         trace_entry: dict[str, Any] | None = None
-        try:
-            prompt = PromptLoader().load("grounding_verifier")
-            user_text = f"Draft answer:\n{answer}\n\nCited sources:\n{sources_text}"
-            started = monotonic()
-            response = await self.llm.complete(
-                [
-                    {"role": "system", "content": prompt},
-                    {"role": "user", "content": user_text},
-                ],
-                max_tokens=2048,
-                reasoning={"effort": "low"},
-                model=self.model,
-            )
-            content = response.message.get("content")
-            trace_entry = {
-                "agent": "Grounding Verifier",
-                "tool": "llm_request",
-                "purpose": "grounding_verifier",
-                "model": response.model,
-                "provider": response.provider,
-                "usage": response.usage,
-                "finish_reason": response.finish_reason,
-                "latency": round(monotonic() - started, 3),
-                "tool_calls": 0,
-                "text_length": len(content) if isinstance(content, str) else 0,
-            }
-            if not isinstance(content, str):
-                raise TypeError("Verifier response content must be text.")
-            payload = _parse_verifier_json(content)
-            passed = payload["passed"]
-            if not isinstance(passed, bool):
-                raise TypeError("Verifier passed field must be a boolean.")
-            if passed:
-                return GuardDecision(passed=True, trace_entries=(trace_entry,))
-            issues, defect_lines = _format_defects(
-                payload.get("defects", []), self.max_defects
-            )
-        except (LLMError, ValueError, TypeError, KeyError) as exc:
-            logger.warning("GroundingVerifierGuard failed open: %s", exc)
-            return GuardDecision(
-                passed=True,
-                trace_entries=(trace_entry,) if trace_entry is not None else (),
-            )
+        prompt = PromptLoader().load("grounding_verifier")
+        user_text = f"Draft answer:\n{answer}\n\nCited sources:\n{sources_text}"
+        issues: list[str] = []
+        defect_lines: list[str] = []
+        for attempt in range(2):
+            trace_entry = None
+            try:
+                started = monotonic()
+                response = await self.llm.complete(
+                    [
+                        {"role": "system", "content": prompt},
+                        {"role": "user", "content": user_text},
+                    ],
+                    max_tokens=2048,
+                    reasoning={
+                        "effort": os.environ.get("VERIFIER_REASONING_EFFORT", "low").strip()
+                        or "low"
+                    },
+                    model=self.model,
+                )
+                content = response.message.get("content")
+                trace_entry = {
+                    "agent": "Grounding Verifier",
+                    "tool": "llm_request",
+                    "purpose": "grounding_verifier",
+                    "model": response.model,
+                    "provider": response.provider,
+                    "usage": response.usage,
+                    "finish_reason": response.finish_reason,
+                    "latency": round(monotonic() - started, 3),
+                    "tool_calls": 0,
+                    "text_length": len(content) if isinstance(content, str) else 0,
+                }
+                if not isinstance(content, str):
+                    raise TypeError("Verifier response content must be text.")
+                payload = _parse_verifier_json(content)
+                passed = payload["passed"]
+                if not isinstance(passed, bool):
+                    raise TypeError("Verifier passed field must be a boolean.")
+                if passed:
+                    return GuardDecision(passed=True, trace_entries=(trace_entry,))
+                issues, defect_lines = _format_defects(
+                    payload.get("defects", []), self.max_defects
+                )
+                break
+            except (LLMError, ValueError, TypeError, KeyError) as exc:
+                if attempt == 0:
+                    logger.warning(
+                        "GroundingVerifierGuard attempt 1 failed (%s); retrying", exc
+                    )
+                    await asyncio.sleep(2.0)
+                    continue
+                logger.warning("GroundingVerifierGuard failed open: %s", exc)
+                return GuardDecision(
+                    passed=True,
+                    trace_entries=(trace_entry,) if trace_entry is not None else (),
+                )
 
         if not defect_lines:
             return GuardDecision(passed=True, trace_entries=(trace_entry,))

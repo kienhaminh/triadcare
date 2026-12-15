@@ -502,9 +502,15 @@ def _index_rows(entries: list[dict]) -> list[str]:
             rows.append(f"{label} | {date} | {newest['reference']}{status}")
         else:
             oldest = members[-1].get("date", "no date")[:10]
+            active_refs = [
+                f"{m['reference']} ({m.get('date', 'no date')[:10]})"
+                for m in members
+                if m is not newest and (m.get("status") or "").lower() == "active"
+            ]
+            active_part = f"; active {', '.join(active_refs)}" if active_refs else ""
             rows.append(
                 f"{label} | {len(members)} records {oldest}..{date} | newest "
-                f"{newest['reference']}{status}"
+                f"{newest['reference']}{status}{active_part}"
             )
     return rows
 

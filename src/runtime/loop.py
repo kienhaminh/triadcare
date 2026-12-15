@@ -65,6 +65,15 @@ HIDDEN_REPAIR_PREFIX = (
     "facts and citations from your draft while fixing the issues below. Never write "
     "an addendum or refer to an earlier answer.\n\n"
 )
+SELF_REVIEW_PROMPT = (
+    "Review your draft carefully against every patient/caregiver check-in message, "
+    "FHIR record, and imaging analysis already retrieved in this session. Check whether "
+    "any reported symptom, medication change, safety event, negative or unestablished finding, "
+    "disagreement between patient and caregiver, exact event date, reporter attribution, "
+    "uncertainty qualifier, or inline source citation was omitted or compressed away. "
+    "Your previous draft was NOT shown to the user. Produce a COMPLETE, standalone revised "
+    "final answer incorporating all verified details without referring to an earlier draft."
+)
 
 
 def _reject_nonstandard_json(constant: str) -> Any:
@@ -248,6 +257,8 @@ class AgentLoop:
         step = 0
         force_closing = False
         citations_checked = False
+        self_reviews_done = 0
+        self_review_pending = False
         accumulator = AnswerAccumulator()
         effective_guard: OutputGuard = self.guard if ctx.governed else NoopGuard()
 
@@ -259,6 +270,10 @@ class AgentLoop:
                 ctx.budget.acquire_closing(slot)
                 history = _append_user_notice(history, REQUEST_LIMIT_NOTICE)
                 options["tool_choice"] = "none"
+                self_review_pending = False
+            elif self_review_pending:
+                options["tool_choice"] = "none"
+                self_review_pending = False
 
             schemas = registry.schemas()
             request_messages = history
@@ -371,6 +386,28 @@ class AgentLoop:
                     candidate_answer = accumulator.text or content
                 else:
                     candidate_answer = accumulator.preview_with(content)
+
+                if (
+                    not closing
+                    and not citations_checked
+                    and ctx.agent_name == "Doctor Agent"
+                    and self_reviews_done < ctx.single_self_review_passes
+                    and ctx.budget.try_acquire_step()
+                ):
+                    self_reviews_done += 1
+                    ctx.trace.append(
+                        {
+                            "agent": ctx.agent_name,
+                            "tool": "self_review",
+                            "arguments": {"pass": self_reviews_done},
+                            "observation": None,
+                            "error": None,
+                        }
+                    )
+                    history.append({"role": "assistant", "content": candidate_answer})
+                    history = _append_user_notice(history, SELF_REVIEW_PROMPT)
+                    self_review_pending = True
+                    continue
 
                 if not closing and not citations_checked:
                     if (
@@ -606,40 +643,81 @@ class AgentLoop:
         codec = CitationCodec()
         sync_other, synthesis_guards, async_guards = self._unpack_guards(effective_guard)
 
+        max_repairs = ctx.max_final_repair_rounds
+        repairs_used = 0
+
+        def _can_repair() -> bool:
+            return max_repairs is None or repairs_used < max_repairs
+
+        def _record_skipped(stage_name: str, decision: GuardDecision) -> None:
+            ctx.trace.append(
+                {
+                    "agent": ctx.agent_name,
+                    "tool": "citation_check",
+                    "arguments": {
+                        "unresolved": list(decision.issues),
+                        "repaired": False,
+                        "stage": stage_name,
+                    },
+                    "observation": None,
+                    "error": None,
+                }
+            )
+
         # Stage 1: Deterministic structural, citation, and specialist-omission check.
+        pre_repair_sources = set(codec.extract(draft.text))
+        stage1_patched = False
         stage1_decision = self._eval_sync_guards(
             sync_other, synthesis_guards, draft.text, ctx, include_omissions=True
         )
-        await self._apply_staged_stage(
-            stage_name="stage1_structure",
-            decision=stage1_decision,
-            draft=draft,
-            physician_request=physician_request,
-            codec=codec,
-            ctx=ctx,
-            step=step + 1,
-        )
+        if not stage1_decision.passed:
+            if _can_repair():
+                repairs_used += 1
+                stage1_patched = await self._apply_staged_stage(
+                    stage_name="stage1_structure",
+                    decision=stage1_decision,
+                    draft=draft,
+                    physician_request=physician_request,
+                    codec=codec,
+                    ctx=ctx,
+                    step=step + 1,
+                )
+            else:
+                _record_skipped("stage1_structure", stage1_decision)
+        pre_repair_sources |= set(codec.extract(draft.text))
 
-        # Stage 2: Grounding verifier + hard deterministic invariants with recheck after edit.
-        pre_stage2_sources = set(codec.extract(draft.text))
-        stage2_issues: set[str] = set()
-        stage2_patched = False
-        for attempt in range(2):
-            stage2_sync = self._eval_sync_guards(
+        async def _eval_grounding() -> GuardDecision:
+            sync_dec = self._eval_sync_guards(
                 sync_other, synthesis_guards, draft.text, ctx, include_omissions=False
             )
-            stage2_async = [
+            async_decs = [
                 await evaluate_guard(guard, draft.text, ctx.evidence, agent_name=ctx.agent_name)
                 for guard in async_guards
             ]
-            stage2_decision = _merge_decisions([stage2_sync, *stage2_async])
-            if stage2_decision.trace_entries:
-                ctx.trace.extend(stage2_decision.trace_entries)
+            merged = _merge_decisions([sync_dec, *async_decs])
+            if merged.trace_entries:
+                ctx.trace.extend(merged.trace_entries)
+            return merged
+
+        # Stage 2: Grounding verifier + hard deterministic invariants with recheck after edit.
+        stage2_issues: set[str] = set()
+        stage2_patched = False
+        stage_names = (
+            "stage2_grounding",
+            "stage2_grounding_recheck",
+            "stage2_grounding_final",
+        )
+        for attempt, stage_label in enumerate(stage_names):
+            stage2_decision = await _eval_grounding()
             if stage2_decision.passed:
                 break
+            if not _can_repair():
+                _record_skipped(stage_label, stage2_decision)
+                break
             stage2_issues.update(stage2_decision.issues)
+            repairs_used += 1
             patched = await self._apply_staged_stage(
-                stage_name="stage2_grounding" if attempt == 0 else "stage2_grounding_recheck",
+                stage_name=stage_label,
                 decision=stage2_decision,
                 draft=draft,
                 physician_request=physician_request,
@@ -652,13 +730,13 @@ class AgentLoop:
             stage2_patched = True
 
         # Stage 3: Deterministic safety pass + restore accidentally dropped valid citations.
-        if stage2_patched:
+        if stage1_patched or stage2_patched:
             stage3_sync = self._eval_sync_guards(
-                sync_other, synthesis_guards, draft.text, ctx, include_omissions=False
+                sync_other, synthesis_guards, draft.text, ctx, include_omissions=True
             )
             dropped_valid = sorted(
                 ref
-                for ref in pre_stage2_sources - set(codec.extract(draft.text))
+                for ref in pre_repair_sources - set(codec.extract(draft.text))
                 if ref in ctx.evidence.known_ids
                 and ref not in ctx.evidence.care_agent_question_ids
                 and not any(ref in issue for issue in stage2_issues)
@@ -683,15 +761,36 @@ class AgentLoop:
                     )
                 )
             stage3_decision = _merge_decisions(decisions)
-            await self._apply_staged_stage(
-                stage_name="stage3_safety",
-                decision=stage3_decision,
-                draft=draft,
-                physician_request=physician_request,
-                codec=codec,
-                ctx=ctx,
-                step=step + 4,
-            )
+            if not stage3_decision.passed:
+                if _can_repair():
+                    repairs_used += 1
+                    stage3_patched = await self._apply_staged_stage(
+                        stage_name="stage3_safety",
+                        decision=stage3_decision,
+                        draft=draft,
+                        physician_request=physician_request,
+                        codec=codec,
+                        ctx=ctx,
+                        step=step + 5,
+                    )
+                    if stage3_patched and async_guards:
+                        stage3_recheck = await _eval_grounding()
+                        if not stage3_recheck.passed:
+                            if _can_repair():
+                                repairs_used += 1
+                                await self._apply_staged_stage(
+                                    stage_name="stage3_grounding_recheck",
+                                    decision=stage3_recheck,
+                                    draft=draft,
+                                    physician_request=physician_request,
+                                    codec=codec,
+                                    ctx=ctx,
+                                    step=step + 6,
+                                )
+                            else:
+                                _record_skipped("stage3_grounding_recheck", stage3_recheck)
+                else:
+                    _record_skipped("stage3_safety", stage3_decision)
 
         return draft.text
 

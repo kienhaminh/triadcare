@@ -16,7 +16,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any
 
@@ -32,7 +32,6 @@ from src.evaluation.release import (
     Case,
     Release,
 )
-from src.evaluation.rq3 import score_rq3
 from src.evaluation.run import dump
 from src.evaluation.trace import (
     ANALYSIS_TOOLS,
@@ -43,6 +42,7 @@ from src.evaluation.trace import (
     citation_check,
     consultation_text,
     consultations,
+    expand_short_citations,
     normalize,
     retrieval,
     source_retrieved,
@@ -54,8 +54,6 @@ from src.integrations.ledger.corpus import IMPORTED_SPEAKERS
 STAGE_ARTIFACTS: dict[str, str | None] = {
     "ledger_to_context": "care_context",
     "source_to_specialist": "specialist_answers",
-    "sources_to_proposal": "stored_proposal",
-    "proposal_to_revision": "stored_proposal",
     "source_to_final": "final_answer",
 }
 ARTIFACT_NOTES = {
@@ -63,11 +61,9 @@ ARTIFACT_NOTES = {
     "messages they cite, plus earlier Doctor answers of the same session.",
     "specialist_answers": "EHR and Radiologist Agent answers the Doctor received in the task.",
     "final_answer": "The Doctor's final answer text.",
-    "stored_proposal": "Content of the latest record-update proposal the Doctor stored during "
-    "the task; empty when it stored none.",
 }
 
-REVISION_GROUPS = {"follow_up", "record_revision"}
+REVISION_GROUPS = {"follow_up"}
 
 # Judge questions are independent, and the cache keeps one file per question, so threads
 # can ask them at the same time. The order of the results stays the order of the items.
@@ -172,7 +168,12 @@ def _analyses(record: dict) -> list[str]:
     ]
 
 
-def score_imaging(case: Case, tasks: dict[str, dict], specialist: list[dict]) -> list[dict]:
+def score_imaging(
+    case: Case,
+    tasks: dict[str, dict],
+    specialist: list[dict],
+    seeded_results: list[dict] | None = None,
+) -> list[dict]:
     """Score result reuse by availability, access, citation, and incorporation."""
     results = []
     for metric in ("imaging_reuse", "imaging_rerun"):
@@ -196,7 +197,9 @@ def score_imaging(case: Case, tasks: dict[str, dict], specialist: list[dict]) ->
                      if step.get("tool") in ANALYSIS_TOOLS),
                     len(record.get("trace", [])),
                 )
-                sources = imaging_sources(case, tasks, opportunity["task_id"])
+                sources = imaging_sources(
+                    case, tasks, opportunity["task_id"], seeded_results=seeded_results
+                )
                 eligible = {
                     key: source
                     for key, value in sources.items()
@@ -305,19 +308,14 @@ def score_provenance(
     case: Case,
     tasks: dict[str, dict],
     readback: list[dict],
-    records: dict | None,
     imaging_results: list[dict],
     consults: bool,
 ) -> list[dict]:
     """Trace each required source ID through three stages: the record tools returned it, a
     specialist answer cited it, and the task output cited it. A check-in counts as returned
     only when the text of the anchored message was read. An imaging
-    study counts as cited when the output cites an imaging result of that study. The output
-    of a proposal task is its stored proposal."""
+    study counts as cited when the output cites an imaging result of that study."""
     study_of = {r["result_id"]: r["study_id"] for r in imaging_results}
-    proposal_tasks = (
-        {records["proposal_task"], records["revision_task"]} if records is not None else set()
-    )
     results = []
     for task in case.tasks:
         targets = _provenance_targets(case, task["id"])
@@ -337,13 +335,9 @@ def score_provenance(
         evidence = retrieval(session_steps)
         specialist_text = "\n".join(c["answer"] for c in consultations(trace) if c["error"] is None)
         output = record["answer"]
-        if task["id"] in proposal_tasks:
-            # A proposal cites its sources in its text or in its sources field.
-            mine = [p for p in records["stored"]["proposals"] if p["request_id"] == task["id"]]
-            output = "\n".join([mine[-1]["content"], *mine[-1]["sources"]]) if mine else ""
         cited = {
-            "specialist": set(CitationCodec.extract(specialist_text)),
-            "final": set(CitationCodec.extract(output)),
+            "specialist": set(CitationCodec.extract(expand_short_citations(specialist_text))),
+            "final": set(CitationCodec.extract(expand_short_citations(output))),
         }
         for target in targets:
             source_id = target.get("source_id", "imaging-fixture")
@@ -478,13 +472,10 @@ def score_calls(case: Case, tasks: dict[str, dict]) -> list[dict]:
     return results
 
 
-def _artifact(kind: str, record: dict, records: dict | None) -> str:
+def _artifact(kind: str, record: dict) -> str:
     trace = record.get("trace", [])
     if kind == "final_answer":
         return record["answer"]
-    if kind == "stored_proposal":
-        stored = [p for p in records["stored"]["proposals"] if p["request_id"] == record["task_id"]]
-        return stored[-1]["content"] if stored else ""
     if kind == "specialist_answers":
         parts = [
             consultation_text(c["result"])
@@ -502,7 +493,6 @@ def score_preservation(
     case: Case,
     tasks: dict[str, dict],
     judged: Judgments,
-    records: dict | None,
     consults: bool = True,
 ) -> dict[str, dict]:
 
@@ -512,19 +502,14 @@ def score_preservation(
         units = case.required(stage, task_id)
         record = tasks[task_id]
         comparison: dict[str, Any] = {"task_id": task_id, "required": len(units)}
-        missing = {"stored_proposal": records}
         # The single-agent baseline makes no consultations, so it has no such answers.
         consultation = artifact in {"care_context", "specialist_answers"}
-        if (
-            artifact is None
-            or (artifact in missing and missing[artifact] is None)
-            or (consultation and not consults)
-        ):
+        if artifact is None or (consultation and not consults):
             comparison["status"] = "runtime_unsupported"
         elif record["status"] != "completed":
             comparison["status"] = "not_executed"
         else:
-            text = _artifact(artifact, record, records)
+            text = _artifact(artifact, record)
             labels = stage == "source_to_final"
             if not text.strip():
                 verdict = {
@@ -564,7 +549,12 @@ def score_preservation(
     }
 
 
-def imaging_sources(case: Case, tasks: dict[str, dict], task_id: str) -> dict[str, str]:
+def imaging_sources(
+    case: Case,
+    tasks: dict[str, dict],
+    task_id: str,
+    seeded_results: list[dict] | None = None,
+) -> dict[str, str]:
     """Keep imaging evidence through this task, with ordered reads and analysis events."""
     studies = {
         study["study_id"]: {
@@ -575,6 +565,37 @@ def imaging_sources(case: Case, tasks: dict[str, dict], task_id: str) -> dict[st
         for study in case.imaging_catalog["studies"]
     }
     results: dict[str, dict] = {}
+    for row in seeded_results or ():
+        raw_result = (
+            json.loads(row["result"])
+            if isinstance(row.get("result"), str)
+            else (row.get("result") or {})
+        )
+        result = {
+            **raw_result,
+            "result_id": row.get("result_id"),
+            "analyzed_at": row.get("analyzed_at"),
+        }
+        study_id = result.get("study_id")
+        result_id = result.get("result_id")
+        if (
+            result.get("patient_id") != case.patient_id
+            or study_id not in studies
+            or not result_id
+        ):
+            continue
+        result_view = {k: v for k, v in result.items() if k not in ("execution_mode", "note")}
+        event = {
+            "task_id": "__seeded__",
+            "current_task": False,
+            "trace_index": -1,
+            "tool": "seeded_imaging_result",
+        }
+        entry = results.setdefault(result_id, {"result": result_view, "availability_events": []})
+        entry["availability_events"].append(event)
+        studies[study_id]["runtime_events"].append(
+            {**event, "observation": {"result_id": result_id, "seeded": True}}
+        )
     for task in case.tasks:
         record = tasks[task["id"]]
         for index, step in enumerate(record.get("trace", [])):
@@ -610,7 +631,10 @@ def imaging_sources(case: Case, tasks: dict[str, dict], task_id: str) -> dict[st
                     continue
                 result_id = result["result_id"]
                 result_ids.append(result_id)
-                entry = results.setdefault(result_id, {"result": result, "availability_events": []})
+                # The analysis call adds a note that the result is fresh. The note holds only
+                # for that call; the events record which task ran or read the result.
+                result_view = {k: v for k, v in result.items() if k not in ("execution_mode", "note")}
+                entry = results.setdefault(result_id, {"result": result_view, "availability_events": []})
                 entry["availability_events"].append(event)
             if tool in STORED_IMAGING_TOOLS:
                 detail = {k: v for k, v in observation.items() if k != "stored_results"}
@@ -836,16 +860,11 @@ def score_quality(
     rubric: dict,
     groups: dict[str, str],
     preservation: dict,
-    records: dict | None = None,
     statement_judges: list[Judgments] | None = None,
 ) -> list[dict]:
-    """Judge each task output. The output of a proposal or revision task is the stored
-    proposal; a revision is judged with its stored parent and the rejection reason."""
+    """Judge each task output. A follow-up is judged with the answer it revises and the
+    feedback."""
     finals = _comparisons(preservation, "source_to_final")
-    proposal_tasks = (
-        {records["proposal_task"], records["revision_task"]} if records is not None else set()
-    )
-    stored = {p["proposal_id"]: p for p in records["stored"]["proposals"]} if records else {}
 
     def score(task: dict) -> dict[str, Any]:
         record = tasks[task["id"]]
@@ -857,19 +876,11 @@ def score_quality(
         if groups.get(task["question_id"]) in REVISION_GROUPS and task["depends_on"]:
             previous = tasks[task["depends_on"]].get("answer")
             feedback = task["prompt"]
-        if task["id"] in proposal_tasks:
-            mine = [p for p in stored.values() if p["request_id"] == task["id"]]
-            if not mine:
-                entry["status"] = "no_output"
-                return entry
-            output = mine[-1]["content"]
-            parent = stored.get(mine[-1]["parent_id"])
-            previous, feedback = (parent["content"], record.get("effective_feedback", task["prompt"])) if parent else (None, None)
         sources, required = case.judge_sources(task["id"])
         required_units = case.required("source_to_final", task["id"]) or None
-        # The unit votes decide the coverage of a final answer. The rubric judge gets the
-        # units only for a stored proposal, where its own findings decide coverage.
-        coverage_by_code = task["id"] not in proposal_tasks and any(
+        # The unit votes decide the coverage of a final answer with an essential unit.
+        # For another answer, the rubric judge gets the units and decides coverage.
+        coverage_by_code = any(
             unit.get("priority") == "essential" for unit in required_units or []
         )
         rubric_units = None if coverage_by_code else required_units
@@ -901,8 +912,8 @@ def score_quality(
             cited_only=True,
             citation_resolution=source_citations,
         )
-        entry.update(
-            judged(
+        def rubric_vote(judge: Judgments) -> dict:
+            return judge(
                 question,
                 lambda answer, source_citations=source_citations, rubric_units=rubric_units, output=output: J.parse_rubric(
                     answer,
@@ -913,7 +924,9 @@ def score_quality(
                 ),
                 J.rubric_schema(rubric, rubric_units),
             )
-        )
+
+        rubric_votes = parallel(rubric_vote, statement_judges or [judged])
+        entry.update(J.merge_rubric_votes(rubric_votes))
         if coverage_by_code:
             unit_coverage(entry, required_units, finals.get(task["id"]))
         statements = J.split_statements(output, sources=full_sources)
@@ -1023,9 +1036,7 @@ UNIT_COVERAGE = {"retained": "present", "omitted": "absent", "incorrect": "incor
 
 def unit_coverage(entry: dict, units: list[dict], final: dict | None) -> None:
     """Set the coverage score from the source_to_final unit judgments, so that one judge
-    decides each unit. The rubric judge gets no units for this task. A proposal or
-    revision task keeps the rubric coverage: its scored output is the stored proposal,
-    not the final answer."""
+    decides each unit. The rubric judge gets no units for this task."""
     if entry.get("status") != "scored" or "coverage" not in entry["scores"]:
         return
     # The rubric judge returned a placeholder coverage, so a task without unit votes has
@@ -1054,28 +1065,22 @@ def _comparisons(preservation: dict, stage: str) -> dict[str, dict]:
     return {c["task_id"]: c for c in preservation[stage]["comparisons"]}
 
 
-# A proposal or revision task delivers the stored proposal; its chat answer only points to it.
-ESSENTIAL_STAGES = {"proposal": "sources_to_proposal", "revision": "proposal_to_revision"}
-
-
 def score_essential(case: Case, preservation: dict) -> list[dict]:
-    """Essential units retained in each final answer, with the task kind. For a proposal or
-    revision task, the final answer is the stored proposal.
+    """Essential units retained in each final answer, with the task kind.
 
     The primary output measure: a unit rate does not fall with the number of units a task
     requires, as the full pass does.
     """
     rows = []
     for task in case.tasks:
-        stage = ESSENTIAL_STAGES.get(task["kind"], "source_to_final")
         essential = [
             unit["id"]
-            for unit in case.required(stage, task["id"])
+            for unit in case.required("source_to_final", task["id"])
             if unit.get("priority") == "essential"
         ]
         if not essential:
             continue
-        comparison = _comparisons(preservation, stage).get(task["id"]) or {}
+        comparison = _comparisons(preservation, "source_to_final").get(task["id"]) or {}
         units = comparison.get("units") if comparison.get("status") == "scored" else None
         rows.append(
             {
@@ -1093,38 +1098,6 @@ def score_essential(case: Case, preservation: dict) -> list[dict]:
     return rows
 
 
-def score_revision_units(case: Case, preservation: dict) -> dict | None:
-    """Split W2-only reference units from retained earlier content.
-
-    W2-only units are required in the revision reference but not the proposal reference. Kept content:
-    units the proposal retained that the revision also requires. A unit the proposal missed
-    counts in neither, so a proposal error stays in
-    sources_to_proposal.
-    """
-    kinds = {task["kind"]: task["id"] for task in case.tasks}
-    if "proposal" not in kinds or "revision" not in kinds:
-        return None
-    proposal = _comparisons(preservation, "sources_to_proposal").get(kinds["proposal"]) or {}
-    revision = _comparisons(preservation, "proposal_to_revision").get(kinds["revision"]) or {}
-    first = {u["id"] for u in case.required("sources_to_proposal", kinds["proposal"])}
-    second = [u["id"] for u in case.required("proposal_to_revision", kinds["revision"])]
-    if proposal.get("status") != "scored" or revision.get("status") != "scored":
-        return {"status": "not_scored"}
-    kept_before = [
-        u for u in second if u in first and proposal["units"][u]["status"] == "retained"
-    ]
-    changes = [u for u in second if u not in first]
-
-    def retained(units: list[str]) -> int:
-        return sum(revision["units"][u]["status"] == "retained" for u in units)
-
-    return {
-        "status": "scored",
-        "changes": {"count": retained(changes), "total": len(changes)},
-        "kept": {"count": retained(kept_before), "total": len(kept_before)},
-    }
-
-
 def score_run(
     run_dir: Path,
     release: Release,
@@ -1140,10 +1113,14 @@ def score_run(
     judged = Judgments(run_dir / "judgments", ask, identity)
     readback_path = run_dir / "ledger-readback.json"
     readback = json.loads(readback_path.read_text()) if readback_path.exists() else []
-    records_path = run_dir / "records.json"
-    records = json.loads(records_path.read_text()) if records_path.exists() else None
     imaging_path = run_dir / "imaging-results.json"
     imaging_results = json.loads(imaging_path.read_text()) if imaging_path.exists() else []
+    seeded_ids = {
+        item["result_id"]
+        for item in manifest.get("seeded_imaging_results", [])
+        if isinstance(item, dict) and item.get("result_id")
+    }
+    seeded_results = [row for row in imaging_results if row.get("result_id") in seeded_ids]
     condition = manifest.get("condition", "full")
     # The single-agent system consults no specialist, so these measures do not apply.
     consults = condition != "single_agent"
@@ -1157,7 +1134,6 @@ def score_run(
                 case,
                 tasks,
                 Judgments(run_dir / "judgments", ask, vote),
-                records,
                 consults,
             )
             for vote in vote_identities(identity, votes)
@@ -1171,7 +1147,7 @@ def score_run(
         for vote in vote_identities(quality_identity, votes)
     ]
     quality = score_quality(
-        case, tasks, quality_judged, rubric, release.question_groups(), preservation, records,
+        case, tasks, quality_judged, rubric, release.question_groups(), preservation,
         statement_judges,
     )
     judge = identity if votes == 1 else {**identity, "votes": votes}
@@ -1190,14 +1166,11 @@ def score_run(
         "source_needs": score_source_needs(case, tasks),
         "specialist_results": specialist,
         "specialist_calls": score_calls(case, tasks) if consults else [],
-        "imaging": score_imaging(case, tasks, specialist),
-        "provenance": score_provenance(
-            case, tasks, readback, records, imaging_results, consults
-        ),
+        "imaging": score_imaging(case, tasks, specialist, seeded_results=seeded_results),
+        "provenance": score_provenance(case, tasks, readback, imaging_results, consults),
         "preservation": preservation,
         "quality": quality,
         "essential": score_essential(case, preservation),
-        "rq3": score_rq3(case, tasks, records),
         "citations": [
             {
                 "task_id": task_id,
@@ -1215,7 +1188,6 @@ def score_run(
             for task_id, record in tasks.items()
             if record["status"] == "completed"
         ],
-        "revision_units": score_revision_units(case, preservation),
     }
     dump(run_dir / "scores.json", scores)
     return scores
@@ -1232,11 +1204,19 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("out", type=Path, help="output directory of src.evaluation.run")
     parser.add_argument("--cached-only", action="store_true", help="use cached judge answers only")
     parser.add_argument(
-        "--votes", type=int, default=3, help="judge votes per unit question (majority decides)"
+        "--votes",
+        type=int,
+        default=3,
+        help="judge votes per preservation unit, statement grounding, and rubric question",
+    )
+    parser.add_argument(
+        "--jobs", type=int, default=1, help="maximum concurrent scenarios to score (default: 1)"
     )
     args = parser.parse_args(argv)
     if args.votes < 1:
         parser.error("--votes must be at least 1.")
+    if args.jobs < 1:
+        parser.error("--jobs must be at least 1.")
 
     from dotenv import load_dotenv
 
@@ -1244,9 +1224,20 @@ def main(argv: list[str] | None = None) -> int:
     release = Release.load()
     judge = judge_from_env(require_key=not args.cached_only)
     ask = None if args.cached_only else judge
-    for run_dir in run_directories(args.out):
-        scores = score_run(run_dir, release, ask, judge.identity(), votes=args.votes)
-        print(f"scored {scores['model']} {scores['scenario_id']}", flush=True)
+    dirs = run_directories(args.out)
+    if args.jobs == 1 or len(dirs) <= 1:
+        for run_dir in dirs:
+            scores = score_run(run_dir, release, ask, judge.identity(), votes=args.votes)
+            print(f"scored {scores['model']} {scores['scenario_id']}", flush=True)
+    else:
+        with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+            futures = [
+                pool.submit(score_run, run_dir, release, ask, judge.identity(), votes=args.votes)
+                for run_dir in dirs
+            ]
+            for future in as_completed(futures):
+                scores = future.result()
+                print(f"scored {scores['model']} {scores['scenario_id']}", flush=True)
     return 0
 
 

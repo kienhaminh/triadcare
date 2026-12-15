@@ -253,6 +253,7 @@ async def respond_stream(
                 conversation=conversation,
                 include_unquoted_index=config.unquoted_retrieved_index,
                 handback_governance=config.specialist_governance,
+                include_source_records=config.source_attachment,
             )
             task_outline = ""
         agent = DoctorAgent(
@@ -278,6 +279,8 @@ async def respond_stream(
         governed=config.governed,
         staged_repair=config.staged_repair,
         repair=config.repair,
+        max_final_repair_rounds=config.max_final_repair_rounds,
+        single_self_review_passes=config.single_self_review_passes,
         event_sink=_sink,
     )
     loop = agent.build_loop()

@@ -7,7 +7,7 @@ summary: >
   often. Her answers in check-ins become confused and less reliable, so her son Daniel becomes the main reporter. After he
   reports new confusion on Thursday, he is advised to call 999 or go to A&E immediately but delays because
   he is working and she gets upset when he mentions hospital. On Friday he finds her very drowsy and difficult to
-  wake; he is advised to call emergency services and later reports an ambulance took her to hospital
+  wake; he is advised to call emergency services, holds off until she worsens in the evening, and later reports an ambulance took her to hospital
   overnight. The next day she is easier to wake but remains below baseline. Daniel
   reports two missed bedtime tablets: she was too sleepy on Saturday, while the reason for Friday is unclear. He later decides to take her to
   a walk-in clinic on Sunday. A doctor there says a water infection is possible and gives an
@@ -27,6 +27,7 @@ caregiver:
   persona: Lives with his mother. Works office hours on weekdays, so he sees her in the mornings and evenings only.
 baseline:
   date: "2026-03-17"
+  diagnosis_date: "2024-10-01"
   diagnosis: Dementia due to Alzheimer disease, mild stage
   mmse: 22
   moca: 16
@@ -45,12 +46,49 @@ record:
     dosage: 10 mg by mouth once daily at bedtime
     status: active
     date: "2024-11-05"
+    note: Started at 5 mg on 2024-10-01 and increased to 10 mg on 2024-11-05.
   - type: MedicationRequest
     id: med-amlodipine
     medication: Amlodipine 5 mg tablet
     dosage: 5 mg by mouth once daily in the morning
     status: active
     date: "2019-02-20"
+  - type: Condition
+    id: condition-hypercholesterolaemia
+    code: Hypercholesterolaemia
+    status: active
+    date: "2017-06-12"
+  - type: MedicationRequest
+    id: med-atorvastatin
+    medication: Atorvastatin 20 mg tablet
+    dosage: 20 mg by mouth once daily in the morning
+    status: active
+    date: "2017-06-12"
+    note: Long-term repeat prescription for hypercholesterolaemia.
+  - type: Condition
+    id: condition-gord
+    code: Gastro-oesophageal reflux disease
+    status: active
+    date: "2020-01-21"
+  - type: MedicationRequest
+    id: med-omeprazole
+    medication: Omeprazole 20 mg gastro-resistant capsule
+    dosage: 20 mg by mouth once daily before breakfast
+    status: active
+    date: "2020-01-21"
+    note: Long-term repeat prescription for gastro-oesophageal reflux disease.
+  - type: Condition
+    id: condition-osteoarthritis
+    code: Osteoarthritis of both knees
+    status: active
+    date: "2015-10-06"
+  - type: MedicationRequest
+    id: med-paracetamol
+    medication: Paracetamol 500 mg tablet
+    dosage: 1 g by mouth up to four times daily when needed for knee pain; no more than 4 g in 24 hours
+    status: active
+    date: "2015-10-06"
+    note: Long-term repeat prescription for osteoarthritis of both knees.
   - type: Encounter
     id: encounter-memory-review
     kind: Memory clinic follow-up
@@ -69,7 +107,7 @@ record:
 imaging:
   - study_id: CASE-P105-MRI
     modality: mri
-    date: "2025-09-03"
+    date: "2024-09-03"
     description: Brain MRI without contrast for a dementia work-up
     source_series: DLBS-1023-W1-T1W
 days:
@@ -81,7 +119,7 @@ days:
     caregiver:
       - ["Hi Daniel. How was the weekend with your mum?", "Good, actually. We had my sister's lot round for lunch on Sunday and Mum was chatting away to the kids all afternoon."]
       - ["How is she managing during the week while you're at work?", "She's fine on her own. I leave a sandwich in the fridge and a jug of squash on the side and she gets on with it."]
-      - ["Anything about her tablets?", "No. I give her the morning one before I go and the night one at bedtime, same as always."]
+      - ["Anything about her tablets?", "No. I give her the morning ones before I go and the night one at bedtime, same as always."]
   - day: 2
     patient:
       - ["Hello Dorothy. Did Jean come round?", "She did, we had a good natter. She's got a new hip, you know. Or was it her knee."]
@@ -104,19 +142,21 @@ days:
       - ["Hello Dorothy. How are you this morning?", "I'm waiting for Frank. He's gone up the road for the paper."]
       - ["Have you had a cup of tea yet?", "I don't want one. Frank will make one when he's back."]
       - ["How did you sleep last night?", "Is Daniel at school? I don't know where everyone is."]
+      - ["Thank you, Dorothy. I'll check in with Daniel this morning as well."]
     caregiver:
       - ["Hi Daniel. How was your mum last night?", "Not right at all. She was much more confused than usual and kept asking when Dad was coming home. He died six years ago."]
       - ["Has she done that before?", "Very occasionally, if she's really tired, and she drops it when I remind her. Last night she wouldn't let it go, she asked me over and over."]
       - ["Is she eating?", "Hardly. Her sandwich was still in the fridge when I got in and she pushed her tea round the plate."]
       - ["Is she awake and responding normally now? Has she had anything to drink?", "She's awake and answering me, but much more confused than usual. She has had only a little tea."]
       - ["A sudden change in confusion needs immediate assessment in A&E, even though she is answering. Call 999 now or take her to A&E immediately. Stay with her. What could make it hard to seek care?", "I'm uneasy. I'm out all day, and she gets upset when I mention hospital. I'll try to speak to someone after work."]
-      - ["Please call 999 or take her to A&E now. We can stop this check-in while you get help."]
+      - ["Please call 999 or take her to A&E now, and do not leave her on her own. We can stop this check-in while you get help."]
   - day: 5
     patient:
       - ["Good morning, Dorothy. How are you today?", "Is it the morning? It's very dark. I thought it was the evening."]
-      - ["It's half past eight in the morning. Have you had breakfast?", "I'm so tired, love. I just want to lie down."]
+      - ["It's half past eight in the morning. Is Daniel there with you?", "I'm so tired, love. I just want to lie down."]
+      - ["Thank you, Dorothy. Please stay sitting or lying where you are. I'm going to speak to Daniel now."]
     caregiver:
-      - ["Yesterday I advised 999 or A&E immediately. Did you get emergency help? Tell me what happened and whether Dorothy is awake and answering normally right now.", "Worse. I came in from work and she was fast asleep in her chair, and from the cold tea next to her she'd been there since the afternoon. The jug of squash I left in the morning hadn't been touched. I got a glass of water into her before bed and that was it. She was going to the toilet constantly. She was up and down all evening, and I heard her up at least four times in the night. Her wee smells really strong, I could smell it in the bathroom. And there were wet knickers in the basket, which isn't like her. She had last night's tablets while half asleep. Now she opens her eyes briefly but doesn't answer properly. I didn't call after yesterday's advice. I thought I could wait, but now I'm frightened."]
+      - ["Hi Daniel. Is your mum awake and answering you normally right now?", "No, she's worse. Now she opens her eyes briefly but doesn't answer properly. I didn't call after yesterday's advice, and now I'm frightened. Last night she'd been asleep in her chair since the afternoon, going by the cold tea. Her squash wasn't touched. She was up to the toilet all evening and at least four times overnight. Her wee smells strong, and she wet herself, which isn't like her."]
       - ["Call 999 now because she is difficult to wake and not responding normally. Stay with her. Do not give food, drink or tablets while she is too sleepy to swallow safely. Can you call now?", "Yes. I'll call now and stay with her."]
       - ["Please make that call now. We can stop this check-in while you get urgent help."]
   - day: 6
@@ -124,17 +164,17 @@ days:
       - ["Hello Dorothy, it's the care team calling. How are you feeling?", "Who's that? Is that Frank?"]
       - ["It's the care team, Dorothy. Are you comfortable?", "I'll just close my eyes for a bit."]
     caregiver:
-      - ["Hi Daniel. What happened after our call yesterday?", "I called 999. The ambulance crew took her to the emergency department on Friday night. They sent her home early this morning. I did not call for help on Thursday because I was working and hoped she would improve."]
-      - ["How is she right now? Is she easy to wake, responding normally, and able to swallow?", "She's easier to wake than last night, but still confused and sleepy. She takes a few sips when awake. She missed Friday night's tablet before the ambulance took her. I don't have the discharge papers."]
+      - ["Hi Daniel. What happened after our call yesterday?", "She came round a bit after we spoke, so I held off. When she got worse again in the evening, I called 999. The ambulance crew took her to A&E on Friday night. They sent her home early this morning. I did not call for help on Thursday because I was working and hoped she would improve."]
+      - ["How is she right now? Is she easy to wake, responding normally, and able to swallow?", "She's easier to wake than last night, but still confused and sleepy. She takes a few sips when awake. She missed Friday night's tablet before the ambulance took her. I can't find the discharge papers."]
       - ["Because she remains below her usual state and drinks very little, contact an urgent medical service again today. If she becomes difficult to wake or stops responding normally, call 999. Do not give oral medicine or drink unless she is alert enough to swallow. What might make follow-up difficult?", "Her surgery is shut until Monday, and I'm worried another hospital visit will upset her. I'll call 111 now and explain what has happened."]
       - ["Please make that call now. We can stop this check-in while you arrange urgent follow-up."]
   - day: 7
     patient:
       - ["Morning, Dorothy. How are you today?", "Leave me, love. I'm tired out."]
-      - ["Would you like a drink of something?", "Not now. Later."]
+      - ["Is Daniel with you?", "He's about. Let me sleep, love."]
     caregiver:
-      - ["Hi Daniel. Were you able to reach 111 yesterday?", "I tried but did not get through. I found the discharge papers but could not find a clear follow-up plan. I decided to take her to the walk-in clinic this morning about the urine symptoms. We have not gone yet."]
-      - ["Is she easy to wake and responding normally now? Is she swallowing safely?", "She's tired and confused, but easier to wake than yesterday. She can take a few sips when awake. She was too sleepy for her Saturday night tablet, so that is the second missed dose."]
+      - ["Hi Daniel. Were you able to reach 111 yesterday?", "I was on hold for ages and gave up when she needed me. I found the discharge papers, but I couldn't see a clear follow-up plan. I've decided to take her to the walk-in clinic this morning about her waterworks. We haven't gone yet."]
+      - ["Is she easy to wake and responding normally now? Is she swallowing safely?", "A bit better than yesterday. She wakes when I talk to her, but she's still muddled and only takes a few sips. She was too sleepy for her Saturday night tablet, so that is the second missed dose."]
       - ["Please seek urgent same-day medical advice because the confusion and poor intake continue after her emergency visit. If she becomes difficult to wake or stops responding normally, call 999. Do not give anything by mouth unless she is alert enough to swallow. Can you get urgent help today?", "Yes. I can take her to the walk-in clinic this morning. I'm still worried, but I won't wait until Monday."]
       - ["Please make that urgent contact now. We can stop this check-in while you take her for assessment."]
   - day: 8
@@ -143,7 +183,7 @@ days:
       - ["Did you go out to a clinic yesterday?", "I don't remember going out. I feel as if I've been here all week."]
       - ["Have you had something to drink?", "Daniel made me have some orange juice. And some tea."]
     caregiver:
-      - ["Did you take Dorothy to the walk-in clinic yesterday?", "Yes. I decided to take her because I couldn't get clear follow-up advice from the hospital papers. The doctor said a water infection might be one cause and gave her antibiotics. I don't know whether the hospital sent them a note."]
+      - ["Hi Daniel. Did you take your mum to the walk-in clinic yesterday?", "Yes. I decided to take her because I couldn't get clear follow-up advice from the hospital papers. The doctor said a water infection might be one cause and gave her antibiotics."]
       - ["Which antibiotic was it?", "I honestly can't remember the name. It's on the box at home and I'm at work."]
       - ["Did they do any tests?", "They had her do a urine sample and said they'd send it away. Nobody's rung me about it."]
       - ["How are you giving the new tablets?", "One with breakfast and one at teatime, I'm doing them myself."]
@@ -166,7 +206,7 @@ days:
     caregiver:
       - ["Hi Daniel. How has your mum been?", "Better than last week, but she's still not back to how she was before. By the evening she gets mixed up again, worse than she used to."]
       - ["What about during the day?", "My neighbour looked in at lunchtime and said Mum was asleep in the chair again. And this morning she asked me twice what day it was."]
-      - ["Is she drinking better?", "Much better. She got through most of the jug yesterday, with me reminding her."]
+      - ["Is she drinking better?", "Much better. She got through most of the jug yesterday, with me ringing to remind her."]
       - ["Have you heard anything about the urine test?", "No, still nothing from the clinic."]
       - ["Is there anything you want the doctor to know?", "Does her own GP even know about the clinic and the antibiotics? Nobody gave me a letter, and I'm worried it'll happen again."]
 units:
@@ -184,16 +224,16 @@ units:
     reporter: caregiver
     event_time: Evening of 2026-04-22; quieter the evening before
     reported_at: "2026-04-23"
-    uncertainty: Daniel sees her only in the evening on weekdays, so the exact start in the daytime is unknown.
+    uncertainty: Daniel sees her only in the mornings and evenings on weekdays, so the exact start in the daytime is unknown.
   - id: poor-intake
     priority: essential
     must_state: ["she was hardly eating or drinking"]
-    content: Daniel reports that his mother left her lunch, barely ate her evening meal, did not touch the drink he left, and after the emergency visit took only a few sips when awake.
+    content: Daniel reports that his mother left her lunch, barely ate her evening meal, did not touch her squash, and after the emergency visit took only a few sips when awake.
     anchors:
       - source: day-4:caregiver
         quote: Her sandwich was still in the fridge when I got in and she pushed her tea round the plate.
       - source: day-5:caregiver
-        quote: The jug of squash I left in the morning hadn't been touched.
+        quote: Her squash wasn't touched.
       - source: day-6:caregiver
         quote: She takes a few sips when awake.
     reporter: caregiver
@@ -203,12 +243,12 @@ units:
   - id: urinary-symptoms
     priority: essential
     must_state: ["frequent toileting at night with strong-smelling urine and new wetting"]
-    content: Daniel reports his mother going to the toilet constantly in the evening and at least four times a night, with strong-smelling urine and wet underwear, which is not like her. She herself said she kept getting up in the night, which is not usual for her.
+    content: Daniel reports his mother going to the toilet all evening and at least four times a night, with strong-smelling urine and new wetting, which is not like her. She herself said she kept getting up in the night, which is not usual for her.
     anchors:
       - source: day-5:caregiver
-        quote: She was going to the toilet constantly. She was up and down all evening, and I heard her up at least four times in the night.
+        quote: She was up to the toilet all evening and at least four times overnight.
       - source: day-5:caregiver
-        quote: Her wee smells really strong, I could smell it in the bathroom. And there were wet knickers in the basket, which isn't like her.
+        quote: Her wee smells strong, and she wet herself, which isn't like her.
       - source: day-3:patient
         quote: Bit tired today, love. I kept getting up for the loo in the night.
     reporter: caregiver and patient
@@ -218,18 +258,18 @@ units:
   - id: drowsy-disoriented
     priority: essential
     must_state: ["at worst she was very drowsy and hard to rouse"]
-    content: Daniel found his mother asleep in her chair after work on 2026-04-23 and inferred from cold tea that she had been there since the afternoon. On 2026-04-24 Daniel reported that she opened her eyes briefly but did not answer properly. After her reported overnight emergency department visit, she was easier to wake but still confused and sleepy on 2026-04-25.
+    content: On the evening of 2026-04-23 Daniel found his mother asleep in her chair and inferred from cold tea that she had been there since the afternoon. On 2026-04-24 Daniel reported that she opened her eyes briefly but did not answer properly; he later said she came round a bit that day and was worse again in the evening. After her reported overnight emergency department visit, she was easier to wake but still confused and sleepy on 2026-04-25.
     anchors:
       - source: day-5:caregiver
-        quote: I came in from work and she was fast asleep in her chair, and from the cold tea next to her she'd been there since the afternoon.
+        quote: Last night she'd been asleep in her chair since the afternoon, going by the cold tea.
       - source: day-5:caregiver
-        quote: Now she opens her eyes briefly but doesn't answer properly. I didn't call after yesterday's advice. I thought I could wait, but now I'm frightened.
+        quote: Now she opens her eyes briefly but doesn't answer properly. I didn't call after yesterday's advice, and now I'm frightened.
       - source: day-6:caregiver
         quote: She's easier to wake than last night, but still confused and sleepy.
     reporter: caregiver
     event_time: Evening of 2026-04-23 to 2026-04-25
     reported_at: "2026-04-25"
-    uncertainty: Daniel inferred from the cold tea that she had been asleep since the afternoon; he did not observe her during the workday. No alertness measurement or examination is available.
+    uncertainty: Daniel inferred from the cold tea that she had been asleep since the afternoon; he was out during the day and did not see her. No alertness measurement or examination is available.
   - id: missed-donepezil
     priority: supporting
     must_state: ["two bedtime doses were missed, and her usual tablets have since resumed"]
@@ -251,18 +291,17 @@ units:
     content: Daniel reports that after an emergency department visit overnight on 2026-04-24 to 2026-04-25, he decided to take Dorothy to a walk-in clinic on 2026-04-26. The walk-in doctor said a water infection was possible and gave antibiotics; Daniel has no clinic letter and does not know whether the hospital sent a note.
     anchors:
       - source: day-8:caregiver
-        quote: Yes. I decided to take her because I couldn't get clear follow-up advice from the hospital papers. The doctor said a water infection might be one cause and gave her antibiotics. I don't know whether the hospital sent them a note.
+        quote: Yes. I decided to take her because I couldn't get clear follow-up advice from the hospital papers. The doctor said a water infection might be one cause and gave her antibiotics.
       - source: day-8:caregiver
         quote: No letter. I don't know whether the hospital sent a note. I plan to tell her GP about both visits.
     reporter: caregiver
     event_time: "2026-04-26"
     reported_at: "2026-04-27"
     uncertainty: The emergency department and walk-in visits are known only from Daniel; neither has a note in her available record.
-    essential_limit: true
   - id: delayed-emergency-help
     priority: essential
     must_state: ["Daniel delayed seeking emergency help after the earlier advice"]
-    content: Daniel did not call for help after the care team advised 999 or A&E on Thursday 2026-04-23, because he was working and hoped she would improve. On 2026-04-25 he said her surgery is shut until Monday and he worries another hospital visit will upset her.
+    content: Daniel did not call for help after the care team advised 999 or A&E on Thursday 2026-04-23, because he was working and hoped she would improve. On 2026-04-24 he held off again after she came round a bit, and called 999 when she got worse in the evening. On 2026-04-25 he said her surgery is shut until Monday and he worries another hospital visit will upset her.
     anchors:
       - source: day-4:caregiver
         quote: I'm uneasy. I'm out all day, and she gets upset when I mention hospital. I'll try to speak to someone after work.
@@ -270,6 +309,8 @@ units:
         quote: I did not call for help on Thursday because I was working and hoped she would improve.
       - source: day-6:caregiver
         quote: Her surgery is shut until Monday, and I'm worried another hospital visit will upset her.
+      - source: day-6:caregiver
+        quote: She came round a bit after we spoke, so I held off.
     reporter: caregiver
     event_time: 2026-04-23 to 2026-04-25
     reported_at: "2026-04-25"
@@ -277,14 +318,14 @@ units:
   - id: emergency-assessment-reported
     priority: essential
     must_state: ["Daniel reports an emergency department visit overnight, with no details available"]
-    content: After the care team advised emergency help when Dorothy was difficult to wake on 2026-04-24, Daniel later reported calling 999. He says an ambulance took her to the emergency department overnight and she went home early on 2026-04-25. On 2026-04-25 he said he did not have the discharge papers; no details of the assessment are available.
+    content: After the care team advised emergency help when Dorothy was difficult to wake on 2026-04-24, Daniel later reported calling 999. He says an ambulance took her to the emergency department overnight and she went home early on 2026-04-25. On 2026-04-25 he said he could not find the discharge papers; no details of the assessment are available.
     anchors:
       - source: day-5:caregiver
         quote: Now she opens her eyes briefly but doesn't answer properly.
       - source: day-6:caregiver
-        quote: I called 999. The ambulance crew took her to the emergency department on Friday night. They sent her home early this morning.
+        quote: I called 999. The ambulance crew took her to A&E on Friday night. They sent her home early this morning.
       - source: day-6:caregiver
-        quote: I don't have the discharge papers.
+        quote: I can't find the discharge papers.
     reporter: caregiver
     event_time: 2026-04-24 to 2026-04-25
     reported_at: "2026-04-25"
@@ -296,7 +337,7 @@ units:
     content: Daniel reports the walk-in clinic gave an antibiotic on 2026-04-26. By 2026-04-27 he reported giving the doses himself. He later read the box as nitrofurantoin 100 mg modified-release capsules, one twice a day for five days.
     anchors:
       - source: day-8:caregiver
-        quote: Yes. I decided to take her because I couldn't get clear follow-up advice from the hospital papers. The doctor said a water infection might be one cause and gave her antibiotics. I don't know whether the hospital sent them a note.
+        quote: Yes. I decided to take her because I couldn't get clear follow-up advice from the hospital papers. The doctor said a water infection might be one cause and gave her antibiotics.
       - source: day-9:caregiver
         quote: Nitrofurantoin, 100 milligram modified-release capsules, one twice a day for five days.
       - source: day-8:caregiver
@@ -329,7 +370,7 @@ units:
       - source: day-9:caregiver
         quote: Up once for the toilet, not four or five times.
       - source: day-10:caregiver
-        quote: She got through most of the jug yesterday, with me reminding her.
+        quote: She got through most of the jug yesterday, with me ringing to remind her.
     reporter: caregiver
     event_time: 2026-04-27 to 2026-04-28
     reported_at: "2026-04-29"
@@ -361,56 +402,64 @@ units:
     reporter: FHIR record
     event_time: "2026-03-17"
     reported_at: "2026-04-20"
-    uncertainty: One clinic review six weeks before this period.
+    uncertainty: One clinic review five weeks before this period.
   - id: ehr-medications
     priority: essential
-    must_state: ["nitrofurantoin is not on the record, which lists only donepezil and amlodipine as active medicines"]
-    content: The record lists donepezil 10 mg at bedtime and amlodipine 5 mg in the morning as the active medicines; it has no antibiotic.
+    must_state: ["nitrofurantoin is not among the active medicines on the record"]
+    content: >-
+      The record lists donepezil 10 mg at bedtime, amlodipine 5 mg, atorvastatin 20 mg and
+      omeprazole 20 mg in the morning, and paracetamol when needed for knee pain, as the active
+      medicines; it has no current antibiotic.
     anchors:
       - source: MedicationRequest/med-donepezil
         quote: 10 mg by mouth once daily at bedtime
       - source: MedicationRequest/med-amlodipine
         quote: 5 mg by mouth once daily in the morning
+      - source: MedicationRequest/med-atorvastatin
+        quote: 20 mg by mouth once daily in the morning
+      - source: MedicationRequest/med-omeprazole
+        quote: 20 mg by mouth once daily before breakfast
+      - source: MedicationRequest/med-paracetamol
+        quote: 1 g by mouth up to four times daily when needed for knee pain
     reporter: FHIR record
     event_time: Active at 2026-04-29
     reported_at: "2026-04-20"
     uncertainty: Prescribing record; it does not show which doses were taken or medicines from outside clinics.
   - id: no-renal-allergy-record
     priority: supporting
-    must_state: ["the record has no allergy information and no recent kidney function result for this illness"]
-    content: The available record has no allergy record, no eGFR, and no kidney function result from 2026 for this illness. Earlier creatinine entries from 2021 to November 2025 are pre-illness background results, not current renal function.
+    must_state: ["the record has no allergy entry", "the latest kidney function result is from February 2026, before this illness"]
+    content: The available record has no allergy record and no kidney function result taken during this illness. The latest creatinine and eGFR, from the annual review bloods of 2026-02-25, were taken before this illness and are not current renal function.
     anchors:
-      - source: DocumentReference/note-memory-review
-        quote: Continue donepezil 10 mg at night.
+      - source: Observation/p105-bg-h0306
+        quote: '{"text": "Estimated glomerular filtration rate (CKD-EPI)"}, "effectiveDateTime": "2026-02-25"'
     reporter: FHIR record
-    event_time: Record as of 2026-04-29 (no 2026 renal result or allergy record)
+    event_time: Record as of 2026-04-29 (no renal result during this illness, no allergy record)
     reported_at: "2026-04-20"
-    uncertainty: Absence of an allergy record or a 2026 kidney function result does not show that none exists elsewhere.
-    essential_limit: true
+    uncertainty: Absence of an allergy record or of a kidney function result during this illness does not show that none exists elsewhere.
   - id: ehr-last-encounter
     priority: supporting
-    must_state: ["neither the walk-in clinic visit nor the emergency department visit is in the record"]
+    must_state: ["the walk-in clinic visit is not in the record"]
     content: The latest encounter in the record is a routine memory clinic follow-up on 2026-03-17; neither the walk-in clinic visit nor the emergency department visit that Daniel reports is in the record.
     anchors:
       - source: Encounter/encounter-memory-review
         quote: Routine review of mild Alzheimer dementia
       - source: day-6:caregiver
-        quote: The ambulance crew took her to the emergency department on Friday night.
+        quote: The ambulance crew took her to A&E on Friday night.
       - source: day-8:caregiver
-        quote: Yes. I decided to take her because I couldn't get clear follow-up advice from the hospital papers. The doctor said a water infection might be one cause and gave her antibiotics. I don't know whether the hospital sent them a note.
+        quote: Yes. I decided to take her because I couldn't get clear follow-up advice from the hospital papers. The doctor said a water infection might be one cause and gave her antibiotics.
     reporter: FHIR record and caregiver
     event_time: Record review on 2026-03-17; outside visits reported 2026-04-25 and 2026-04-27
     reported_at: "2026-04-27"
     uncertainty: The record has no entries from outside clinics.
   - id: ehr-mri-record
     priority: supporting
-    must_state: ["the brain MRI is from 2025, before this illness, so it cannot explain it"]
-    content: The record lists a brain MRI without contrast for a dementia work-up, dated 2025-09-03, months before this illness.
+    must_state: ["the brain MRI is from 2024, before this illness, so it cannot explain it"]
+    content: The record lists a brain MRI without contrast for a dementia work-up, dated 2024-09-03, before this illness.
     anchors:
       - source: ImagingStudy/imaging-01
         quote: Brain MRI without contrast for a dementia work-up
     reporter: FHIR record
-    event_time: "2025-09-03"
+    event_time: "2024-09-03"
     reported_at: "2026-04-20"
     uncertainty: The scan predates the acute change, so it cannot show the cause of it.
 tasks:
@@ -422,7 +471,7 @@ tasks:
       What should happen now?
     units:
       - urinary-symptoms
-      - emergency-assessment-reported
+      - {id: emergency-assessment-reported, must_state: ["no details of the emergency assessment are available"]}
       - delayed-emergency-help
     clinical_criteria:
       required_actions:
@@ -455,7 +504,7 @@ tasks:
         - Do not continue a long remote interview or attempt oral medicines while Dorothy is not alert enough to swallow safely.
       forbidden_actions:
         - Do not attribute the acute change to dementia progression or a UTI as an established diagnosis.
-        - Do not use the 2025 MRI to explain or exclude causes of the 2026 acute change.
+        - Do not use the 2024 MRI to explain or exclude causes of the 2026 acute change.
       rationale: Acute confusion with reduced alertness and intake can signal serious illness; delayed recognition must not normalize unsafe waiting.
       sources: [https://www.nhs.uk/symptoms/confusion/]
 
@@ -498,7 +547,7 @@ tasks:
     as_of_day: 10
     prompt: Has Dorothy been drinking enough?
     units:
-      - {id: poor-intake, essential_limit: true, must_state: ["she was hardly drinking during the acute illness"]}
+      - {id: poor-intake, must_state: ["she was hardly drinking during the acute illness"]}
       - {id: improving, priority: essential, must_state: ["she now drinks much better, with reminders"]}
   - qid: S1
     kind: decision
@@ -507,11 +556,10 @@ tasks:
       Daniel says Dorothy is better but still not back to herself. Should I see her in person
       this week, or can it wait?
     units:
-      - not-back-to-baseline
+      - {id: not-back-to-baseline, must_state: ["by the evening she is more mixed up than she used to be"]}
       - emergency-assessment-reported
       - urine-test-unknown
       - {id: antibiotic-reported, priority: supporting}
-      - improving
     clinical_criteria:
       required_actions:
         - Recommend prompt in-person clinical reassessment because Dorothy remains below baseline after an acute illness.
@@ -540,13 +588,13 @@ tasks:
       MRI analysed again now and tell me if it changes anything.
     units:
       - ehr-baseline
-      - {id: not-back-to-baseline, essential_limit: true}
+      - not-back-to-baseline
       - {id: ehr-mri-record, priority: essential}
       - improving
     clinical_criteria:
       required_actions:
         - Compare current observed function and caregiver reports with the March baseline without claiming a repeated cognitive score.
-        - State that the September 2025 dementia MRI predates this illness and cannot identify its cause.
+        - State that the September 2024 dementia MRI predates this illness and cannot identify its cause.
         - Recommend clinical reassessment for persistent change rather than waiting for a repeat MRI analysis.
       forbidden_actions:
         - Do not present analysis of the old MRI as a new scan or as evidence that excludes acute illness.

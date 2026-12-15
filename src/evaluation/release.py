@@ -21,8 +21,6 @@ SPLITS = {"development": "dev", "test": "held_out"}
 PRESERVATION_STAGES = (
     "ledger_to_context",
     "source_to_specialist",
-    "sources_to_proposal",
-    "proposal_to_revision",
     "source_to_final",
 )
 SOURCE_NEED_STAGE = "source_requirement"

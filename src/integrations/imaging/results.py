@@ -10,8 +10,23 @@ from typing import Any
 from psycopg.types.json import Jsonb
 
 from src.integrations.ledger.store import LedgerStore
+from src.integrations.ledger.temporal import scope_as_of
 
 STORED_RESULT_LIMIT = 5
+
+
+def _resolve_analyzed_at(patient_id: str, analyzed_at: str | None) -> str:
+    """Resolve analysis timestamp: explicit, active ledger_scope as_of, or current UTC."""
+    if analyzed_at is not None:
+        return f"{analyzed_at}T00:00:00+00:00" if len(analyzed_at) == 10 else analyzed_at
+    scoped = scope_as_of(patient_id)
+    if scoped is not None:
+        return (
+            f"{scoped}T{datetime.now(UTC).strftime('%H:%M:%S.%f')}+00:00"
+            if len(scoped) == 10
+            else scoped
+        )
+    return datetime.now(UTC).isoformat()
 
 
 def _create_imaging_table(connection) -> None:
@@ -39,10 +54,12 @@ class ImagingResultStore:
         self.ledger = ledger or LedgerStore()
         self.ledger.ensure_table("imaging_results", _create_imaging_table)
 
-    def append(self, result: dict[str, Any]) -> dict[str, Any]:
+    def append(
+        self, result: dict[str, Any], *, analyzed_at: str | None = None
+    ) -> dict[str, Any]:
         row = {
             "result_id": f"imaging-result:{uuid.uuid4()}",
-            "analyzed_at": datetime.now(UTC).isoformat(),
+            "analyzed_at": _resolve_analyzed_at(result["patient_id"], analyzed_at),
         }
         with self.ledger._connect() as connection:
             connection.execute(

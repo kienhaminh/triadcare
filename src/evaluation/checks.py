@@ -19,7 +19,7 @@ from typing import Any
 from src.evaluation.release import Release
 from src.evaluation.run import dump
 from src.evaluation.score import REVISION_GROUPS, load_tasks, run_directories
-from src.evaluation.trace import DOCTOR, retrieved_ids
+from src.evaluation.trace import DOCTOR, expand_short_citations, retrieved_ids
 from src.guardrails.citations import CitationCodec
 
 
@@ -38,7 +38,7 @@ def check_task(
     }
     if record["status"] != "completed":
         return entry
-    cited = CitationCodec.extract(record["answer"])
+    cited = CitationCodec.extract(expand_short_citations(record["answer"]))
     trace = record.get("trace", [])
     allowed = retrieved_ids(trace, extra_traces=prior_traces) | set(
         CitationCodec.extract(record.get("request", ""))

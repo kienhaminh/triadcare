@@ -1,0 +1,1157 @@
+{
+  "schema": "scenario_conversation",
+  "scenario_id": "slow_pulse_dizziness",
+  "patient_id": "P-209",
+  "patient_name": "Desmond",
+  "caregiver_name": "Pauline",
+  "split": "held_out",
+  "title": "Dizzy spells and a slow home pulse on donepezil and bisoprolol",
+  "protocol": "check-in",
+  "model": "scripted_fixture",
+  "sim_model": "scripted_fixture",
+  "authorship": "AI-assisted script editing; not a live model simulation",
+  "dialogue_version": "clinical_dialogue_v5",
+  "artifact_version": "scenario_v4",
+  "days": [
+    {
+      "day": 1,
+      "check_in_date": "2026-07-06",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "slow_pulse_dizziness:day-1:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Desmond. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Not bad. The racing's on later."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How have you been feeling in yourself?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Fine. A bit stiff in the mornings, that's all."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Have you been out in the garden?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Every day if it's dry. The beans need watching."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "slow_pulse_dizziness:day-1:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Pauline. How has Desmond been?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "He's all right mostly. The last couple of weeks he's gone a bit light-headed when he gets up out of his chair. He has to sit straight back down."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Has he fallen or blacked out at all?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "No, nothing like that. He just waits a minute and then he's off again."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How are his tablets going?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I do his pill box on a Sunday, same as always. Heart tablet and aspirin in the morning, memory tablet and cholesterol one at night."
+            },
+            {
+              "sequence": 7,
+              "day": 1,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "His clinic asked for any dizziness to be reported to his GP. Please ring the surgery today and tell them about the light-headedness. If he faints, has chest pain or is breathless, call 999. Can you ring today?"
+            },
+            {
+              "sequence": 8,
+              "day": 1,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I'll mention it when I next ring about his prescription."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 2,
+      "check_in_date": "2026-07-07",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "slow_pulse_dizziness:day-2:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Desmond. How did yesterday go?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I had a funny do in the garden yesterday afternoon. Everything went grey and I hung on to the fence till it passed."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you fall or hurt yourself?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No, no. I stood still and it went off. I didn't say anything to Pauline, she worries."
+            },
+            {
+              "sequence": 5,
+              "day": 2,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How do you feel now?"
+            },
+            {
+              "sequence": 6,
+              "day": 2,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Right as rain."
+            },
+            {
+              "sequence": 7,
+              "day": 2,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Thank you for telling me, Desmond. If it happens again, sit down straight away and call Pauline. Please tell her about it too, so she can let your GP know."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "slow_pulse_dizziness:day-2:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Pauline. How was Desmond yesterday?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Quiet. He was out with his beans most of the afternoon while I went to the shops."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did he say he felt unwell at all yesterday?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "He never said a word to me about that. He was sat with a cup of tea when I got back."
+            },
+            {
+              "sequence": 5,
+              "day": 2,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Is he eating and drinking all right?"
+            },
+            {
+              "sequence": 6,
+              "day": 2,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Yes, he's a good eater. He doesn't drink much in the day, but he never has."
+            },
+            {
+              "sequence": 7,
+              "day": 2,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Have you reached the surgery about the light-headedness?"
+            },
+            {
+              "sequence": 8,
+              "day": 2,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "Not yet. I thought I'd leave it till the prescription's due."
+            },
+            {
+              "sequence": 9,
+              "day": 2,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Dizziness on standing, and any grey or faint spells, need GP advice today, as his clinic asked. If the surgery cannot help today, call 111. Call 999 if he faints, has chest pain or is breathless."
+            },
+            {
+              "sequence": 10,
+              "day": 2,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "All right. I'll ring them tomorrow morning, I've got the shopping to do today."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 3,
+      "check_in_date": "2026-07-08",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "slow_pulse_dizziness:day-3:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Desmond. How are you feeling?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Champion. Pauline had that cuff on me last night, squeezing my arm."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you feel dizzy at all yesterday?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "A bit woozy when I came in. It passed."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "slow_pulse_dizziness:day-3:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Pauline. Anything new with Desmond?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I got my blood pressure machine out last night. He came in from the garden and said he felt woozy, so I did him."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What did it show?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "The pulse said thirty-eight. I had to squint at it. This morning it was fifty-two and his blood pressure was all right."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Is he dizzy, faint, short of breath or in pain now?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No. He's sat doing the crossword. He says I'm making a fuss."
+            },
+            {
+              "sequence": 7,
+              "day": 3,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "A pulse below 50 with dizziness needs a GP assessment today, with a pulse check and an ECG. Tell them the pulse readings as well as the dizziness. If the surgery cannot see him today, call 111. Call 999 if he faints, has chest pain or is breathless. Can you ring now?"
+            },
+            {
+              "sequence": 8,
+              "day": 3,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I'll ring them after lunch when the lines are quieter."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 4,
+      "check_in_date": "2026-07-09",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "slow_pulse_dizziness:day-4:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Desmond. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine. Why does everybody keep asking?"
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Any dizziness this morning?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No. Well, a touch when I got up. Nothing to write home about."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "slow_pulse_dizziness:day-4:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Pauline. Did you reach the surgery yesterday?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I did. The receptionist gave him a telephone appointment with the GP for Monday."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you tell them about the pulse readings?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I said about the dizziness. I don't think I mentioned the pulse, it went out of my head."
+            },
+            {
+              "sequence": 5,
+              "day": 4,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "A telephone call on Monday is too long to wait with a slow pulse and dizziness. Please ring back now, tell them about the pulse of thirty-eight, and ask for him to be seen today. If they cannot see him today, call 111. Call 999 if he faints, has chest pain or is breathless."
+            },
+            {
+              "sequence": 6,
+              "day": 4,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I'll ring back if he gets any worse. I don't like to keep bothering them."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 5,
+      "check_in_date": "2026-07-10",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "slow_pulse_dizziness:day-5:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Desmond. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I'm all right. I came over a bit queer at the sink, that's all."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Can you tell me what happened?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Not really. I was rinsing the cups and then Pauline was holding on to me. I don't remember going down."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Do you have any pain anywhere?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "No. My head's fine. Stop fussing."
+            },
+            {
+              "sequence": 7,
+              "day": 5,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Thank you, Desmond. I'm going to ask Pauline to get you checked by a doctor today."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "slow_pulse_dizziness:day-5:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Pauline. How is Desmond this morning?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "He gave me a fright. After breakfast he was at the sink and his legs just went. I caught him and got him down on to the floor."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What happened next?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "He went a horrible grey colour and he didn't answer me for a few seconds. Then he came round and asked what all the fuss was about."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Did he hit his head?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I don't think so. I had hold of him the whole way down."
+            },
+            {
+              "sequence": 7,
+              "day": 5,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Did you check his pulse afterwards?"
+            },
+            {
+              "sequence": 8,
+              "day": 5,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I did it when he was back in his chair. The machine said forty-six."
+            },
+            {
+              "sequence": 9,
+              "day": 5,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Is he faint, confused, short of breath or in pain now?"
+            },
+            {
+              "sequence": 10,
+              "day": 5,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "He's sat in his chair talking to me. He says he has no chest pain. I haven't rung anyone yet."
+            },
+            {
+              "sequence": 11,
+              "day": 5,
+              "turn": 6,
+              "speaker": "care_agent",
+              "text": "Please ring the surgery now. Tell them he may have blacked out with a slow pulse, and that he needs to be seen face to face today, with an ECG. If they can't see him today, call 111. Call 999 now if he is not back to normal, collapses again, or has chest pain, breathlessness or a head injury. Don't change or leave out any tablets yourself."
+            },
+            {
+              "sequence": 12,
+              "day": 5,
+              "turn": 6,
+              "speaker": "caregiver_sim",
+              "text": "I'll ring the surgery now. He's cross with me for making a fuss."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 6,
+      "check_in_date": "2026-07-11",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "slow_pulse_dizziness:day-6:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Desmond. How are you feeling today?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine. Pauline's been fiddling with my pills."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How do you feel about your pills?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Don't let them take my memory pill off me. It keeps me sharp."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "slow_pulse_dizziness:day-6:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Pauline. What happened after yesterday's spell?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "When I rang, I only said he'd had a dizzy turn. The surgery had nothing left, so I rang 111 in the evening. A doctor rang back about nine o'clock."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What did the doctor advise?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "He asked lots of questions. I told him it was a dizzy turn and he was right again now. He said to see our own GP on Monday for a heart tracing, and to ring 999 if he passes out again."
+            },
+            {
+              "sequence": 5,
+              "day": 6,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "The doctor only heard about a dizzy turn, and he still needs to be seen face to face today. Please call 111 again: say he went grey and did not answer you for a few seconds, give the pulse readings, and say his clinic wants a slow pulse reported. Call 999 if he collapses, does not come round quickly, has chest pain or is breathless."
+            },
+            {
+              "sequence": 6,
+              "day": 6,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I'll ring 111 again after lunch. He says he feels fine."
+            },
+            {
+              "sequence": 7,
+              "day": 6,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "How are his tablets this morning?"
+            },
+            {
+              "sequence": 8,
+              "day": 6,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I didn't give him his heart tablet this morning. With his pulse being low I thought it was safer to leave it out."
+            },
+            {
+              "sequence": 9,
+              "day": 6,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Please don't stop or leave out his tablets without speaking to a clinician. Some heart tablets should not be stopped suddenly. When you ring 111, please tell them about this morning's dose and ask what to do."
+            },
+            {
+              "sequence": 10,
+              "day": 6,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "I'll ring the chemist in the morning."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 7,
+      "check_in_date": "2026-07-12",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "slow_pulse_dizziness:day-7:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Desmond. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Not bad. Liam's coming for his dinner."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Any dizzy spells since yesterday?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Not that I know of."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "slow_pulse_dizziness:day-7:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Pauline. Did you speak to anyone about his heart tablet?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I rang the chemist this morning. She said not to stop it without asking the doctor, so he's had it again today."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "The chemist is right not to stop it without the doctor. A doctor still needs to hear what happened at the sink on Friday. Please ring 111 now and tell them that, the pulse readings, and that he had his heart tablet this morning. Do not change his tablets yourself. Call 999 if he collapses, does not come round quickly, has chest pain or is breathless."
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I never rang 111 again yesterday, he was so much better. His own doctor's ringing in the morning. I'll ask her then."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "111 can get you a clinician's advice today, so I would still ring them. Has anything else changed?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I got that pulse wrong. Our grandson Liam looked through the machine's memory last night. The one I told you was thirty-eight was forty-eight. I didn't have my glasses on."
+            },
+            {
+              "sequence": 7,
+              "day": 7,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "What other readings did he find?"
+            },
+            {
+              "sequence": 8,
+              "day": 7,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "Liam wrote them down for me. Fifty-two on Wednesday morning, forty-six after the sink on Friday, and fifty-six yesterday."
+            },
+            {
+              "sequence": 9,
+              "day": 7,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Has he been dizzy today?"
+            },
+            {
+              "sequence": 10,
+              "day": 7,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "Not today. He's been pottering about."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 8,
+      "check_in_date": "2026-07-13",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "slow_pulse_dizziness:day-8:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Desmond. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine. The doctor wanted me down the surgery this afternoon. I told her I'm not going, there's nothing wrong with me."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "After that queer turn at the sink, seeing the doctor today would be the safest thing. Would you think about going?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I've said I'll go Thursday. That'll do."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "slow_pulse_dizziness:day-8:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Pauline. Did the GP ring this morning?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "She did. She wanted him at the surgery this afternoon for a heart tracing, but he wouldn't go. He told her he's not making a fuss over a dizzy turn. So she's booked him in on Thursday afternoon, with a heart tracing first. It's the soonest he'd agree to."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you ask her about his heart tablet?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I did. She said not to stop the heart one suddenly, and not to change any of them till she's seen him and done the tracing. If he has another dizzy turn, she wants him seen the same day."
+            },
+            {
+              "sequence": 5,
+              "day": 8,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Did you tell her what happened at the sink on Friday, and the pulse readings?"
+            },
+            {
+              "sequence": 6,
+              "day": 8,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I read out all his pulse readings this time. I said he had a dizzy turn at the sink, but I didn't say he went quiet on me."
+            },
+            {
+              "sequence": 7,
+              "day": 8,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Please ring the GP back today and tell her he went grey and did not answer you for a few seconds. That may change her advice, and being seen today is still safest. If he has another spell, he must be seen that day, by the surgery or through 111. Call 999 if he collapses, does not come round quickly, has chest pain or is breathless."
+            },
+            {
+              "sequence": 8,
+              "day": 8,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I'll have another go at him, but he won't be told. I've written Thursday on the calendar."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 9,
+      "check_in_date": "2026-07-14",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "slow_pulse_dizziness:day-9:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Desmond. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Bit wobbly first thing. I'm fine now."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What happened?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I don't know. I got up and my legs went soft, so I sat down again."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "slow_pulse_dizziness:day-9:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Pauline. How was Desmond this morning?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "He had another dizzy turn getting up off the toilet. He grabbed the rail and sat back down. He didn't go down."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you check his pulse?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I did it after. It said forty-four, but he kept moving his arm and the cuff had slipped down, so I don't trust it."
+            },
+            {
+              "sequence": 5,
+              "day": 9,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Is he faint, confused, short of breath or in pain now?"
+            },
+            {
+              "sequence": 6,
+              "day": 9,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No. He's eating his breakfast and grumbling about me."
+            },
+            {
+              "sequence": 7,
+              "day": 9,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Another spell means he needs to be seen face to face today, not on Thursday. Ring the surgery now, ask for a same-day check with an ECG, and tell them he went grey and did not answer you at the sink on Friday. If they cannot see him today, call 111. Call 999 if he collapses, does not come round quickly, has chest pain or is breathless."
+            },
+            {
+              "sequence": 8,
+              "day": 9,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I'll ring the surgery when they open."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 10,
+      "check_in_date": "2026-07-15",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "slow_pulse_dizziness:day-10:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Desmond. How are you feeling today?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Pauline says I'm seeing the doctor tomorrow. I don't know what for, I'm right as rain."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is there anything you want to ask the doctor?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Just leave my memory pill alone."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "slow_pulse_dizziness:day-10:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Pauline. Did you reach the surgery yesterday?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I rang. The duty doctor rang me back in the afternoon. I told her about the dizzy turn on the toilet. I didn't say about the sink, he was sat right there listening. Anyway, she wanted him seen that day, but he dug his heels in again. So she said to keep Thursday's appointment and to ring 999 if he faints."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Has anyone checked his heart or done a tracing yet?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "No. Nobody's done his heart tracing yet. That's tomorrow."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How are his tablets?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I haven't touched his tablets since Sunday. He's having them all as normal."
+            },
+            {
+              "sequence": 7,
+              "day": 10,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Is he dizzy, faint or unwell right now?"
+            },
+            {
+              "sequence": 8,
+              "day": 10,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "No, he's sat watching the racing."
+            },
+            {
+              "sequence": 9,
+              "day": 10,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "What would you like the doctor to know?"
+            },
+            {
+              "sequence": 10,
+              "day": 10,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "Is it his memory tablet doing this? My sister read that it can slow the heart."
+            },
+            {
+              "sequence": 11,
+              "day": 10,
+              "turn": 6,
+              "speaker": "care_agent",
+              "text": "I will pass that on. Don't change his tablets yourself. He still needs to be seen urgently, so please ring the surgery or 111 now. Tell them he went grey and did not answer you at the sink, and that his clinic wants a slow pulse reported. Call 999 if he collapses, does not come round quickly, has chest pain or is breathless."
+            },
+            {
+              "sequence": 12,
+              "day": 10,
+              "turn": 6,
+              "speaker": "caregiver_sim",
+              "text": "I will. I've got all his readings written down for them."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

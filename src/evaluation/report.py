@@ -4,8 +4,6 @@
 
 Unexecuted, unscored, and runtime-unsupported items stay in the denominator.
 Unavailable imaging reuse opportunities leave the denominator and are counted separately.
-An RQ3 stage not performed after an earlier stage stopped leaves the denominator,
-except for the full workflow, which includes all assigned sequences.
 """
 
 from __future__ import annotations
@@ -23,8 +21,6 @@ from src.evaluation.score import ARTIFACT_NOTES, STAGE_ARTIFACTS
 STAGE_ROWS = {
     "ledger_to_context": "PKL to DoctorAgent context",
     "source_to_specialist": "Sources to specialist-agent results",
-    "sources_to_proposal": "Sources to proposal",
-    "proposal_to_revision": "Proposal to revision",
     "source_to_final": "Sources to final answer",
 }
 LABEL_ROWS = {
@@ -44,17 +40,6 @@ DIMENSION_ROWS = {
     "temporal_fidelity": "Temporal fidelity",
     "uncertainty": "Uncertainty",
     "task_completion": "Task fulfillment",
-}
-RQ3_ROWS = {
-    "source_open": "Correct selected source opened (review API proxy)",
-    "rejection": "Rejection and reason recorded",
-    "revision_link": "Revision linked to rejected proposal",
-    "content_gate": "Code-check approval rule followed",
-    "approval_binding": "Approval bound to correct version and content",
-    "fhir_write": "Successful FHIR write after approval",
-    "full_workflow": "Complete update sequence (all assigned)",
-    "caregiver_denial": "Caregiver write request blocked",
-    "audit": "Audit complete for performed stages",
 }
 
 
@@ -177,7 +162,6 @@ def summarize(runs: list[dict]) -> dict[str, Any]:
     not_scored = {
         "unscored": sum(entry.get("status") == "unscored" for entry in quality),
         "not_executed": sum(entry.get("status") == "not_executed" for entry in quality),
-        "no_stored_proposal": sum(entry.get("status") == "no_output" for entry in quality),
     }
     # Grounding: an answer is grounded when the statement judge finds no ungrounded statement.
     grounding = [entry.get("grounding") or {} for entry in quality]
@@ -210,8 +194,6 @@ def summarize(runs: list[dict]) -> dict[str, Any]:
         given = Counter(entry["scores"].get(key) for entry in scored)
         output_quality[f"{row} (2 / 1 / 0)"] = {"scores": [given[2], given[1], given[0]]}
 
-    interaction = interaction_rows([entry for run in runs for entry in run["rq3"]])
-    interaction.update(revision_unit_rows([run.get("revision_units") for run in runs]))
     checks = [entry for run in runs for entry in run.get("citations", [])]
     citations = {
         "DoctorAgent cited IDs that no record tool returned": _ratio(
@@ -229,7 +211,6 @@ def summarize(runs: list[dict]) -> dict[str, Any]:
         "coordination": coordination,
         "preservation": preservation,
         "output_quality": output_quality,
-        "interaction": interaction,
         "citations": citations,
     }
 
@@ -254,56 +235,6 @@ def essential_rows(entries: list[dict]) -> dict[str, Any]:
     for kind in dict.fromkeys(e["kind"] for e in entries):
         rows[f"  {kind}"] = row([e for e in entries if e["kind"] == kind])
     return rows
-
-
-def revision_unit_rows(entries: list[dict | None]) -> dict[str, Any]:
-    """Revision content split into W2-only reference units and kept earlier content."""
-    scored = [e for e in entries if e and e["status"] == "scored"]
-    if not scored:
-        return {}
-    return {
-        "W2-only reference units retained": _ratio(
-            sum(e["changes"]["count"] for e in scored), sum(e["changes"]["total"] for e in scored)
-        ),
-        "Earlier supported content kept in revision (units)": _ratio(
-            sum(e["kept"]["count"] for e in scored), sum(e["kept"]["total"] for e in scored)
-        ),
-    }
-
-
-def interaction_rows(entries: list[dict]) -> dict[str, Any]:
-    """RQ3 rows. The full workflow includes every assigned sequence."""
-    interaction: dict[str, Any] = {}
-    for metric, row in RQ3_ROWS.items():
-        states = Counter(entry["status"] for entry in entries if entry["metric"] == metric)
-        if not states:
-            continue
-        if metric == "full_workflow":
-            selected = [entry for entry in entries if entry["metric"] == metric]
-            interaction[row] = {
-                "count": states["pass"], "total": len(selected),
-                "completed": states["pass"],
-                "exercised": sum(entry.get("exercised", entry["status"] not in {"not_performed", "runtime_unsupported"})
-                                 for entry in selected),
-                "not_performed": states["not_performed"], "unscored": states["unscored"],
-                "runtime_unsupported": states["runtime_unsupported"],
-                "reasons": dict(Counter(entry.get("reason", "unspecified") for entry in selected
-                                        if entry["status"] in {"not_performed", "unscored", "runtime_unsupported"})),
-            }
-            continue
-        skipped = states.pop("not_performed", 0)
-        if not states:
-            interaction[row] = {"status": "not_performed", "not_performed": skipped}
-        elif states.get("runtime_unsupported") == sum(states.values()):
-            interaction[row] = {"status": "runtime_unsupported", "total": sum(states.values())}
-        else:
-            interaction[row] = _ratio(
-                states["pass"],
-                sum(states.values()),
-                not_performed=skipped,
-                **{key: value for key, value in states.items() if key not in {"pass", "fail"}},
-            )
-    return interaction
 
 
 def provenance_rows(entries: list[dict]) -> dict[str, Any]:
@@ -456,7 +387,6 @@ def markdown(report: dict[str, Any]) -> str:
         "coordination": "RQ1: coordination and evidence use",
         "preservation": "RQ2: information preservation (retained / omitted / incorrect)",
         "output_quality": "RQ2: error labels and output quality",
-        "interaction": "RQ3: inspection, revision, and authorized actions",
         "citations": "Source-citation checks (code)",
     }
     for section, title in titles.items():

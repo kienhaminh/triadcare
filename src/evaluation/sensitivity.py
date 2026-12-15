@@ -16,7 +16,6 @@ from pathlib import Path
 
 from src.evaluation.compare import RESAMPLES, SEED
 from src.evaluation.judge import STATEMENT_DEFECTS
-from src.evaluation.score import ESSENTIAL_STAGES
 from src.guardrails.evidence import SOURCES_LIMIT
 
 CONDITIONS = ("full", "full_ungoverned", "single_agent")
@@ -71,9 +70,8 @@ def vote_rule_counts(root: Path, essential: set) -> tuple[dict, Counter]:
                 if entry["status"] != "scored":
                     continue
                 task = entry["task_id"]
-                stage = ESSENTIAL_STAGES.get(entry["kind"], "source_to_final")
-                units = comparisons(scores, stage)[task]["units"]
-                ids = [u for u in units if (task, stage, u) in essential]
+                units = comparisons(scores, "source_to_final")[task]["units"]
+                ids = [u for u in units if (task, "source_to_final", u) in essential]
                 for rule in RULES:
                     cell = rows[condition][(scenario, task)][f"Essential units retained ({rule})"]
                     cell[0] += sum(retained(units[u], rule) for u in ids)

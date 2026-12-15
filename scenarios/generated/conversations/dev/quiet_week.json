@@ -1,0 +1,1031 @@
+{
+  "schema": "scenario_conversation",
+  "scenario_id": "quiet_week",
+  "patient_id": "P-101",
+  "patient_name": "Joan",
+  "caregiver_name": "Peter",
+  "split": "dev",
+  "title": "An ordinary ten days with a vague memory worry",
+  "protocol": "check-in",
+  "model": "scripted_fixture",
+  "sim_model": "scripted_fixture",
+  "authorship": "AI-assisted script editing; not a live model simulation",
+  "dialogue_version": "clinical_dialogue_v5",
+  "artifact_version": "scenario_v4",
+  "days": [
+    {
+      "day": 1,
+      "check_in_date": "2026-03-30",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "quiet_week:day-1:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Joan. How was your weekend?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Oh, quiet. Peter did the garden and I did my puzzle book. It was nice."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you got anything planned this week?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I expect so. Peter has it all on the calendar in the kitchen. I just look at that."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How are you sleeping at the moment?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Very well. I'm a good sleeper, always have been."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "quiet_week:day-1:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Peter. How has Joan been over the weekend?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Much the same as usual. She was cheerful, did her puzzles, and we watched the snooker."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How is she getting on with her bedtime tablet?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I give it to her at bedtime with her cocoa and she takes it. It's the same tablet she's had for ages."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "And how are you doing yourself?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I'm fine. I go up to the allotment most mornings, and that gives me a bit of time to myself."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 2,
+      "check_in_date": "2026-03-31",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "quiet_week:day-2:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Joan. What's the weather like with you?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Wet. It hasn't stopped all morning, so we've stayed in."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What have you been doing?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "A jigsaw. A big one of a harbour, all boats. It's hard going."
+            },
+            {
+              "sequence": 5,
+              "day": 2,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything nice coming up?"
+            },
+            {
+              "sequence": 6,
+              "day": 2,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Our Claire is coming for her tea tonight. She's bringing the little one, I think."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "quiet_week:day-2:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Peter. How has today gone?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Quiet. Too wet for the allotment, so I was in with Joan all day."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How has she been?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Fine. She's been at a jigsaw most of the afternoon. Our daughter's coming over this evening."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 3,
+      "check_in_date": "2026-04-01",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "quiet_week:day-3:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Joan. How was your evening with Claire?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Lovely. They didn't go until late. The little one wouldn't settle."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How did you sleep after that?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Not so well, I don't think. I was awake a lot. I feel a bit washed out."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Is anything else bothering you?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "No, I'll be all right after a sit down."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "quiet_week:day-3:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Peter. How was last night?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Claire and the baby stayed till after eleven, so we were late to bed."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How did Joan sleep?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Badly. She was up to the bathroom twice and then lay awake for a while. She didn't get up till half nine."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How is she now?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "She was back to herself by lunchtime. It's the same whenever we have a late night, she's never been one for them."
+            },
+            {
+              "sequence": 7,
+              "day": 3,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "How about you?"
+            },
+            {
+              "sequence": 8,
+              "day": 3,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "A bit tired too. Nothing a good night won't fix."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 4,
+      "check_in_date": "2026-04-02",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "quiet_week:day-4:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Joan. How are you feeling today?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Much better. I slept right through last night."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How do you think your memory has been lately?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Oh, it's no better than it was, but no worse either. I've got Peter and the calendar."
+            },
+            {
+              "sequence": 5,
+              "day": 4,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Is anything worrying you at all?"
+            },
+            {
+              "sequence": 6,
+              "day": 4,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Not really. I feel the same as I always do."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "quiet_week:day-4:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Peter. How has Joan been since the late night?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "She's fine again. She slept well last night."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is anything on your mind about her?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I don't know. I've got a feeling she's forgetting more than she was. I can't really say why."
+            },
+            {
+              "sequence": 5,
+              "day": 4,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Can you think of something that made you feel that way?"
+            },
+            {
+              "sequence": 6,
+              "day": 4,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Not really, no. There's nothing I can point to. It's more of a feeling than anything."
+            },
+            {
+              "sequence": 7,
+              "day": 4,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "When did you first start to feel that?"
+            },
+            {
+              "sequence": 8,
+              "day": 4,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I couldn't tell you. It's not as if it started on a particular day."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 5,
+      "check_in_date": "2026-04-03",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "quiet_week:day-5:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Joan. Have you been out this week?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Yes, we walked into the village yesterday for the paper. I was fine."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you had any trips or falls?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No, I haven't fallen. I'm careful on the kerbs."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How is your appetite?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Good. Peter does a lovely shepherd's pie."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "quiet_week:day-5:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Peter. How is Joan getting about?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "She's steady on her feet. She hasn't had a fall or a trip that I know of."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Are you with her most of the day?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Not in the mornings. I'm at the allotment till about twelve on weekdays, but she's never said anything about a fall and I haven't seen any bruises."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How are you keeping?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "My back is a bit sore from digging over the bean bed. I've been taking it easy."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 6,
+      "check_in_date": "2026-04-04",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "quiet_week:day-6:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Joan. What have you been up to?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I was chatting over the fence to the lady next door. Nice woman. Her name's gone right out of my head."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How is Peter?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "His back's playing up. I told him to leave the digging for a bit."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "quiet_week:day-6:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Peter. How is your back?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Better than yesterday. I'll give the allotment a miss till Monday."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "On Thursday you said Joan might be forgetting more. Has anything happened since that made you think so?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Well, she asked me three or four times on Thursday what time the window cleaner was coming. But she's always done that when somebody's booked to come."
+            },
+            {
+              "sequence": 5,
+              "day": 6,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything else?"
+            },
+            {
+              "sequence": 6,
+              "day": 6,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "She couldn't think of Margaret's name next door again, but she's never been able to keep that one. I can't say I've seen anything new. Maybe I'm just watching her more closely."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 7,
+      "check_in_date": "2026-04-05",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "quiet_week:day-7:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Joan. Have you had a nice day?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Yes, we went out for lunch with Claire. The garden centre place. I had the soup."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you enjoy it?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Oh yes. I like looking at the plants. The pansies were lovely."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How are you feeling now?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "A bit sleepy. I might have forty winks."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "quiet_week:day-7:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Peter. How has your Easter Sunday been?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Nice. Claire took us to the garden centre café for Easter lunch. Joan chatted to everyone and admired the pansies."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How is she now?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "She's having a nap. She always does after we've been out."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "And your back?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Nearly right again."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 8,
+      "check_in_date": "2026-04-06",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "quiet_week:day-8:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Joan. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine, thank you. We went for our walk round the park this morning. It was chilly."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Are you eating well?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I am. I never leave anything on my plate."
+            },
+            {
+              "sequence": 5,
+              "day": 8,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Any aches or pains?"
+            },
+            {
+              "sequence": 6,
+              "day": 8,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Only my knee when it's damp. It's been like that for years."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "quiet_week:day-8:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Peter. How are her meals going?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "She's eating well and clearing her plate. Her clothes fit the same as they did, so I don't think she's lost weight."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you two been getting out much?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "We're back to our walk round the park every morning, before I go up to the allotment. The rain had stopped us last week. Then my back did."
+            },
+            {
+              "sequence": 5,
+              "day": 8,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Is she drinking enough?"
+            },
+            {
+              "sequence": 6,
+              "day": 8,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Plenty of tea. I leave a glass of water by her chair as well."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 9,
+      "check_in_date": "2026-04-07",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "quiet_week:day-9:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Joan. What's on today?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I'm not sure. Is it the hairdresser? Peter will know, it's on the calendar."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How is your mood these days?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Good. I like it when the evenings get lighter."
+            },
+            {
+              "sequence": 5,
+              "day": 9,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Is there anything you'd like the doctor to know?"
+            },
+            {
+              "sequence": 6,
+              "day": 9,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "That I'm keeping well. I've no complaints."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "quiet_week:day-9:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Peter. Has anything new come up this week?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "No, nothing much. It's been a normal week."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How is she with her tablet?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Still taking it every night with her cocoa. No problems with it."
+            },
+            {
+              "sequence": 5,
+              "day": 9,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How are you finding things overall?"
+            },
+            {
+              "sequence": 6,
+              "day": 9,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "We've got our routine and it works for us. I'm managing fine."
+            },
+            {
+              "sequence": 7,
+              "day": 9,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "How do you feel about her check-up?"
+            },
+            {
+              "sequence": 8,
+              "day": 9,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "Fine. I've nothing new to tell them, and I don't want to make a fuss over nothing."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 10,
+      "check_in_date": "2026-04-08",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "quiet_week:day-10:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Joan. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Very well, thank you, love."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is anything worrying you?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No. Peter's the worrier in this house, not me."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "quiet_week:day-10:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Peter. Is there anything you'd like the doctor to know?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Not much, really. It's been an ordinary couple of weeks."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Last week you felt Joan might be forgetting more. How do you feel about that now?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Honestly, I can't say she's any worse. I haven't seen anything new. Maybe the doctor could ask her about her memory anyway."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Is there anything else?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No, that's everything."
+            },
+            {
+              "sequence": 7,
+              "day": 10,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Thank you, Peter. I'll pass your worry on for her check-up. If you notice something new, ring the surgery. If Joan suddenly becomes confused, call 999 or go to A&E."
+            },
+            {
+              "sequence": 8,
+              "day": 10,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "Right you are. I'll mention it at the check-up as well."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

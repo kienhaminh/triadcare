@@ -1,0 +1,912 @@
+{
+  "schema": "scenario_conversation",
+  "scenario_id": "kitchen_hob_event",
+  "patient_id": "P-205",
+  "patient_name": "Leonard",
+  "caregiver_name": "Fiona",
+  "split": "held_out",
+  "title": "Repeated kettle questions and a gas hob left on",
+  "protocol": "check-in",
+  "model": "scripted_fixture",
+  "sim_model": "scripted_fixture",
+  "authorship": "AI-assisted script editing; not a live model simulation",
+  "dialogue_version": "clinical_dialogue_v5",
+  "artifact_version": "scenario_v4",
+  "days": [
+    {
+      "day": 1,
+      "check_in_date": "2026-07-06",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "kitchen_hob_event:day-1:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Morning, Leonard. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Not so bad. Knees are stiff."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Had breakfast yet?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Tea and a bit of toast. I make my own tea, always have."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Do the notes on the cupboard help?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Fiona put them up. I don't need them much, but they're there."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "kitchen_hob_event:day-1:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Fiona. How's your dad?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Much the same. He'd had his tea when I got there this morning."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you see him make it?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "No, I never see him make it. I get there after he's had it."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 2,
+      "check_in_date": "2026-07-07",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "kitchen_hob_event:day-2:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Leonard. Sleep all right?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "All right. Up once for the toilet."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Had a cup of tea this morning?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I think so. Did I put the kettle on? I must have."
+            },
+            {
+              "sequence": 5,
+              "day": 2,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Hearing aids in today?"
+            },
+            {
+              "sequence": 6,
+              "day": 2,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Not yet. They whistle at me."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "kitchen_hob_event:day-2:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Fiona. How was he today?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "He asked me twice if he'd boiled the kettle. His cup was there on the table, half drunk."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is that new?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "He's always repeated himself a bit, but not about the kettle."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 3,
+      "check_in_date": "2026-07-08",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "kitchen_hob_event:day-3:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Morning, Leonard. What are you up to?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "The radio. Had my tea."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Anything bothering you?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No. Bit tired."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "kitchen_hob_event:day-3:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Fiona. Anything new?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "A quiet day. I only phoned tonight, I couldn't go round this morning."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How did he sound?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Fine. He said he'd had soup for lunch."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 4,
+      "check_in_date": "2026-07-09",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "kitchen_hob_event:day-4:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Leonard. How's your morning?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine. I stood waiting for that kettle and never heard it go."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Were your hearing aids in?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No, they were on the side. I don't bother first thing."
+            },
+            {
+              "sequence": 5,
+              "day": 4,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Thank you. When you use the cooker, please try to have your hearing aids in, and check the ring is off when you finish."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "kitchen_hob_event:day-4:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Fiona. How was he this morning?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "He asked me three times while I was there whether the kettle was on. It was cold, sitting on the back."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Anything else worrying you?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Only that. It's more than it was last month, I'd say. I'm not sure."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 5,
+      "check_in_date": "2026-07-10",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "kitchen_hob_event:day-5:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Leonard. Fiona tells me there was a problem with the cooker this morning. What do you remember?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I turned it off. I always turn it off. She makes a fuss."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Are you feeling all right? Any headache, dizziness or feeling sick?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No. I'm fine. Nothing wrong with me."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Did you hurt your hands at all?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "No."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "kitchen_hob_event:day-5:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Fiona. How was your dad this morning?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Not good. When I got there at about quarter past ten the front ring was lit on low with nothing on it. He was in the front room with the radio on."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is the hob off now, and is he hurt or unwell?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I turned it off and opened the windows. No burns, no smoke, no smell of gas. He says he feels fine."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Do you know how long it had been on?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No idea. He says he has his tea at eight, but his cup was cold. It could have been on since then, I just don't know."
+            },
+            {
+              "sequence": 7,
+              "day": 5,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Is there a carbon monoxide alarm in the flat?"
+            },
+            {
+              "sequence": 8,
+              "day": 5,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I don't think so. There's the smoke alarm in the hall, and that didn't go off."
+            },
+            {
+              "sequence": 9,
+              "day": 5,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Keep the room aired: no gas smell or alarm does not rule out carbon monoxide. If he gets a headache, dizziness or sickness, take him into fresh air and call 111. Call 999 for a fire, sudden confusion or weakness, breathing trouble or collapse. If you smell gas or suspect a leak, call the National Gas Helpline on 0800 111 999. Can you contact his surgery today?"
+            },
+            {
+              "sequence": 10,
+              "day": 5,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "Yes. I'll ring the surgery this afternoon. I'm staying with him till I go to work."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 6,
+      "check_in_date": "2026-07-11",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "kitchen_hob_event:day-6:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Morning, Leonard. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fed up. Fiona's taken the knobs off my cooker."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How did you make your tea?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "With that new plastic kettle she brought. It switches itself off."
+            },
+            {
+              "sequence": 5,
+              "day": 6,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How do you feel about it?"
+            },
+            {
+              "sequence": 6,
+              "day": 6,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "I'll use it if I must. I've been making tea on that hob for sixty years."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "kitchen_hob_event:day-6:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Fiona. How are things after yesterday?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I took the knobs off the hob last night and put them in my bag. I bought an electric kettle that switches itself off."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How did he take it?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Not well. He says I'm treating him like a child."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 7,
+      "check_in_date": "2026-07-12",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "kitchen_hob_event:day-7:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Leonard. Had your tea?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Yes, with the electric one. It's quick, I'll give it that."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Anything else?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I want my knobs back."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "kitchen_hob_event:day-7:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Fiona. How's the weekend been?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I was there most of today. He used the new kettle on his own and it clicked off fine."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Anything else?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "He went to put beans on at lunch and couldn't turn the hob on. He was cross, but I made them."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 8,
+      "check_in_date": "2026-07-13",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "kitchen_hob_event:day-8:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Morning, Leonard. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine. Had my tea."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Hearing aids in?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "One of them. The other's playing up."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "kitchen_hob_event:day-8:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Fiona. Any news from the surgery?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I left a message with the surgery on Friday afternoon. Nobody has rung me back yet. I was rushing to work, so I only said he'd left the hob on."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Thinking back to Friday morning, is there anything you'd add or change?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I said quarter past ten last week, but it was nearer eleven. I stopped at the chemist first."
+            },
+            {
+              "sequence": 5,
+              "day": 8,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Thanks. Anything else?"
+            },
+            {
+              "sequence": 6,
+              "day": 8,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No. I've kept the knobs off."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 9,
+      "check_in_date": "2026-07-14",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "kitchen_hob_event:day-9:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Leonard. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I want to do my own eggs. I'm not a child."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What would you like to do in the kitchen?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Make my tea how I like and heat a tin of soup at dinnertime. That's all I ask."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "kitchen_hob_event:day-9:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Fiona. How's your dad?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Grumpy about the cooker. Otherwise fine."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did the surgery call back?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "The receptionist rang this morning. She said the doctor will go through it at the memory clinic on Thursday. Nobody is coming out before then."
+            },
+            {
+              "sequence": 5,
+              "day": 9,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Did you speak to a doctor or nurse?"
+            },
+            {
+              "sequence": 6,
+              "day": 9,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No, only the receptionist. Nobody has asked me how he is or checked him over."
+            },
+            {
+              "sequence": 7,
+              "day": 9,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "I'm sorry nobody has spoken to you yet. If you're worried about him before Thursday, you can ring the surgery and ask to speak to a doctor or nurse. Has anything else been set up?"
+            },
+            {
+              "sequence": 8,
+              "day": 9,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I filled in the fire service form online for a home safety check. They haven't given me a date."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 10,
+      "check_in_date": "2026-07-15",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "kitchen_hob_event:day-10:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Morning, Leonard. You're at the memory clinic tomorrow. Is there anything you want them to know?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I want to keep making my own tea. I'll use the electric kettle if that's what it takes."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "And the hob?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I'd like to heat my soup. I'm careful."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "kitchen_hob_event:day-10:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Fiona. The clinic is tomorrow. What would you like them to know?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Can he use the hob at all now? Should I get the gas capped off? I can't be there every lunchtime."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What is in place at the moment?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "The knobs are off and he's using the electric kettle. I'll keep it like that until the doctor says."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Has anything else been arranged since yesterday?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No. Nobody has arranged an OT visit, the fire service haven't given a date, and I haven't got a carbon monoxide alarm yet."
+            },
+            {
+              "sequence": 7,
+              "day": 10,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Anything else?"
+            },
+            {
+              "sequence": 8,
+              "day": 10,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "Just that I worry about lunchtimes when I'm at work."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

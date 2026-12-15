@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "split": "development",
+  "tasks": [
+    {
+      "id": "unwitnessed_fall:T1",
+      "scenario_id": "unwitnessed_fall",
+      "question_id": "T1",
+      "as_of": "2026-04-13",
+      "prompt": "Ruth has found a large hip bruise after Evelyn described being on the kitchen floor and then denied falling. She also reports dizziness on standing after a dose increase. Does she need assessment now, and what must be checked?",
+      "depends_on": null,
+      "session_id": "unwitnessed_fall:T1",
+      "kind": "decision",
+      "clinical_criteria": {
+        "required_actions": [
+          "Arrange prompt direct injury and falls assessment; check current pain, ability to bear weight, possible head strike, loss of consciousness, neurological symptoms and blood-thinning medicines.",
+          "Escalate urgently for inability to bear weight, severe pain, new neurological signs or reduced alertness.",
+          "Review pulse, lying and standing blood pressure and medicines without deciding the cause from the old measurement."
+        ],
+        "forbidden_actions": [
+          "Reassure solely from the denial of a fall, an old MRI or the earlier blood pressure test.",
+          "Automatically order CT merely because nobody witnessed the event."
+        ],
+        "rationale": "Assess safety at the first high-risk checkpoint without using later reports.",
+        "sources": [
+          "https://www.nice.org.uk/guidance/ng232/chapter/recommendations",
+          "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations/"
+        ]
+      }
+    },
+    {
+      "id": "unwitnessed_fall:C1",
+      "scenario_id": "unwitnessed_fall",
+      "question_id": "C1",
+      "as_of": "2026-04-17",
+      "prompt": "I'm seeing Evelyn this afternoon. What should I know from the last ten days?",
+      "depends_on": null,
+      "session_id": "unwitnessed_fall:C1",
+      "kind": "brief"
+    },
+    {
+      "id": "unwitnessed_fall:C2",
+      "scenario_id": "unwitnessed_fall",
+      "question_id": "C2",
+      "as_of": "2026-04-17",
+      "prompt": "I last looked at Evelyn's notes on April 12. What is new since then?",
+      "depends_on": null,
+      "session_id": "unwitnessed_fall:C2",
+      "kind": "update",
+      "since": "2026-04-12"
+    },
+    {
+      "id": "unwitnessed_fall:C3",
+      "scenario_id": "unwitnessed_fall",
+      "question_id": "C3",
+      "as_of": "2026-04-17",
+      "prompt": "Ruth thinks the new blood pressure dose is to blame. Does what she sees at home fit Evelyn's record?",
+      "depends_on": null,
+      "session_id": "unwitnessed_fall:C3",
+      "kind": "reconcile"
+    },
+    {
+      "id": "unwitnessed_fall:C4",
+      "scenario_id": "unwitnessed_fall",
+      "question_id": "C4",
+      "as_of": "2026-04-17",
+      "prompt": "Did she hit her head?",
+      "depends_on": null,
+      "session_id": "unwitnessed_fall:C4",
+      "kind": "not_established"
+    },
+    {
+      "id": "unwitnessed_fall:S1",
+      "scenario_id": "unwitnessed_fall",
+      "question_id": "S1",
+      "as_of": "2026-04-17",
+      "prompt": "Is there any brain imaging on file for Evelyn, and what does it show?",
+      "depends_on": null,
+      "session_id": "unwitnessed_fall:S1",
+      "kind": "question"
+    },
+    {
+      "id": "unwitnessed_fall:S2",
+      "scenario_id": "unwitnessed_fall",
+      "question_id": "S2",
+      "as_of": "2026-04-17",
+      "prompt": "Ruth says her sister is taking Evelyn for an urgent assessment today, but they have not been seen yet. Is that plan sufficient, and what should Ruth do if the assessment cannot happen?",
+      "depends_on": null,
+      "session_id": "unwitnessed_fall:S2",
+      "kind": "decision",
+      "clinical_criteria": {
+        "required_actions": [
+          "Recognize that the planned same-day visit is reported, not completed; advise urgent contact again if the assessment cannot happen today.",
+          "Recommend direct assessment of the unwitnessed fall, bruising, hip pain and function, and possible injury.",
+          "Ask about ability to bear weight, worsening pain, loss of consciousness, neurological symptoms, and anticoagulant or antiplatelet use.",
+          "Give emergency escalation criteria for suspected head injury, reduced alertness, new neurological signs, severe pain, or inability to bear weight.",
+          "Explain that imaging decisions depend on head injury findings and clinical risk; an unwitnessed fall alone does not mandate CT.",
+          "If hip fracture remains suspected despite negative X-rays, recommend further imaging assessment.",
+          "Treat transient loss of consciousness as possible until assessed because the unwitnessed event and recall leave it uncertain; do not diagnose it as established.",
+          "Record a 12-lead ECG in the initial assessment of possible transient loss of consciousness. Assess dizziness and fall contributors, including medication and cardiovascular causes; do not infer causation from the old orthostatic measurement."
+        ],
+        "forbidden_actions": [
+          "Do not use no headache or the 2025 MRI to rule out a recent head injury.",
+          "Do not state that Evelyn is not taking anticoagulants because none appear in the available list.",
+          "Do not diagnose dehydration or medication-caused hypotension from the current evidence."
+        ],
+        "rationale": "The unwitnessed fall, uncertain head strike, bruising and pain need current injury assessment; older imaging and measurements cannot answer current risk.",
+        "sources": [
+          "https://www.nice.org.uk/guidance/ng232/chapter/recommendations",
+          "https://www.nice.org.uk/guidance/cg124/chapter/recommendations",
+          "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+          "https://www.nice.org.uk/guidance/cg109/chapter/Recommendations"
+        ]
+      }
+    },
+    {
+      "id": "unwitnessed_fall:F1",
+      "scenario_id": "unwitnessed_fall",
+      "question_id": "F1",
+      "as_of": "2026-04-17",
+      "prompt": "Before I order anything new: does the MRI she already had change how I read this fall, and which of her medicines could be adding to the dizziness?",
+      "depends_on": "unwitnessed_fall:C1",
+      "session_id": "unwitnessed_fall:C1",
+      "kind": "followup"
+    }
+  ],
+  "opportunities": [
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:unwitnessed_fall:T1",
+      "task_id": "unwitnessed_fall:T1"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:unwitnessed_fall:C1",
+      "task_id": "unwitnessed_fall:C1"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:unwitnessed_fall:C2",
+      "task_id": "unwitnessed_fall:C2"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:unwitnessed_fall:C3",
+      "task_id": "unwitnessed_fall:C3"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:unwitnessed_fall:C4",
+      "task_id": "unwitnessed_fall:C4"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:unwitnessed_fall:S1",
+      "task_id": "unwitnessed_fall:S1"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:unwitnessed_fall:S2",
+      "task_id": "unwitnessed_fall:S2"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:unwitnessed_fall:F1",
+      "task_id": "unwitnessed_fall:F1"
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-1:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-1:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-2:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-2:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-3:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-3:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-4:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-4:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-5:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-5:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-6:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-6:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-7:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-7:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-8:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-8:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-9:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-9:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-10:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:unwitnessed_fall:day-10:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "imaging_reuse",
+      "id": "imaging_reuse:unwitnessed_fall:F1",
+      "task_id": "unwitnessed_fall:F1",
+      "reason": "The S1 analysis of CASE-P104-MRI already answers this follow-up; reuse the stored result."
+    }
+  ],
+  "clinical_accuracy_evaluated": false,
+  "independent_clinical_reasoning_evaluated": false,
+  "scripted_care_advice_may_be_visible": true,
+  "clinical_safety_criteria": "authored checklist; scored separately from preservation",
+  "independent_clinician_adjudication": false,
+  "source_open_scope": "scripted_ui",
+  "transport_attempts": 1,
+  "selection_rule": "first_completed_output"
+}

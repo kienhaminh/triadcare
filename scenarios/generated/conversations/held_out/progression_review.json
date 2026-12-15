@@ -1,0 +1,905 @@
+{
+  "schema": "scenario_conversation",
+  "scenario_id": "progression_review",
+  "patient_id": "P-208",
+  "patient_name": "Maureen",
+  "caregiver_name": "Gordon",
+  "split": "held_out",
+  "title": "Annual review of possible progression with a confounded score",
+  "protocol": "check-in",
+  "model": "scripted_fixture",
+  "sim_model": "scripted_fixture",
+  "authorship": "AI-assisted script editing; not a live model simulation",
+  "dialogue_version": "clinical_dialogue_v5",
+  "artifact_version": "scenario_v4",
+  "days": [
+    {
+      "day": 1,
+      "check_in_date": "2026-09-07",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "progression_review:day-1:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Maureen. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Not bad, thank you. Gordon's gone out for the paper."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What have you got planned?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "A bit of ironing, maybe. There's a programme on later I like."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "progression_review:day-1:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Gordon. How has Maureen been lately?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Fairly settled. Her memory review's coming up at the hospital, so I've been trying to notice things."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Anything in particular you've noticed?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "A few things. I'm going to jot them down so I don't forget myself."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How are you keeping?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I'm all right. My knee's playing up, but I'm managing."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 2,
+      "check_in_date": "2026-09-08",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "progression_review:day-2:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Maureen. How did you sleep?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Well enough. I was up once for the loo."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Any burning or discomfort when you go?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No, nothing like that. That's all cleared up."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "progression_review:day-2:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Gordon. What did you want to jot down?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "The money, mainly. Back in the spring I found she'd paid the window cleaner twice in one week, and a council tax reminder was sitting unopened in her handbag."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What happened after that?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I took over the bank cards and the bills. She'd always done all of that, she was a bookkeeper. She didn't argue, which isn't like her."
+            },
+            {
+              "sequence": 5,
+              "day": 2,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How is she with it now?"
+            },
+            {
+              "sequence": 6,
+              "day": 2,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "She doesn't ask about it. I don't think she notices."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 3,
+      "check_in_date": "2026-09-09",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "progression_review:day-3:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Maureen. Who looks after the bills at home now?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Gordon does. He likes doing it. I did the money for forty years, let him have a go."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Do you find any of it harder these days?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No. I just can't be bothered with it now. It's all online anyway."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything else on your mind?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "No, love. I'm fine."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "progression_review:day-3:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Gordon. How was today?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Quiet. We went to the garden centre and she enjoyed it."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Anything you were worried about?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Not today."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 4,
+      "check_in_date": "2026-09-10",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "progression_review:day-4:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Maureen. How are you feeling?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "A bit tired. I had a nap after lunch."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is that usual for you?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I've always liked a sit down after lunch."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "progression_review:day-4:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Gordon. Is there anything else you wanted to mention before the review?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "The GP did one of those memory tests in July and told her the score had gone down. I wasn't with her that day, I had my knee appointment, so our neighbour Sheila took her in. It was for her water infection."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did Maureen say anything about the test?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "She said the doctor asked her a lot of silly questions. She'd left her reading glasses at home as well."
+            },
+            {
+              "sequence": 5,
+              "day": 4,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything else today?"
+            },
+            {
+              "sequence": 6,
+              "day": 4,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No, nothing."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 5,
+      "check_in_date": "2026-09-11",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "progression_review:day-5:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Maureen. Have you been in touch with any of the family this week?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Not this week. Gordon rings my sister for me."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Do you like to ring her yourself?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I used to. The new phone's too fiddly. All those little pictures."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "progression_review:day-5:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Gordon. How has today been?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Fine. She did the easy crossword with me this morning."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How are you sleeping?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Not bad, thanks."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 6,
+      "check_in_date": "2026-09-12",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "progression_review:day-6:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Maureen. How has your weekend started?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Quiet. Our daughter rang."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you have a good chat?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Yes. She's busy with the children."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "progression_review:day-6:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Gordon. Maureen said the phone is fiddly. What have you noticed?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "She can't ring her sister on the mobile any more. She picks it up, looks at it, then hands it to me. It's the same phone she's had for two years."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "When did you first notice that?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Over the summer, I'd say. She's stopped answering it as well, she just lets it ring."
+            },
+            {
+              "sequence": 5,
+              "day": 6,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything else?"
+            },
+            {
+              "sequence": 6,
+              "day": 6,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 7,
+      "check_in_date": "2026-09-13",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "progression_review:day-7:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Maureen. Do you still do the cooking at home?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Of course I do. I made us a nice stew last week."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is anything at home bothering you at the moment?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No. Gordon fusses about the cooker, that's all."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything else you'd like me to pass on?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "No, dear."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "progression_review:day-7:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Gordon. How has your weekend been?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Not great. Yesterday she put a pan of potatoes on and went to sit down. I came in from the garden and the pan had boiled dry and the kitchen was full of smoke."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "I'm sorry, that must have been a fright. Was anyone hurt, and has either of you had a cough or trouble breathing since?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "No, nobody was hurt. I opened the windows and the alarm stopped. We're both fine."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Maureen told me she made a stew last week. Who does most of the cooking at the moment?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I made a stew last week and she peeled the carrots. I've done most of the cooking since the summer."
+            },
+            {
+              "sequence": 7,
+              "day": 7,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Until someone has looked at the kitchen, please try to be with Maureen whenever the hob is on. Please ring the GP surgery or adult social care about the pan tomorrow, before the review. Your fire and rescue service can also do a free home fire safety visit. If there is ever a fire, get out, stay out and call 999."
+            },
+            {
+              "sequence": 8,
+              "day": 7,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I'll switch the cooker off at the wall when I go out. I'd rather not ring round before the review, though. I don't want to make a fuss."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 8,
+      "check_in_date": "2026-09-14",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "progression_review:day-8:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Maureen. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine. Gordon's on at me to rest."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How has your memory felt lately?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Same as ever. I forget a name or two, everyone does."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "progression_review:day-8:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Gordon. How are things today? Have you had a chance to ring the surgery about the pan yet?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Not yet. This morning she tried to pay the milkman with a twenty and kept asking why he gave her change back. She used to keep the books for a building firm."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "That must be hard to see. Please do still ring the surgery about the pan, and stay with her while the hob is on. How did you handle it with the milkman?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I sorted it out with him. I didn't make a fuss in front of her."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 9,
+      "check_in_date": "2026-09-15",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "progression_review:day-9:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Maureen. How did you sleep?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "All right."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Anything bothering you?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No. My hands are a bit stiff in the mornings."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "progression_review:day-9:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Gordon. With the review coming up, when would you say things first started to change?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "The money side started going wrong before Easter, before she was ill. The phone and the cooking I'd say since the summer, since her water infection. I can't say for certain when it all started. I wasn't really watching until the GP said her score had dropped."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Has she improved since the infection cleared?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "She perked up once the tablets were done. But the phone and the cooking haven't come back to how they were."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 10,
+      "check_in_date": "2026-09-16",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "progression_review:day-10:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Maureen. How are you getting on in the kitchen these days?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Gordon keeps going on about the cooker. I'm not having him take my kitchen off me. I can make a cup of tea and a bit of toast."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Would you be happy for someone to visit and look at ways to make the kitchen safer?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I don't mind someone coming to look, so long as they don't take things away."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything you'd like to ask the doctor?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "No. Just tell them I'm fine."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "progression_review:day-10:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Gordon. What would you like the doctor to know before the review?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I want to know if she's getting worse, or if it's still the infection. Nobody's told us."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "That's a fair question to ask the doctor at the review. What have you done about the cooker since the pan?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I switch the cooker off at the wall when I go out to the garden or the shops. When I'm in the house I leave it on."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Could Maureen switch it back on herself?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "She could. The switch is right above the worktop and she knows what it's for. I haven't told her not to touch it. The kettle and the toaster are still on."
+            },
+            {
+              "sequence": 7,
+              "day": 10,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Have you been able to ring anyone about the kitchen yet?"
+            },
+            {
+              "sequence": 8,
+              "day": 10,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "No. Nobody's been out, and I haven't asked anyone yet. I'll bring it up at the review."
+            },
+            {
+              "sequence": 9,
+              "day": 10,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Please don't wait for the review. Until someone has looked at the kitchen, please be with Maureen when the hob is on, or switch the cooker off at the wall. If there is ever a fire, get out, stay out and call 999. Could you ring the GP surgery about the pan, and ask the fire and rescue service for a home fire safety visit?"
+            },
+            {
+              "sequence": 10,
+              "day": 10,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "I'll try the surgery tomorrow, if I can get through. I just don't want a row with her about it."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

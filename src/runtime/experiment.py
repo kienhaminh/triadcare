@@ -22,6 +22,19 @@ def _env_flag(name: str, default: bool) -> bool:
     raise ConfigError(f"{name} must be true/false or 1/0.")
 
 
+def _env_optional_nonneg_int(name: str) -> int | None:
+    raw = env_str(name).strip()
+    if not raw:
+        return None
+    try:
+        value = int(raw)
+    except ValueError as error:
+        raise ConfigError(f"{name} must be a non-negative integer.") from error
+    if value < 0:
+        raise ConfigError(f"{name} must be a non-negative integer.")
+    return value
+
+
 @dataclass(frozen=True)
 class ExperimentConfig:
     """Single source of truth for prompt, model, and governance ablation knobs."""
@@ -37,9 +50,12 @@ class ExperimentConfig:
     synthesis_guard: bool = True
     unquoted_retrieved_index: bool = True
     specialist_governance: bool = True
+    source_attachment: bool = True
     grounding_verifier: bool = True
     staged_repair: bool = True
     repair: bool = True
+    max_final_repair_rounds: int | None = None
+    single_self_review_passes: int = 0
     verifier_model: str | None = None
     prompt_dir: Path | None = None
 
@@ -57,6 +73,7 @@ class ExperimentConfig:
         multi_governed = governed and not single_agent and condition != "multi_same_gov"
         # AGENT_REPAIR=0 keeps every check and logs its issues, but sends no repair request.
         repair = _env_flag("AGENT_REPAIR", True)
+        self_review = _env_optional_nonneg_int("AGENT_SINGLE_SELF_REVIEW") if single_agent else None
         return cls(
             condition=condition,
             model=llm_cfg.model,
@@ -75,11 +92,18 @@ class ExperimentConfig:
             specialist_governance=(
                 multi_governed and _env_flag("AGENT_SPECIALIST_GOVERNANCE", True)
             ),
+            source_attachment=(
+                multi_governed and _env_flag("AGENT_SOURCE_ATTACHMENT", True)
+            ),
             grounding_verifier=(
                 governed and _env_flag("AGENT_GROUNDING_VERIFIER", True)
             ),
             staged_repair=governed and repair and _env_flag("AGENT_STAGED_REPAIR", True),
             repair=repair,
+            max_final_repair_rounds=(
+                _env_optional_nonneg_int("AGENT_MAX_FINAL_REPAIR_ROUNDS") if governed else None
+            ),
+            single_self_review_passes=self_review or 0,
             verifier_model=env_str("AGENT_VERIFIER_MODEL") or None,
             prompt_dir=prompt_dir,
         )

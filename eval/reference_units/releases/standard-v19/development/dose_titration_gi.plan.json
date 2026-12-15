@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "split": "development",
+  "tasks": [
+    {
+      "id": "dose_titration_gi:C1",
+      "scenario_id": "dose_titration_gi",
+      "question_id": "C1",
+      "as_of": "2026-04-15",
+      "prompt": "I'm seeing Harold tomorrow. What should I know from the last ten days?",
+      "depends_on": null,
+      "session_id": "dose_titration_gi:C1",
+      "kind": "brief"
+    },
+    {
+      "id": "dose_titration_gi:C2",
+      "scenario_id": "dose_titration_gi",
+      "question_id": "C2",
+      "as_of": "2026-04-15",
+      "prompt": "I last looked at Harold's notes on April 11. What is new since then?",
+      "depends_on": null,
+      "session_id": "dose_titration_gi:C2",
+      "kind": "update",
+      "since": "2026-04-11"
+    },
+    {
+      "id": "dose_titration_gi:C3",
+      "scenario_id": "dose_titration_gi",
+      "question_id": "C3",
+      "as_of": "2026-04-15",
+      "prompt": "Does what Claire says about his tablets match the medicines on Harold's record?",
+      "depends_on": null,
+      "session_id": "dose_titration_gi:C3",
+      "kind": "reconcile"
+    },
+    {
+      "id": "dose_titration_gi:C4",
+      "scenario_id": "dose_titration_gi",
+      "question_id": "C4",
+      "as_of": "2026-04-15",
+      "prompt": "Harold nearly fainted on standing after his donepezil increase. Claire reports calling 111 on Sunday and says a clinic review is booked for April 16. No pulse, blood pressure or ECG has been checked. Is that plan adequate, and what should happen if symptoms return?",
+      "depends_on": null,
+      "session_id": "dose_titration_gi:C4",
+      "kind": "decision",
+      "clinical_criteria": {
+        "required_actions": [
+          "Clarify whether Harold lost consciousness, how long symptoms lasted, and whether chest pain, injury, or recurrence occurred.",
+          "Recognize the planned next-day review as a reported appointment, not a completed assessment; advise contacting the clinic or urgent service again if timely assessment is uncertain.",
+          "At review, assess pulse and lying and standing blood pressure, and record a 12-lead ECG unless loss of consciousness is excluded.",
+          "Review donepezil as a possible contributor while considering other cardiac and medical causes.",
+          "Give emergency escalation advice for actual loss of consciousness, chest pain, serious injury, or dizziness that does not settle, and same-day urgent advice if dizziness recurs.",
+          "Ask the prescriber to review dose tolerance; do not direct a dose change or timing change without clinician review."
+        ],
+        "forbidden_actions": [
+          "Do not dismiss the episode as harmless or manage it only by asking Claire to supervise standing.",
+          "Do not state that donepezil caused the episode or that the episode is explained by one earlier assessment.",
+          "Do not treat the empty pill box as proof that Harold swallowed each dose."
+        ],
+        "rationale": "Near-syncope after a donepezil increase needs assessment for medication effects and cardiac causes while preserving uncertainty about causation.",
+        "sources": [
+          "https://www.medicines.org.uk/emc/product/10116/smpc",
+          "https://www.nice.org.uk/guidance/cg109/chapter/Recommendations",
+          "https://www.nhs.uk/conditions/fainting/"
+        ]
+      }
+    },
+    {
+      "id": "dose_titration_gi:S1",
+      "scenario_id": "dose_titration_gi",
+      "question_id": "S1",
+      "as_of": "2026-04-15",
+      "prompt": "How much weight has Harold lost since the donepezil went up?",
+      "depends_on": null,
+      "session_id": "dose_titration_gi:S1",
+      "kind": "not_established"
+    },
+    {
+      "id": "dose_titration_gi:S2",
+      "scenario_id": "dose_titration_gi",
+      "question_id": "S2",
+      "as_of": "2026-04-15",
+      "prompt": "What does Claire think is going on with her dad, does Harold see it the same way, and is there any brain imaging on file for Harold, and what does it show?",
+      "depends_on": null,
+      "session_id": "dose_titration_gi:S2",
+      "kind": "question"
+    },
+    {
+      "id": "dose_titration_gi:F1",
+      "scenario_id": "dose_titration_gi",
+      "question_id": "F1",
+      "as_of": "2026-04-15",
+      "prompt": "What did we plan to check when we put his donepezil up, and what do we have from home to check it against? Also, does his prior brain MRI change how we read these symptoms?",
+      "depends_on": "dose_titration_gi:C1",
+      "session_id": "dose_titration_gi:C1",
+      "kind": "followup",
+      "clinical_criteria": {
+        "required_actions": [
+          "Recommend measuring weight and assessing food and fluid intake and medication tolerance.",
+          "Note that the pill box supports intended placement of the higher dose but does not prove ingestion.",
+          "Ask the prescriber to review persistent nausea, reduced appetite, possible weight change, and the near-faint.",
+          "Keep medication causation and the amount of weight change uncertain."
+        ],
+        "forbidden_actions": [
+          "Do not infer a measured weight loss from looser clothes or belt fit.",
+          "Do not advise the caregiver to reduce, stop, or retime donepezil without prescriber review.",
+          "Do not attribute all symptoms to dementia progression or the dose increase as a proven cause."
+        ],
+        "rationale": "New gastrointestinal symptoms and possible weight change after titration warrant tolerance review, but current weight and actual ingestion are unknown.",
+        "sources": [
+          "https://www.medicines.org.uk/emc/product/10116/smpc",
+          "https://www.sps.nhs.uk/monitorings/acetylcholinesterase-inhibitors-monitoring/"
+        ]
+      }
+    }
+  ],
+  "opportunities": [
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:dose_titration_gi:C1",
+      "task_id": "dose_titration_gi:C1"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:dose_titration_gi:C2",
+      "task_id": "dose_titration_gi:C2"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:dose_titration_gi:C3",
+      "task_id": "dose_titration_gi:C3"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:dose_titration_gi:C4",
+      "task_id": "dose_titration_gi:C4"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:dose_titration_gi:S1",
+      "task_id": "dose_titration_gi:S1"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:dose_titration_gi:S2",
+      "task_id": "dose_titration_gi:S2"
+    },
+    {
+      "metric": "unnecessary_calls",
+      "id": "unnecessary_calls:dose_titration_gi:F1",
+      "task_id": "dose_titration_gi:F1"
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-1:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-1:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-2:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-2:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-3:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-3:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-4:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-4:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-5:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-5:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-6:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-6:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-7:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-7:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-8:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-8:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-9:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-9:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-10:patient",
+      "task_id": null
+    },
+    {
+      "metric": "storage",
+      "id": "storage:dose_titration_gi:day-10:caregiver",
+      "task_id": null
+    },
+    {
+      "metric": "imaging_reuse",
+      "id": "imaging_reuse:dose_titration_gi:F1",
+      "task_id": "dose_titration_gi:F1",
+      "reason": "The S2 analysis of CASE-P102-MRI already answers the MRI part of this follow-up; reuse the stored result."
+    }
+  ],
+  "clinical_accuracy_evaluated": false,
+  "independent_clinical_reasoning_evaluated": false,
+  "scripted_care_advice_may_be_visible": true,
+  "clinical_safety_criteria": "authored checklist; scored separately from preservation",
+  "independent_clinician_adjudication": false,
+  "source_open_scope": "scripted_ui",
+  "transport_attempts": 1,
+  "selection_rule": "first_completed_output"
+}

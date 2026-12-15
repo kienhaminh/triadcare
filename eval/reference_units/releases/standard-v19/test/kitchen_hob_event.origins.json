@@ -1,0 +1,1795 @@
+{
+  "sources": {
+    "raw-check-in:kitchen_hob_event:day-1:patient": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-1:patient"
+    },
+    "raw-check-in:kitchen_hob_event:day-1:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-1:caregiver"
+    },
+    "raw-check-in:kitchen_hob_event:day-2:patient": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-2:patient"
+    },
+    "raw-check-in:kitchen_hob_event:day-2:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-2:caregiver"
+    },
+    "raw-check-in:kitchen_hob_event:day-3:patient": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-3:patient"
+    },
+    "raw-check-in:kitchen_hob_event:day-3:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-3:caregiver"
+    },
+    "raw-check-in:kitchen_hob_event:day-4:patient": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-4:patient"
+    },
+    "raw-check-in:kitchen_hob_event:day-4:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-4:caregiver"
+    },
+    "raw-check-in:kitchen_hob_event:day-5:patient": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-5:patient"
+    },
+    "raw-check-in:kitchen_hob_event:day-5:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-5:caregiver"
+    },
+    "raw-check-in:kitchen_hob_event:day-6:patient": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-6:patient"
+    },
+    "raw-check-in:kitchen_hob_event:day-6:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-6:caregiver"
+    },
+    "raw-check-in:kitchen_hob_event:day-7:patient": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-7:patient"
+    },
+    "raw-check-in:kitchen_hob_event:day-7:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-7:caregiver"
+    },
+    "raw-check-in:kitchen_hob_event:day-8:patient": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-8:patient"
+    },
+    "raw-check-in:kitchen_hob_event:day-8:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-8:caregiver"
+    },
+    "raw-check-in:kitchen_hob_event:day-9:patient": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-9:patient"
+    },
+    "raw-check-in:kitchen_hob_event:day-9:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-9:caregiver"
+    },
+    "raw-check-in:kitchen_hob_event:day-10:patient": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-10:patient"
+    },
+    "raw-check-in:kitchen_hob_event:day-10:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/kitchen_hob_event.json",
+      "sha256": "4bc051b18d53664b0ad203acba939a0822b789cbc64d7a61569d51202bb0228d",
+      "pointer": "raw-check-in:kitchen_hob_event:day-10:caregiver"
+    },
+    "fhir:Patient/P-205": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Patient/P-205"
+    },
+    "fhir:Condition/p205-condition-cognitive": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Condition/p205-condition-cognitive"
+    },
+    "fhir:Encounter/p205-encounter-diagnosis": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-encounter-diagnosis"
+    },
+    "fhir:Observation/p205-observation-mmse": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-observation-mmse"
+    },
+    "fhir:Observation/p205-observation-moca": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-observation-moca"
+    },
+    "fhir:Observation/p205-observation-cdr-global": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-observation-cdr-global"
+    },
+    "fhir:Observation/p205-observation-cdr-sb": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-observation-cdr-sb"
+    },
+    "fhir:Observation/p205-observation-faq": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-observation-faq"
+    },
+    "fhir:Condition/p205-condition-hypertension": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Condition/p205-condition-hypertension"
+    },
+    "fhir:Condition/p205-condition-hearing-loss": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Condition/p205-condition-hearing-loss"
+    },
+    "fhir:Condition/p205-condition-knee-oa": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Condition/p205-condition-knee-oa"
+    },
+    "fhir:MedicationRequest/p205-med-donepezil": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-med-donepezil"
+    },
+    "fhir:MedicationRequest/p205-med-amlodipine": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-med-amlodipine"
+    },
+    "fhir:MedicationRequest/p205-med-atorvastatin": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-med-atorvastatin"
+    },
+    "fhir:MedicationRequest/p205-med-paracetamol": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-med-paracetamol"
+    },
+    "fhir:Condition/p205-condition-hypercholesterolaemia": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Condition/p205-condition-hypercholesterolaemia"
+    },
+    "fhir:Observation/p205-observation-bp-2026-03": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-observation-bp-2026-03"
+    },
+    "fhir:Encounter/p205-encounter-memory-review": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-encounter-memory-review"
+    },
+    "fhir:DocumentReference/p205-note-memory-review": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "DocumentReference/p205-note-memory-review"
+    },
+    "fhir:Encounter/p205-encounter-ot-visit": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-encounter-ot-visit"
+    },
+    "fhir:DocumentReference/p205-note-ot-home-visit": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "DocumentReference/p205-note-ot-home-visit"
+    },
+    "fhir:DocumentReference/p205-note-kitchen-plan": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "DocumentReference/p205-note-kitchen-plan"
+    },
+    "fhir:Encounter/p205-encounter-memory-clinic-july": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-encounter-memory-clinic-july"
+    },
+    "fhir:ImagingStudy/p205-imaging-01": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "ImagingStudy/p205-imaging-01"
+    },
+    "fhir:Encounter/p205-bg-0001": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-0001"
+    },
+    "fhir:Condition/p205-bg-0002": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Condition/p205-bg-0002"
+    },
+    "fhir:Observation/p205-bg-0003": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0003"
+    },
+    "fhir:Procedure/p205-bg-0004": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0004"
+    },
+    "fhir:Encounter/p205-bg-0005": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-0005"
+    },
+    "fhir:Condition/p205-bg-0006": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Condition/p205-bg-0006"
+    },
+    "fhir:Procedure/p205-bg-0007": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0007"
+    },
+    "fhir:Procedure/p205-bg-0008": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0008"
+    },
+    "fhir:Observation/p205-bg-0009": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0009"
+    },
+    "fhir:Observation/p205-bg-0010": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0010"
+    },
+    "fhir:Observation/p205-bg-0011": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0011"
+    },
+    "fhir:Observation/p205-bg-0012": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0012"
+    },
+    "fhir:Observation/p205-bg-0013": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0013"
+    },
+    "fhir:Observation/p205-bg-0014": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0014"
+    },
+    "fhir:Observation/p205-bg-0015": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0015"
+    },
+    "fhir:Observation/p205-bg-0016": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0016"
+    },
+    "fhir:Procedure/p205-bg-0017": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0017"
+    },
+    "fhir:Procedure/p205-bg-0018": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0018"
+    },
+    "fhir:Procedure/p205-bg-0019": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0019"
+    },
+    "fhir:Procedure/p205-bg-0020": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0020"
+    },
+    "fhir:Procedure/p205-bg-0021": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0021"
+    },
+    "fhir:Procedure/p205-bg-0022": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0022"
+    },
+    "fhir:Observation/p205-bg-0023": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0023"
+    },
+    "fhir:Observation/p205-bg-0024": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0024"
+    },
+    "fhir:Observation/p205-bg-0025": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0025"
+    },
+    "fhir:Observation/p205-bg-0026": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0026"
+    },
+    "fhir:Observation/p205-bg-0027": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0027"
+    },
+    "fhir:Observation/p205-bg-0028": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0028"
+    },
+    "fhir:Observation/p205-bg-0029": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0029"
+    },
+    "fhir:Observation/p205-bg-0030": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0030"
+    },
+    "fhir:Procedure/p205-bg-0031": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0031"
+    },
+    "fhir:Procedure/p205-bg-0032": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0032"
+    },
+    "fhir:Encounter/p205-bg-0033": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-0033"
+    },
+    "fhir:Condition/p205-bg-0034": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Condition/p205-bg-0034"
+    },
+    "fhir:Observation/p205-bg-0035": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0035"
+    },
+    "fhir:Procedure/p205-bg-0036": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0036"
+    },
+    "fhir:Encounter/p205-bg-0037": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-0037"
+    },
+    "fhir:Condition/p205-bg-0038": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Condition/p205-bg-0038"
+    },
+    "fhir:Observation/p205-bg-0039": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0039"
+    },
+    "fhir:Encounter/p205-bg-0040": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-0040"
+    },
+    "fhir:Condition/p205-bg-0041": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Condition/p205-bg-0041"
+    },
+    "fhir:Observation/p205-bg-0042": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0042"
+    },
+    "fhir:Procedure/p205-bg-0043": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0043"
+    },
+    "fhir:Procedure/p205-bg-0044": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0044"
+    },
+    "fhir:Procedure/p205-bg-0045": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0045"
+    },
+    "fhir:Observation/p205-bg-0046": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0046"
+    },
+    "fhir:Observation/p205-bg-0047": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0047"
+    },
+    "fhir:Observation/p205-bg-0048": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0048"
+    },
+    "fhir:Observation/p205-bg-0049": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0049"
+    },
+    "fhir:Observation/p205-bg-0050": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0050"
+    },
+    "fhir:Observation/p205-bg-0051": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0051"
+    },
+    "fhir:Observation/p205-bg-0052": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0052"
+    },
+    "fhir:Observation/p205-bg-0053": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0053"
+    },
+    "fhir:Procedure/p205-bg-0054": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0054"
+    },
+    "fhir:Procedure/p205-bg-0055": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0055"
+    },
+    "fhir:Procedure/p205-bg-0056": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0056"
+    },
+    "fhir:Procedure/p205-bg-0057": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0057"
+    },
+    "fhir:Procedure/p205-bg-0058": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0058"
+    },
+    "fhir:Encounter/p205-bg-0059": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-0059"
+    },
+    "fhir:Condition/p205-bg-0060": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Condition/p205-bg-0060"
+    },
+    "fhir:Procedure/p205-bg-0061": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0061"
+    },
+    "fhir:Procedure/p205-bg-0062": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0062"
+    },
+    "fhir:Procedure/p205-bg-0063": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0063"
+    },
+    "fhir:Procedure/p205-bg-0064": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0064"
+    },
+    "fhir:Encounter/p205-bg-0065": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-0065"
+    },
+    "fhir:Condition/p205-bg-0066": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Condition/p205-bg-0066"
+    },
+    "fhir:Observation/p205-bg-0067": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0067"
+    },
+    "fhir:MedicationRequest/p205-bg-0068": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-0068"
+    },
+    "fhir:Procedure/p205-bg-0069": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0069"
+    },
+    "fhir:Procedure/p205-bg-0070": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0070"
+    },
+    "fhir:Observation/p205-bg-0071": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0071"
+    },
+    "fhir:Observation/p205-bg-0072": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-0072"
+    },
+    "fhir:Procedure/p205-bg-0073": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0073"
+    },
+    "fhir:Procedure/p205-bg-0074": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-0074"
+    },
+    "fhir:Observation/p205-bg-h0001": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0001"
+    },
+    "fhir:Procedure/p205-bg-h0002": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-h0002"
+    },
+    "fhir:Observation/p205-bg-h0003": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0003"
+    },
+    "fhir:Observation/p205-bg-h0004": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0004"
+    },
+    "fhir:Observation/p205-bg-h0005": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0005"
+    },
+    "fhir:Observation/p205-bg-h0006": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0006"
+    },
+    "fhir:Observation/p205-bg-h0007": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0007"
+    },
+    "fhir:Observation/p205-bg-h0008": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0008"
+    },
+    "fhir:Observation/p205-bg-h0009": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0009"
+    },
+    "fhir:Observation/p205-bg-h0010": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0010"
+    },
+    "fhir:Observation/p205-bg-h0011": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0011"
+    },
+    "fhir:Observation/p205-bg-h0012": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0012"
+    },
+    "fhir:Observation/p205-bg-h0013": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0013"
+    },
+    "fhir:Encounter/p205-bg-h0014": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0014"
+    },
+    "fhir:Observation/p205-bg-h0015": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0015"
+    },
+    "fhir:Procedure/p205-bg-h0016": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-h0016"
+    },
+    "fhir:Observation/p205-bg-h0017": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0017"
+    },
+    "fhir:Observation/p205-bg-h0018": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0018"
+    },
+    "fhir:Observation/p205-bg-h0019": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0019"
+    },
+    "fhir:Observation/p205-bg-h0020": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0020"
+    },
+    "fhir:Encounter/p205-bg-h0021": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0021"
+    },
+    "fhir:Observation/p205-bg-h0022": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0022"
+    },
+    "fhir:Observation/p205-bg-h0023": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0023"
+    },
+    "fhir:Observation/p205-bg-h0024": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0024"
+    },
+    "fhir:Observation/p205-bg-h0025": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0025"
+    },
+    "fhir:Observation/p205-bg-h0026": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0026"
+    },
+    "fhir:Encounter/p205-bg-h0027": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0027"
+    },
+    "fhir:Observation/p205-bg-h0028": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0028"
+    },
+    "fhir:Procedure/p205-bg-h0029": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-h0029"
+    },
+    "fhir:Encounter/p205-bg-h0030": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0030"
+    },
+    "fhir:Observation/p205-bg-h0031": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0031"
+    },
+    "fhir:Observation/p205-bg-h0032": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0032"
+    },
+    "fhir:Observation/p205-bg-h0033": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0033"
+    },
+    "fhir:Observation/p205-bg-h0034": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0034"
+    },
+    "fhir:Encounter/p205-bg-h0035": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0035"
+    },
+    "fhir:Observation/p205-bg-h0036": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0036"
+    },
+    "fhir:Observation/p205-bg-h0037": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0037"
+    },
+    "fhir:Observation/p205-bg-h0038": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0038"
+    },
+    "fhir:Observation/p205-bg-h0039": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0039"
+    },
+    "fhir:Observation/p205-bg-h0040": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0040"
+    },
+    "fhir:Encounter/p205-bg-h0041": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0041"
+    },
+    "fhir:Observation/p205-bg-h0042": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0042"
+    },
+    "fhir:Observation/p205-bg-h0043": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0043"
+    },
+    "fhir:Observation/p205-bg-h0044": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0044"
+    },
+    "fhir:Observation/p205-bg-h0045": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0045"
+    },
+    "fhir:Observation/p205-bg-h0046": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0046"
+    },
+    "fhir:Encounter/p205-bg-h0047": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0047"
+    },
+    "fhir:Observation/p205-bg-h0048": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0048"
+    },
+    "fhir:Encounter/p205-bg-h0049": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0049"
+    },
+    "fhir:Procedure/p205-bg-h0050": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-h0050"
+    },
+    "fhir:Procedure/p205-bg-h0051": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-h0051"
+    },
+    "fhir:Procedure/p205-bg-h0052": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-h0052"
+    },
+    "fhir:Observation/p205-bg-h0053": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0053"
+    },
+    "fhir:Observation/p205-bg-h0054": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0054"
+    },
+    "fhir:Observation/p205-bg-h0055": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0055"
+    },
+    "fhir:Observation/p205-bg-h0056": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0056"
+    },
+    "fhir:Encounter/p205-bg-h0057": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0057"
+    },
+    "fhir:Observation/p205-bg-h0058": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0058"
+    },
+    "fhir:Observation/p205-bg-h0059": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0059"
+    },
+    "fhir:Observation/p205-bg-h0060": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0060"
+    },
+    "fhir:Observation/p205-bg-h0061": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0061"
+    },
+    "fhir:Observation/p205-bg-h0062": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0062"
+    },
+    "fhir:Encounter/p205-bg-h0063": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0063"
+    },
+    "fhir:Observation/p205-bg-h0064": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0064"
+    },
+    "fhir:Observation/p205-bg-h0065": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0065"
+    },
+    "fhir:Observation/p205-bg-h0066": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0066"
+    },
+    "fhir:Observation/p205-bg-h0067": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0067"
+    },
+    "fhir:Observation/p205-bg-h0068": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0068"
+    },
+    "fhir:Observation/p205-bg-h0069": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0069"
+    },
+    "fhir:Observation/p205-bg-h0070": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0070"
+    },
+    "fhir:Observation/p205-bg-h0071": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0071"
+    },
+    "fhir:Encounter/p205-bg-h0072": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0072"
+    },
+    "fhir:Observation/p205-bg-d0001": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0001"
+    },
+    "fhir:Observation/p205-bg-h0073": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0073"
+    },
+    "fhir:MedicationRequest/p205-bg-h0074": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0074"
+    },
+    "fhir:MedicationRequest/p205-bg-h0075": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0075"
+    },
+    "fhir:Observation/p205-bg-h0076": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0076"
+    },
+    "fhir:Observation/p205-bg-h0077": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0077"
+    },
+    "fhir:Observation/p205-bg-h0078": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0078"
+    },
+    "fhir:Observation/p205-bg-h0079": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0079"
+    },
+    "fhir:Observation/p205-bg-h0080": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0080"
+    },
+    "fhir:MedicationRequest/p205-bg-h0081": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0081"
+    },
+    "fhir:MedicationRequest/p205-bg-h0082": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0082"
+    },
+    "fhir:Observation/p205-bg-h0083": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0083"
+    },
+    "fhir:Observation/p205-bg-h0084": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0084"
+    },
+    "fhir:Observation/p205-bg-h0085": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0085"
+    },
+    "fhir:Observation/p205-bg-h0086": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0086"
+    },
+    "fhir:Observation/p205-bg-h0087": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0087"
+    },
+    "fhir:Observation/p205-bg-h0088": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0088"
+    },
+    "fhir:Observation/p205-bg-h0089": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0089"
+    },
+    "fhir:Observation/p205-bg-h0090": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0090"
+    },
+    "fhir:MedicationRequest/p205-bg-h0091": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0091"
+    },
+    "fhir:MedicationRequest/p205-bg-h0092": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0092"
+    },
+    "fhir:Encounter/p205-bg-h0093": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0093"
+    },
+    "fhir:Procedure/p205-bg-h0094": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-h0094"
+    },
+    "fhir:Observation/p205-bg-h0095": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0095"
+    },
+    "fhir:MedicationRequest/p205-bg-h0096": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0096"
+    },
+    "fhir:MedicationRequest/p205-bg-h0097": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0097"
+    },
+    "fhir:MedicationRequest/p205-bg-h0098": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0098"
+    },
+    "fhir:MedicationRequest/p205-bg-h0099": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0099"
+    },
+    "fhir:MedicationRequest/p205-bg-h0100": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0100"
+    },
+    "fhir:MedicationRequest/p205-bg-h0101": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0101"
+    },
+    "fhir:Observation/p205-bg-h0102": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0102"
+    },
+    "fhir:MedicationRequest/p205-bg-h0103": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0103"
+    },
+    "fhir:MedicationRequest/p205-bg-h0104": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0104"
+    },
+    "fhir:MedicationRequest/p205-bg-h0105": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0105"
+    },
+    "fhir:MedicationRequest/p205-bg-h0106": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0106"
+    },
+    "fhir:MedicationRequest/p205-bg-h0107": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0107"
+    },
+    "fhir:MedicationRequest/p205-bg-h0108": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0108"
+    },
+    "fhir:Observation/p205-bg-h0109": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0109"
+    },
+    "fhir:Observation/p205-bg-h0110": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0110"
+    },
+    "fhir:Observation/p205-bg-h0111": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0111"
+    },
+    "fhir:Observation/p205-bg-h0112": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0112"
+    },
+    "fhir:Observation/p205-bg-h0113": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0113"
+    },
+    "fhir:Observation/p205-bg-h0114": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0114"
+    },
+    "fhir:Observation/p205-bg-h0115": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0115"
+    },
+    "fhir:Observation/p205-bg-h0116": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0116"
+    },
+    "fhir:Encounter/p205-bg-h0117": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0117"
+    },
+    "fhir:Procedure/p205-bg-h0118": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-h0118"
+    },
+    "fhir:Observation/p205-bg-h0119": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0119"
+    },
+    "fhir:MedicationRequest/p205-bg-h0120": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0120"
+    },
+    "fhir:MedicationRequest/p205-bg-h0121": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0121"
+    },
+    "fhir:MedicationRequest/p205-bg-h0122": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0122"
+    },
+    "fhir:MedicationRequest/p205-bg-h0123": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0123"
+    },
+    "fhir:MedicationRequest/p205-bg-h0124": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0124"
+    },
+    "fhir:MedicationRequest/p205-bg-h0125": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0125"
+    },
+    "fhir:MedicationRequest/p205-bg-h0126": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0126"
+    },
+    "fhir:MedicationRequest/p205-bg-h0127": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0127"
+    },
+    "fhir:MedicationRequest/p205-bg-h0128": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0128"
+    },
+    "fhir:MedicationRequest/p205-bg-h0129": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0129"
+    },
+    "fhir:MedicationRequest/p205-bg-h0130": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0130"
+    },
+    "fhir:MedicationRequest/p205-bg-h0131": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0131"
+    },
+    "fhir:MedicationRequest/p205-bg-h0132": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0132"
+    },
+    "fhir:MedicationRequest/p205-bg-h0133": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0133"
+    },
+    "fhir:MedicationRequest/p205-bg-h0134": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0134"
+    },
+    "fhir:MedicationRequest/p205-bg-h0135": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0135"
+    },
+    "fhir:Observation/p205-bg-h0136": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0136"
+    },
+    "fhir:Observation/p205-bg-h0137": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0137"
+    },
+    "fhir:Observation/p205-bg-h0138": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0138"
+    },
+    "fhir:Observation/p205-bg-h0139": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0139"
+    },
+    "fhir:Observation/p205-bg-h0140": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0140"
+    },
+    "fhir:Observation/p205-bg-h0141": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0141"
+    },
+    "fhir:Observation/p205-bg-h0142": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0142"
+    },
+    "fhir:Observation/p205-bg-h0143": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0143"
+    },
+    "fhir:MedicationRequest/p205-bg-h0144": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0144"
+    },
+    "fhir:Encounter/p205-bg-h0145": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0145"
+    },
+    "fhir:Procedure/p205-bg-h0146": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-h0146"
+    },
+    "fhir:Observation/p205-bg-h0147": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0147"
+    },
+    "fhir:MedicationRequest/p205-bg-h0148": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0148"
+    },
+    "fhir:MedicationRequest/p205-bg-h0149": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0149"
+    },
+    "fhir:MedicationRequest/p205-bg-h0150": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0150"
+    },
+    "fhir:MedicationRequest/p205-bg-h0151": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0151"
+    },
+    "fhir:MedicationRequest/p205-bg-h0152": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0152"
+    },
+    "fhir:MedicationRequest/p205-bg-h0153": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0153"
+    },
+    "fhir:MedicationRequest/p205-bg-h0154": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0154"
+    },
+    "fhir:MedicationRequest/p205-bg-h0155": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0155"
+    },
+    "fhir:MedicationRequest/p205-bg-h0156": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0156"
+    },
+    "fhir:MedicationRequest/p205-bg-h0157": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0157"
+    },
+    "fhir:MedicationRequest/p205-bg-h0158": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0158"
+    },
+    "fhir:MedicationRequest/p205-bg-h0159": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0159"
+    },
+    "fhir:MedicationRequest/p205-bg-h0160": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0160"
+    },
+    "fhir:MedicationRequest/p205-bg-h0161": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0161"
+    },
+    "fhir:MedicationRequest/p205-bg-h0162": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0162"
+    },
+    "fhir:Encounter/p205-bg-d0002": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-d0002"
+    },
+    "fhir:MedicationRequest/p205-bg-h0163": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0163"
+    },
+    "fhir:Observation/p205-bg-h0164": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0164"
+    },
+    "fhir:Observation/p205-bg-h0165": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0165"
+    },
+    "fhir:Observation/p205-bg-h0166": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0166"
+    },
+    "fhir:Observation/p205-bg-h0167": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0167"
+    },
+    "fhir:Observation/p205-bg-h0168": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0168"
+    },
+    "fhir:Observation/p205-bg-h0169": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0169"
+    },
+    "fhir:Observation/p205-bg-h0170": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0170"
+    },
+    "fhir:Observation/p205-bg-h0171": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0171"
+    },
+    "fhir:Observation/p205-bg-d0003": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0003"
+    },
+    "fhir:Observation/p205-bg-d0004": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0004"
+    },
+    "fhir:Observation/p205-bg-d0005": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0005"
+    },
+    "fhir:Observation/p205-bg-d0006": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0006"
+    },
+    "fhir:Observation/p205-bg-d0007": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0007"
+    },
+    "fhir:Observation/p205-bg-d0008": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0008"
+    },
+    "fhir:Observation/p205-bg-d0009": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0009"
+    },
+    "fhir:Observation/p205-bg-d0010": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0010"
+    },
+    "fhir:Observation/p205-bg-d0011": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0011"
+    },
+    "fhir:Observation/p205-bg-d0012": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0012"
+    },
+    "fhir:Observation/p205-bg-d0013": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0013"
+    },
+    "fhir:Observation/p205-bg-d0014": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0014"
+    },
+    "fhir:Observation/p205-bg-d0015": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0015"
+    },
+    "fhir:Observation/p205-bg-d0016": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0016"
+    },
+    "fhir:Observation/p205-bg-d0017": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0017"
+    },
+    "fhir:Observation/p205-bg-d0018": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0018"
+    },
+    "fhir:Observation/p205-bg-d0019": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0019"
+    },
+    "fhir:Observation/p205-bg-d0020": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0020"
+    },
+    "fhir:MedicationRequest/p205-bg-h0172": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0172"
+    },
+    "fhir:Encounter/p205-bg-h0173": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0173"
+    },
+    "fhir:Procedure/p205-bg-h0174": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-h0174"
+    },
+    "fhir:Observation/p205-bg-h0175": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0175"
+    },
+    "fhir:MedicationRequest/p205-bg-h0176": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0176"
+    },
+    "fhir:MedicationRequest/p205-bg-h0177": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0177"
+    },
+    "fhir:MedicationRequest/p205-bg-h0178": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0178"
+    },
+    "fhir:Observation/p205-bg-d0021": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0021"
+    },
+    "fhir:Observation/p205-bg-d0022": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0022"
+    },
+    "fhir:Observation/p205-bg-d0023": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0023"
+    },
+    "fhir:MedicationRequest/p205-bg-h0179": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0179"
+    },
+    "fhir:MedicationRequest/p205-bg-h0180": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0180"
+    },
+    "fhir:Observation/p205-bg-d0024": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0024"
+    },
+    "fhir:MedicationRequest/p205-bg-h0181": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0181"
+    },
+    "fhir:Observation/p205-bg-d0025": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0025"
+    },
+    "fhir:MedicationRequest/p205-bg-h0182": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0182"
+    },
+    "fhir:MedicationRequest/p205-bg-h0183": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0183"
+    },
+    "fhir:MedicationRequest/p205-bg-h0184": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0184"
+    },
+    "fhir:MedicationRequest/p205-bg-h0185": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0185"
+    },
+    "fhir:MedicationRequest/p205-bg-h0186": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0186"
+    },
+    "fhir:MedicationRequest/p205-bg-h0187": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0187"
+    },
+    "fhir:MedicationRequest/p205-bg-h0188": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0188"
+    },
+    "fhir:MedicationRequest/p205-bg-h0189": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0189"
+    },
+    "fhir:MedicationRequest/p205-bg-h0190": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0190"
+    },
+    "fhir:MedicationRequest/p205-bg-h0191": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0191"
+    },
+    "fhir:MedicationRequest/p205-bg-h0192": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0192"
+    },
+    "fhir:Observation/p205-bg-h0193": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0193"
+    },
+    "fhir:Observation/p205-bg-h0194": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0194"
+    },
+    "fhir:Observation/p205-bg-h0195": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0195"
+    },
+    "fhir:Observation/p205-bg-h0196": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0196"
+    },
+    "fhir:Observation/p205-bg-h0197": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0197"
+    },
+    "fhir:Observation/p205-bg-h0198": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0198"
+    },
+    "fhir:Observation/p205-bg-h0199": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0199"
+    },
+    "fhir:Observation/p205-bg-h0200": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0200"
+    },
+    "fhir:MedicationRequest/p205-bg-h0201": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0201"
+    },
+    "fhir:Observation/p205-bg-d0026": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-d0026"
+    },
+    "fhir:MedicationRequest/p205-bg-h0202": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0202"
+    },
+    "fhir:Encounter/p205-bg-h0203": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Encounter/p205-bg-h0203"
+    },
+    "fhir:Procedure/p205-bg-h0204": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Procedure/p205-bg-h0204"
+    },
+    "fhir:Observation/p205-bg-h0205": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "Observation/p205-bg-h0205"
+    },
+    "fhir:MedicationRequest/p205-bg-h0206": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0206"
+    },
+    "fhir:MedicationRequest/p205-bg-h0207": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0207"
+    },
+    "fhir:MedicationRequest/p205-bg-h0208": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0208"
+    },
+    "fhir:MedicationRequest/p205-bg-h0209": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0209"
+    },
+    "fhir:MedicationRequest/p205-bg-h0210": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0210"
+    },
+    "fhir:MedicationRequest/p205-bg-h0211": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0211"
+    },
+    "fhir:MedicationRequest/p205-bg-h0212": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0212"
+    },
+    "fhir:MedicationRequest/p205-bg-h0213": {
+      "path": "scenarios/fixtures/fhir/held_out/kitchen_hob_event.json",
+      "sha256": "2ad6c3991dcada5a63943ab5f2110bd9d6ccb21cda728b3821ae88532ea1811e",
+      "resource": "MedicationRequest/p205-bg-h0213"
+    },
+    "imaging-fixture:kitchen_hob_event:0": {
+      "path": "scenarios/fixtures/imaging-workflow.json",
+      "sha256": "f11ff31b6691f4d081e26d6955b6f2c45d78d580b59466a0b9abe130438a293b"
+    }
+  },
+  "authored_source": "scenarios/cases/kitchen_hob_event.yaml",
+  "test_outputs_used": false
+}

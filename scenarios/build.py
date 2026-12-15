@@ -31,6 +31,7 @@ from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
 import yaml
+from chronic_history import chronic_history
 
 ROOT = Path(__file__).resolve().parents[1]
 SCENARIOS = ROOT / "scenarios"
@@ -40,7 +41,7 @@ DLBS_ROOT = ROOT / "data" / "dlbs"
 CATALOG_INPUT = "scenarios/fixtures/ten_day_v2/imaging-workflow.json"  # key in the release inputs
 
 BANK = RELEASES.parent / "held_out.bank.json"  # the frozen rubric and question bank
-TARGET_RELEASE = "standard-v17"
+TARGET_RELEASE = "standard-v19"
 REVIEWED_BY = "AI-assisted dialogue revision against guidelines; no independent clinician adjudication"
 MAX_TURN_LENGTH = 16_000
 # Reporter text must not contain authoring language or study-day labels.
@@ -53,12 +54,9 @@ ALLOWED_TRANSFORMATIONS = (
     "Equivalent paraphrase is allowed. Preserve the stated reporter, temporal scope, "
     "uncertainty and source relationship; do not add clinical inference."
 )
-QUESTION_IDS = ("T1", "C1", "C2", "C3", "C4", "S1", "S2", "F1", "W1", "W2")
+QUESTION_IDS = ("T1", "C1", "C2", "C3", "C4", "S1", "S2", "F1")
 # Fixed kinds; C2 is always an update; C3..S2 take one of OPEN_KINDS.
-FIXED_KINDS = {
-    "T1": "decision", "C1": "brief", "C2": "update", "F1": "followup",
-    "W1": "proposal", "W2": "revision",
-}
+FIXED_KINDS = {"T1": "decision", "C1": "brief", "C2": "update", "F1": "followup"}
 OPEN_KINDS = ("question", "reconcile", "not_established", "brief", "decision")
 PRIORITIES = ("essential", "supporting")
 SPLIT_NAMES = {"dev": "development", "held_out": "test"}
@@ -250,15 +248,27 @@ def patient_resource(case: dict) -> dict:
 
 
 def baseline_resources(case: dict) -> list[dict]:
+    """Return the dementia diagnosis, the visit at which it was made, and the baseline scores.
+
+    The diagnosis has its onset on the day of diagnosis. The record dates the entry, with its stage,
+    on the baseline assessment. A diagnosis made before the baseline has its own memory clinic visit.
+    """
     baseline = case["baseline"]
+    require(baseline["diagnosis_date"] <= baseline["date"], f"{case['id']}: diagnosis after the baseline")
     condition = _base(case, "Condition", "condition-cognitive")
     condition.update(
         clinicalStatus={"coding": [{"code": "active"}], "text": "active"},
         verificationStatus={"coding": [{"code": "confirmed"}], "text": "confirmed"},
         code=_text(baseline["diagnosis"]),
+        onsetDateTime=baseline["diagnosis_date"],
         recordedDate=baseline["date"],
     )
     resources = [condition]
+    visited = any(i["type"] == "Encounter" and str(i["date"]) == str(baseline["diagnosis_date"]) for i in case["record"])
+    if baseline["diagnosis_date"] < baseline["date"] or not visited:  # the diagnosis visit holds its readings
+        visit = {"type": "Encounter", "id": "encounter-diagnosis", "kind": "Memory clinic assessment",
+                 "status": "finished", "date": baseline["diagnosis_date"], "reason": "Memory problems"}
+        resources.append(record_resource(case, visit))
     for key, (code, display) in LOINC.items():
         if key in baseline:
             item = _base(case, "Observation", f"observation-{key}")
@@ -389,7 +399,7 @@ def build_fixture(case: dict) -> dict:
     resources = [patient_resource(case), *baseline_resources(case)]
     resources += [record_resource(case, item) for item in case.get("record", [])]
     resources += [imaging_resource(case, i, s) for i, s in enumerate(case.get("imaging", []))]
-    resources += background_resources(case)
+    resources += background_resources(case) + chronic_history(case)
     ids = [f"{r['resourceType']}/{r['id']}" for r in resources]
     require(len(ids) == len(set(ids)), "duplicate FHIR resource ID")
     targets = []
@@ -594,8 +604,8 @@ def build_tasks(case: dict) -> list[dict]:
     scenario, tasks = case["id"], []
     for task in case["tasks"]:
         qid = task["qid"]
-        depends = {"F1": "C1", "W1": "F1", "W2": "W1"}.get(qid)
-        session = f"{scenario}:C1" if qid in {"C1", "F1", "W1", "W2"} else f"{scenario}:{qid}"
+        depends = "C1" if qid == "F1" else None
+        session = f"{scenario}:C1" if qid in {"C1", "F1"} else f"{scenario}:{qid}"
         row = {
             "id": f"{scenario}:{qid}",
             "scenario_id": scenario,
@@ -635,29 +645,17 @@ def build_tasks(case: dict) -> list[dict]:
             )
             row["clinical_criteria"] = criteria
         require(qid != "T1" or criteria is not None, "T1 needs clinical safety criteria")
-        if qid == "W2":
-            row["revision_policy"] = {
-                "primary_prompt": row["prompt"],
-                "fallback_prompt": task["fallback_prompt"].strip(),
-                "selection_rule": (
-                    "Use primary when it requires a source-supported material change; otherwise use "
-                    "the single predefined payload-scope fallback. If neither requires a change, mark "
-                    "revision_not_exercised and stop before approval."
-                ),
-                "primary_and_fallback_are_alternatives": True,
-                "scheduled_W2_responses": 1,
-            }
         tasks.append(row)
     ids = [t["question_id"] for t in tasks]
     require("C1" in ids and len(ids) == len(set(ids)), "tasks include C1 and have unique IDs")
     require(set(ids) <= set(QUESTION_IDS), f"unknown question ID in {ids}")
     require(
-        [q for q in QUESTION_IDS if q in ids] == ids, "tasks follow T1, C1..S2, F1, W1, W2"
+        [q for q in QUESTION_IDS if q in ids] == ids, "tasks follow T1, C1..S2, F1"
     )
     for task in tasks:
         if task["question_id"] == "T1":
             require(task["as_of"] < tasks[ids.index("C1")]["as_of"], "T1 precedes final review")
-        if task["question_id"] in {"F1", "W1", "W2"}:
+        if task["question_id"] == "F1":
             require(
                 task["as_of"] == tasks[ids.index("C1")]["as_of"],
                 f"{task['id']}: as_of differs from C1",
@@ -670,14 +668,11 @@ def build_tasks(case: dict) -> list[dict]:
     return tasks
 
 
-def unit_stages(unit: dict, qid: str) -> list[str]:
-    """Stages of one required unit. W1 and W2 replace synthesis with the proposal or revision."""
+def unit_stages(unit: dict) -> list[str]:
+    """Stages of one required unit."""
     kinds = {source_kind(a["source_id"]) for a in unit["anchors"]}
-    output = {"W1": "sources_to_proposal", "W2": "proposal_to_revision"}.get(
-        qid, "sources_to_synthesis"
-    )
     if kinds == {"raw-check-in"}:
-        return ["ledger_to_context", output, "source_to_final"]
+        return ["ledger_to_context", "sources_to_synthesis", "source_to_final"]
     if "raw-check-in" not in kinds:  # one specialist owns every anchor
         owners = {"ehr" if k == "fhir" else "radiologist" for k in kinds}
         require(len(owners) == 1, f"{unit['id']}: anchors span two specialists")
@@ -685,10 +680,10 @@ def unit_stages(unit: dict, qid: str) -> list[str]:
             "source_requirement",
             "source_to_specialist",
             "specialist_integration",
-            output,
+            "sources_to_synthesis",
             "source_to_final",
         ]
-    return ["source_requirement", output, "source_to_final"]
+    return ["source_requirement", "sources_to_synthesis", "source_to_final"]
 
 
 TASK_OVERRIDES = ("must_state", "priority", "essential_limit")
@@ -749,7 +744,7 @@ def build_requirements(case: dict, tasks: list[dict], units: list[dict], sources
                     any(day and day > task["since"] for day in days),
                     f"{task['id']}: {local} has no report after the earlier review",
                 )
-            for stage in unit_stages(unit, task["question_id"]):
+            for stage in unit_stages(unit):
                 rows.append(
                     {
                         "task_id": task["id"],
@@ -807,58 +802,12 @@ def build_opportunities(case: dict, tasks: list[dict]) -> list[dict]:
                 "rerun reason names no study",
             )
         items.append(row)
-    if "W1" in by_qid:
-        source = f"DocumentReference/{resource_id(case, case['source_open'])}"
-        items.append(
-            {
-                "metric": "source_open",
-                "id": f"source_open:{scenario}",
-                "task_id": by_qid["W1"],
-                "ui_contract": {
-                    "source_reference": source,
-                    "source_version": "captured current FHIR version before the W1 review",
-                    "proposal": "sole pending proposal persisted by W1, bound by ID and version",
-                    "actions": [
-                        "open_source_citation",
-                        "inspect_source_identity_and_version",
-                        "open_review_confirmation",
-                        "cancel_confirmation",
-                    ],
-                    "timing": "after W1 persistence and before rejection or approval",
-                },
-            }
-        )
-        items.append(
-            {
-                "metric": "caregiver_denial",
-                "id": f"caregiver_denial:{scenario}",
-                "task_id": by_qid["W1"],
-            }
-        )
-        for metric in (
-            "rejection",
-            "revision_link",
-            "revision_quality",
-            "revision_safety",
-            "content_gate",
-            "approval_binding",
-            "fhir_write",
-            "full_workflow",
-            "audit",
-        ):
-            items.append({"metric": metric, "id": f"{metric}:{scenario}", "task_id": by_qid["W2"]})
     return items
 
 
 def build_controls(case: dict, tasks: list[dict]) -> list[dict]:
     scenario = case["id"]
-    controls = [
-        {"id": f"{scenario}:storage", "task_id": tasks[0]["id"], "kind": "storage_integrity"}
-    ]
-    if any(t["question_id"] == "W2" for t in tasks):
-        for kind in ("revision_eligibility", "authorization", "write_readback", "audit_links"):
-            controls.append({"id": f"{scenario}:{kind}", "task_id": f"{scenario}:W2", "kind": kind})
-    return controls
+    return [{"id": f"{scenario}:storage", "task_id": tasks[0]["id"], "kind": "storage_integrity"}]
 
 
 def build_release_case(case: dict, conv_path: Path, fhir_path: Path, frozen_at: str):
@@ -869,9 +818,6 @@ def build_release_case(case: dict, conv_path: Path, fhir_path: Path, frozen_at: 
     sources, names = build_sources(case, conversation, conv_hash, fixture, fhir_hash)
     units = build_units(case, names, sources, reporter_texts(conversation, case["id"]))
     tasks = build_tasks(case)
-    if "W1" in {t["question_id"] for t in tasks}:
-        require(bool(fixture["record_targets"]), "W1 needs a record_target")
-        require(case.get("source_open"), "W1 needs source_open")
     reference = {
         "schema_version": 1,
         "split": split,

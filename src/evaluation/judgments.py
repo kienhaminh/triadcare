@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import threading
+import time
 from collections import Counter
 from collections.abc import Callable
 from pathlib import Path
@@ -22,7 +23,7 @@ from src.evaluation import judge as J
 from src.evaluation.judge_usage import usage_target
 from src.evaluation.run import dump
 
-MAX_JUDGE_ATTEMPTS = 2
+MAX_JUDGE_ATTEMPTS = 5
 
 # The votes of one question send the same prompt. The first vote asks alone and the
 # others wait for it, so they read the provider's prompt cache.
@@ -117,7 +118,7 @@ class Judgments:
 
     def _ask(self, system, user, parse, schema, key, path, terminal_path, errors) -> dict:
         rejected = False
-        for _ in range(MAX_JUDGE_ATTEMPTS):
+        for attempt in range(MAX_JUDGE_ATTEMPTS):
             token = usage_target.set((self.directory / "usage.jsonl", key))
             try:
                 answer = (
@@ -127,6 +128,8 @@ class Judgments:
                 )
             except J.JudgeError as error:
                 errors.append(str(error))
+                if attempt + 1 < MAX_JUDGE_ATTEMPTS:
+                    time.sleep(min(20, 2**attempt))
                 continue
             finally:
                 usage_target.reset(token)
@@ -141,6 +144,8 @@ class Judgments:
                 if save_error:
                     reason = f"{reason}; {save_error}"
                 errors.append(reason)
+                if attempt + 1 < MAX_JUDGE_ATTEMPTS:
+                    time.sleep(min(10, 2**attempt))
                 continue
             dump(path, {"judge": self.identity, "system": system, "user": user, "answer": answer})
             return {"status": "scored", **parsed}

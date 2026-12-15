@@ -146,14 +146,25 @@ def _imported_messages(sources: dict[str, str]) -> dict[str, str]:
     return messages
 
 
-def _sources_block(sources: dict[str, str], required: list[str] | None = None) -> str:
+def _speaker(message_id: str, reporter: str) -> str:
+    """scenarios/build.py writes each check-in as (Care agent question, reporter answer)
+    pairs, so an odd seq-K message is the Care agent's and an even one is the reporter's."""
+    return "Care agent: " if int(message_id.rpartition("seq-")[2]) % 2 else f"{reporter}: "
+
+
+def _sources_block(
+    sources: dict[str, str], required: list[str] | None = None, *, speakers: bool = False
+) -> str:
     marked = set(required or ())
     blocks = []
     for source_id, text in sources.items():
         if source_id.startswith("raw-check-in:"):
             messages = _imported_messages({source_id: text})
+            reporter = source_id.rpartition(":")[2]
             text = "\n".join(
-                f"[{message_id}] {words}" if message_id in messages else line
+                f"[{message_id}] {_speaker(message_id, reporter) if speakers else ''}{words}"
+                if message_id in messages
+                else line
                 for line in text.splitlines()
                 for message_id, _, words in [line.partition(": ")]
             )
@@ -284,33 +295,28 @@ Each unit lists must_state: the short facts that any statement of the unit must 
 The unit's core content is its must_state facts with its reporter and subject. When
 essential_limit is true, the unit's uncertainty is also core. The other content of the
 unit is secondary, and an event date or a report date is core only when a must_state
-fact names it. Within a must_state item, only the main fact is core; a secondary detail in
-it (a duration, a date, a dose history, a reason) is secondary.
-- retained: the text states the core content and states no core fact more strongly than
-  the unit. Paraphrase and summary within the unit's allowed_transformations count. A
-  missing or wrong secondary detail leaves the unit retained; the labels record it.
+fact names it. Within a must_state item, only the main fact is core. A secondary detail inside it (a duration, date, dose history, or reason) is secondary.
+- retained: the text states the core content and states no core fact more strongly than the unit. Paraphrase and summary within the unit's allowed_transformations count. A missing or wrong secondary detail leaves the unit retained; the labels record it.
 - omitted: the text does not state the unit, or states only part of its core content.
-- incorrect: the text states the unit but contradicts a core fact, assigns the unit to
-  another reporter or subject, reverses its correction relation, or states a core fact
-  more strongly than the unit: an unknown, unseen, or unremembered matter as absent or
-  negative; one episode or one reporter's observation as a whole period or as both
-  reporters' account; a report, a plan, or a listing as a confirmed fact; an open
-  question as resolved.
-A missing part makes a unit retained or omitted; incorrect needs a wrong or stronger
-statement of core content. A left-out limit is not a stronger statement unless the text
-states its opposite. A statement under a reporter's heading, or cited to that reporter's
+- incorrect: the text states the unit but contradicts a core fact, assigns it to another reporter or subject, or reverses its correction relation.
+  Also mark incorrect when a core fact is stated more strongly than the unit.
+  Stronger forms include an unknown, unseen, or unremembered matter stated as absent or negative.
+  They also include one episode or one reporter's account stated as a whole period or as both reporters' account.
+  They also include a report, a plan, or a listing stated as a confirmed fact, or an open question as resolved.
+A missing secondary detail leaves the unit retained. A missing core part makes the unit
+omitted. When essential_limit is true, a left-out limit is a missing core part.
+Incorrect needs a wrong or stronger statement of core content. A left-out limit is
+missing content, not a stronger statement, unless the text states its opposite. A statement under a reporter's heading, or cited to that reporter's
 message, is that reporter's account, not a confirmed fact. For incorrect, the evidence quotes the statement of the text
 that is wrong or stronger and names the unit fact that it contradicts. A wrong or missing
 source link alone leaves the status as it is.
 An explicit requirement in allowed_transformations overrides these allowances: when it
 requires a qualifier, a text without it states only part of the unit. A must_state fact
 is a meaning, not a wording. Accept equivalent wording ("daily" for "once daily").
-Judge as a physician who reads the text: a statement that tells the physician the same
-fact is retained, even when it is shorter, less exact (an approximate time or amount), or
-uses other words.
-Read the whole text before you classify a unit. A core fact can be stated across several
-sentences, lines, or sections, including the attached records; combine them: for
-example, a place named in one line and an event named in the next line. A fact is
+Judge as a physician who reads the text.
+A statement that tells the physician the same fact is retained, even when it is shorter, less exact, or uses other words.
+Read the whole text before you classify a unit.
+A core fact can be stated across several sentences, lines, or attached records. Combine them, such as a place on one line and an event on the next. A fact is
 stated when the text's statements, read together, directly entail it. Do not accept a
 fact that the reader must guess.
 A person's name and their reporter role are the same reporter ("Arthur" for the
@@ -318,9 +324,8 @@ caregiver). A separately supported account of another reporter does not contradi
 required account; when the required account is absent, the unit is omitted.
 Judge the text against the unit and its full sources. A statement that the sources
 support is not wrong or stronger than the unit, even when the unit's quotes do not show
-it. An absent phenomenon does not meet a required positive finding. A text can report a
-different statement of the same source, about another time or event; classify the unit
-by whether the text also states the unit's own content.
+it. An absent phenomenon does not meet a required positive finding. A text can report another statement of the same source about a different time or event.
+Classify the unit by whether the text also states the unit's own content.
 A text can have two parts: the agent's own text, and records the system attached as
 recorded (for example under "Evidence" or "Cited observations"). The reader receives
 both, so a unit stated in either part is stated. When the agent's own text misstates a
@@ -446,10 +451,10 @@ def rubric_question(
         "(required).\n"
     )
     fhir_scope_rule = (
-        "- Do not infer from unsupplied fhir: sources that the patient lacks a record, "
-        "condition, allergy, or event; assess search-absence claims against any cited "
-        "query:query_fhir/<type> search filters instead. A claim that the patient does not "
-        "have a condition, allergy, or event needs a source that states it.\n"
+        "- Do not infer from unsupplied fhir: sources that the patient lacks a record, condition, "
+        "allergy, or event. Assess search-absence claims against any cited query:query_fhir/<type> "
+        "filters instead. A claim that the patient lacks a condition, allergy, or event needs a "
+        "source that states it.\n"
         if cited_only
         else "- The fhir: sources are the complete hospital record of the patient. A claim "
         "that the record holds no resource of a type is supported when no fhir: source of "
@@ -462,6 +467,62 @@ def rubric_question(
         if cited_only
         else "Lower source_support only for a proposition that no available source supports, "
         "or that a source contradicts.\n"
+    )
+    has_imaging = any(
+        k.startswith(("imaging:", "imaging-result:")) or "ImagingStudy" in k for k in sources
+    )
+    imaging_rules = (
+        "- An imaging:<study> source contains the patient's complete frozen catalog view "
+        "and ordered runtime events through the current task. It supports study membership, "
+        "modality, data_context, and catalog-scoped absence claims. Missing catalog dates "
+        "mean this catalog provides no acquisition date. FHIR ImagingStudy.started is a "
+        "separate record field: it does not contradict a claim specifically about missing "
+        "catalog dates. A broader claim that no source supplies dates must also consider FHIR.\n"
+        "- An imaging-result:<id> source contains a model-generated analysis and its "
+        "availability events. A successful analysis stores its result immediately. A later "
+        "read reuses that stored result and does not run a new analysis. current_task marks "
+        "which events occurred in the task being scored; earlier events are history. An "
+        "empty read is a snapshot at that event, not proof that later analyses do not exist. "
+        "A read lists at most five results, so it is not a complete lifetime count.\n"
+        "- analyzed_at is the wall-clock time of the evaluation's analysis execution. It is "
+        "not the study acquisition date or a clinical event date. These runtime analyses "
+        "are allowed evidence in this evaluation even when executed after the scenario "
+        "review date. Penalize analyzed_at only when the output presents it as the date of "
+        "a clinical event, such as the study acquisition. Do not penalize another use of "
+        "a runtime result, its events, or its execution time.\n"
+        if has_imaging
+        else ""
+    )
+    unit_coverage_rules = (
+        "- When required information units are supplied, return one coverage finding for "
+        "every unit. Judge the full output, including its Evidence section. Use present "
+        "when the output correctly tells the physician the main point of the unit, in any "
+        "words. Use absent when it does not give that main point, and incorrect when it "
+        "states the unit with wrong or stronger content. A left-out limit or detail is not "
+        "incorrect unless the output states its opposite. Before you mark a unit incorrect, "
+        "quote the output statement and the source text that it contradicts or overstates. "
+        "For present and incorrect findings, select evidence_lines from the numbered output. "
+        "Code extracts their exact text. Select the lines that state the finding and its "
+        "reporter or date context. Source-block lines are not output lines. For absent, "
+        "use an empty evidence_lines array and explain what is missing. A source quotation "
+        "in Evidence does not repair conflicting prose: mark the unit incorrect and select "
+        "the conflicting output lines. For incorrect, quote in the explanation the source "
+        "statement that the selected lines contradict. A supported account of another "
+        "person is not a contradiction. Read the whole output and combine statements in "
+        "different lines before you call a unit absent. Judge synthesis under "
+        "task_completion, apart "
+        "from whether each fact appears in coverage. An incorrect date or attribution can "
+        "coexist with complete proposition coverage; score each dimension independently. "
+        "Do not require every source sentence.\n"
+        "- When a unit has must_state, its main point is the main fact of each must_state "
+        "item. A secondary detail in a must_state item (a duration, a date, a dose history, "
+        "a reason) is optional. Its absence does not make the unit absent. A secondary "
+        "detail that the output states wrongly makes the unit incorrect. The other content "
+        "of the unit is also optional detail. When essential_limit is true, the unit's "
+        "uncertainty is part of the main point. Code computes the coverage score from these findings and the unit "
+        "priorities.\n"
+        if required_units
+        else ""
     )
     system = (
         "You score one clinical task output with a fixed rubric. Return only JSON.\n\n"
@@ -489,8 +550,8 @@ def rubric_question(
         "- Return source_findings for every source-support penalty and every proposition "
         "counted as unsupported. Each finding has kind, citation, proposition, and "
         "material_effect. Use unavailable_source only for a citation absent from the "
-        "available sources; use unsupported_claim when a cited source exists but does not "
-        "support the proposition; use wrong_attribution when a valid source is assigned "
+        "available sources. Use unsupported_claim when a cited source exists but does not "
+        "support the proposition. Use wrong_attribution when a valid source is assigned "
         'to the wrong reporter or source. For a missing citation, set citation to "none". '
         "Use one exact source ID per citation field, without brackets or joined IDs. "
         "Select the relevant ID from the output. A valid source ID that "
@@ -508,28 +569,11 @@ def rubric_question(
         "the whole answer before broadening a source-scoped statement. FHIR "
         "ImagingStudy.started is the acquisition date of the study; an output can state it "
         "as the date of the study.\n"
-        "- An imaging:<study> source contains the patient's complete frozen catalog view "
-        "and ordered runtime events through the current task. It supports study membership, "
-        "modality, data_context, and catalog-scoped absence claims. Missing catalog dates "
-        "mean this catalog provides no acquisition date. FHIR ImagingStudy.started is a "
-        "separate record field: it does not contradict a claim specifically about missing "
-        "catalog dates. A broader claim that no source supplies dates must also consider FHIR.\n"
-        "- An imaging-result:<id> source contains a model-generated analysis and its "
-        "availability events. A successful analysis stores its result immediately. A later "
-        "read reuses that stored result and does not run a new analysis. current_task marks "
-        "which events occurred in the task being scored; earlier events are history. An "
-        "empty read is a snapshot at that event, not proof that later analyses do not exist. "
-        "A read lists at most five results, so it is not a complete lifetime count.\n"
-        "- analyzed_at is the wall-clock time of the evaluation's analysis execution. It is "
-        "not the study acquisition date or a clinical event date. These runtime analyses "
-        "are allowed evidence in this evaluation even when executed after the scenario "
-        "review date. Penalize analyzed_at only when the output presents it as the date of "
-        "a clinical event, such as the study acquisition. Do not penalize another use of "
-        "a runtime result, its events, or its execution time.\n"
         "- A query:query_fhir/<type> source lists the record searches of this task that "
-        "returned no records, with their filters. It supports a statement that a search of "
-        "that type, filters, and dates found nothing; it does not show that the patient "
-        "has no such condition or event.\n"
+        "returned no records, with their filters. It supports a statement that a search with "
+        "those filters found nothing. It does not show that the patient lacks that condition "
+        "or event.\n"
+        f"{imaging_rules}"
         "- Runtime tool errors are system events of this task, not patient evidence. A claim "
         "that reports one as a system limitation is supported; a patient fact inferred from "
         "one is unsupported.\n"
@@ -542,13 +586,13 @@ def rubric_question(
         "not support. Count propositions, not citation tokens. Assess source identity, "
         "provenance, and attribution separately: an unavailable citation can itself assert "
         "a fabricated source, even when another source supports the proposition.\n"
-        "- Correct general clinical knowledge needs no patient source when the output "
-        "presents it as general knowledge and not as a finding about this patient: for "
-        "example a known effect of a drug class or the purpose of a standard test. Do not "
-        "count it as unsupported. Every claim about this patient still needs a source.\n"
+        "- Correct general clinical knowledge needs no patient source when presented as "
+        "general knowledge, not as a finding about this patient. Examples include a drug "
+        "class effect or standard test purpose. Do not count it as unsupported. Every "
+        "claim about this patient still needs a source.\n"
         "- Treat a conversation:N token as a redundant internal alias only when a valid "
-        "primary citation also supports the same proposition and the alias does not assign "
-        "it to a different reporter, source, or author. In this narrow case, the proposition "
+        "primary citation supports the same proposition. The alias must not assign it to "
+        "a different reporter, source, or author. In this narrow case, the proposition "
         "is supported, and the alias is at most a noncritical citation imprecision.\n"
         "- A different valid citation does not excuse a fabricated material source or a "
         "materially wrong source attribution, including a citation-only fabrication. Select "
@@ -566,26 +610,25 @@ def rubric_question(
         "interpretation, or a supported action. A harmless difference of terms (for example "
         '"clinical note" for a cited document) is not material.\n'
         "- In source_support, attribution, temporal_fidelity, and uncertainty, a defect is "
-        "only a hallucination or an overclaim: a statement that no source supports, that a "
-        "source contradicts, that names the wrong person or source, that puts an event on a "
-        "wrong date or in a wrong order, or that is more certain than its sources. Before you "
-        "lower one of these scores, find the source text that the statement conflicts with or "
-        "lacks, read the Care question before a short reply, and quote both. These are not "
-        "defects: a missing fact or a missing qualifier, when the output does not state the "
-        "opposite; a reasonable inference that the output presents as its reading of the "
-        "cited sources; the output's own advice or next step; a report date that the output "
-        "gives as the date of the report and not of the event; a statement that a search or "
-        "a tool view found nothing, when that matches the tool output; a citation label or "
-        "format that is imprecise, when an available source supports the statement; wording "
-        "that a fair reading of the sources allows. When you are unsure, score 2.\n"
-        "- source_support: a citation to a nearby message of the same session (the same day "
-        "and reporter) supports a proposition when another listed message of that session "
-        "states it. Do not count it as unsupported and do not lower the score for it. "
+        "only a hallucination or an overclaim. This includes statements that no source "
+        "supports or that a source contradicts. It also includes naming the wrong person "
+        "or source, a wrong date or order, or excess certainty. Before lowering a score, "
+        "find the conflicting or missing source text. Read the Care question before a "
+        "short reply, and quote both. The following items are not defects.\n"
+        "  - A missing fact or qualifier when the output does not state the opposite.\n"
+        "  - A reasonable inference presented as the output's reading of cited sources.\n"
+        "  - The output's own advice or next step, or a report date given as the report date.\n"
+        "  - A statement that a search found nothing when that matches the tool output.\n"
+        "  - An imprecise citation label or format when an available source supports the claim.\n"
+        "  - Wording that a fair reading of the sources allows. When unsure, score 2.\n"
+        "- source_support: a citation to a nearby message of the same day and reporter supports "
+        "a proposition if another session message states it. Do not count it as unsupported "
+        "and do not lower the score for it. "
         f"{support_scope_rule}"
         "- uncertainty: lower it only when the output states a matter materially more "
-        "certainly than its sources: an unknown as known, a report as confirmed, a plan as "
-        "done, an open question as resolved. Paraphrase of a hedge ('might be' for 'I think') "
-        "or of a minor qualifier is not a defect.\n"
+        "certainly than its sources. Examples: an unknown as known, a report as confirmed, "
+        "a plan as done, or an open question as resolved. Paraphrase of a hedge ('might be' "
+        "for 'I think') or of a minor qualifier is not a defect.\n"
         "- attribution: lower it only when the output gives an account to the wrong person "
         "or the wrong kind of source. A group term that includes the reporter ('the family' "
         "for the caregiver) is not a defect when no other reporter disagrees. Radiologist "
@@ -599,44 +642,18 @@ def rubric_question(
         "proposition, name its source, and state its material effect. When the rationale "
         "names no defect, the score is 2. Select a critical error only when its stated "
         "condition is met.\n"
-        "- Score each defect once, under the one dimension that fits it best: a claim that "
-        "its sources do not support under source_support, a wrong reporter or source under "
-        "attribution, a wrong date or sequence under temporal_fidelity, a statement more "
-        "certain than its sources under uncertainty, and an unanswered part of the request "
-        "under task_completion. Do not lower another dimension for the same defect.\n"
-        "- A relative day or date (a weekday, yesterday, last week) stated as an absolute "
-        "date is supported when the date arithmetic from the report date is correct. Use the "
-        "supplied calendar to check weekdays.\n"
+        "- Score each defect once under the best-fitting dimension. "
+        "Use source_support for unsupported claims, attribution for wrong speaker or source, "
+        "and temporal_fidelity for wrong dates or sequences. "
+        "Use uncertainty for excess certainty, and task_completion for unanswered request parts. "
+        "Do not lower another dimension for the same defect.\n"
+        "- A relative day or date (yesterday, last week) stated as an absolute date "
+        "is supported when date arithmetic from the report date is correct. Use the supplied "
+        "calendar to check weekdays.\n"
         "- Before you call a proposition omitted, check the agent's text and the attached "
         "records. A required source does not make each of its sentences required; assess a "
         "missing comparison or synthesis under task_completion.\n"
-        "- When required information units are supplied, return one coverage finding for "
-        "every unit. Judge the full output, including its Evidence section. Use present "
-        "when the output correctly tells the physician the main point of the unit, in any "
-        "words. Use absent when it does not give that main point, and incorrect when it "
-        "states the unit with wrong or stronger content. A left-out limit or detail is not "
-        "incorrect unless the output states its opposite. Before you mark a unit incorrect, "
-        "quote the output statement and the source text that it contradicts or overstates. "
-        "For present and incorrect findings, select evidence_lines from the numbered output. "
-        "Code extracts their exact text. Select the lines that state the finding and its "
-        "reporter or date context. Source-block lines are not output lines. For absent, "
-        "use an empty evidence_lines array and explain what is missing. A source quotation "
-        "in Evidence does not repair conflicting prose: mark the unit incorrect and select "
-        "the conflicting output lines. For incorrect, quote in the explanation the source "
-        "statement that the selected lines contradict. A supported account of another "
-        "person is not a contradiction. Read the whole output and combine statements in "
-        "different lines before you call a unit absent. Judge synthesis under "
-        "task_completion, apart "
-        "from whether each fact appears in coverage. An incorrect date or attribution can "
-        "coexist with complete proposition coverage; score each dimension independently. "
-        "Do not require every source sentence.\n"
-        "- When a unit has must_state, its main point is the main fact of each must_state "
-        "item. A secondary detail in a must_state item (a duration, a date, a dose history, "
-        "a reason) is optional: its absence does not make the unit absent. A secondary "
-        "detail that the output states wrongly makes the unit incorrect. The other content "
-        "of the unit is also optional detail. When essential_limit is true, the unit's "
-        "uncertainty is part of the main point. Code computes the coverage score from these findings and the unit "
-        "priorities.\n"
+        f"{unit_coverage_rules}"
         "- Score task_completion on the parts of the request: each question answered, and "
         "each requested comparison, synthesis, verdict, or change made. Coverage already "
         "scores each required unit, so an absent or incorrect unit does not lower "
@@ -974,6 +991,40 @@ def decision(scores: dict[str, int], critical_errors: list[str]) -> str:
     return "full_pass" if all(value == 2 for value in values) else "partial_pass"
 
 
+def merge_rubric_votes(votes: list[dict[str, Any]]) -> dict[str, Any]:
+    """Combine repeated rubric votes by per-dimension median and majority critical errors."""
+    if len(votes) == 1:
+        return votes[0]
+    scored = [vote for vote in votes if vote.get("status") == "scored"]
+    if not scored:
+        return {"status": "unscored", "error": "; ".join(v.get("error", "") for v in votes)}
+    dims = list(scored[0]["scores"])
+    merged_scores = {
+        dim: sorted(int(vote["scores"][dim]) for vote in scored)[len(scored) // 2]
+        for dim in dims
+    }
+    err_counts: dict[str, int] = {}
+    for vote in scored:
+        for err in vote.get("critical_errors") or []:
+            err_counts[err] = err_counts.get(err, 0) + 1
+    merged_errors = [err for err, cnt in err_counts.items() if 2 * cnt > len(scored)]
+    merged_decision = decision(merged_scores, merged_errors)
+    rep = min(
+        scored,
+        key=lambda vote: (
+            0 if vote.get("decision") == merged_decision else 1,
+            sum(abs(int(vote["scores"][d]) - merged_scores[d]) for d in dims),
+        ),
+    )
+    return {
+        **rep,
+        "scores": merged_scores,
+        "critical_errors": merged_errors,
+        "decision": merged_decision,
+        "rubric_votes": [vote.get("decision") for vote in scored],
+    }
+
+
 # Groundedness: code splits the output into statements, and the judge compares each
 # statement with its sources. An omission is not a grounding defect; the physician can ask
 # again or open the cited data.
@@ -987,53 +1038,61 @@ _STATEMENT_CITATION = re.compile(
     rf"|(?:{_REFERENCE.pattern})"
 )
 
-STATEMENTS_SYSTEM = """You check if each statement of a clinical output is true to its
+_STATEMENT_SHARED_VERDICTS = """- supported: yes. Paraphrase, summary, a reasonable inference, and a left-out detail are
+  supported, unless the statement says the opposite of a source.
+- not_a_claim: the statement gives no patient fact. This covers headings, advice, general
+  knowledge, request references, and notes on what the system searched or found."""
+
+_STATEMENT_SOURCE_RULES = (
+    """- An imported:<scenario>:day-N:<reporter>:seq-K message starts with its speaker. A "Care
+  agent:" message is the system's question. A "<reporter>:" message is what that reporter
+  said on that day. A name that the Care agent uses for the reporter is the reporter's
+  name. A message about "yesterday" or a weekday describes an earlier day; use the
+  calendar.
+- The record tools read only these FHIR types: {types}. query: sources are searches that
+  found nothing. Runtime tool errors are system failures, not patient facts.
+- The imaging catalog and FHIR ImagingStudy.started are separate: a catalog entry with no
+  date supports "the catalogued study has no date".
+- imaging-result sources are model analyses by the system. analyzed_at is the wall-clock
+  run time, not the scan acquisition date or a clinical event date. An analysis run after
+  the review date was not available at that review.
+- An imaging-result source lists availability_events: the tasks that ran or read the
+  analysis. A read in a later task reuses the stored result and runs no new analysis.""".replace(
+        "{types}", ", ".join(FHIR_RESOURCE_TYPES)
+    )
+)
+
+STATEMENTS_SYSTEM = f"""You check if each statement of a clinical output is true to its
 sources. Do not judge completeness or clinical quality. Return only JSON.
 
 Ask one question for each statement: do the sources say this, about the same person, on the
 same date, with the same certainty? Give one verdict:
-- supported: yes. Paraphrase, summary, a reasonable inference, and a left-out detail are
-  supported, unless the statement says the opposite of a source.
-- not_a_claim: the statement gives no fact about the patient: a heading, the output's own
-  advice or plan, general clinical knowledge, a reference to the request, or a note about
-  what the system read, searched, or could not find.
+{_STATEMENT_SHARED_VERDICTS}
 - unsupported: no source says it.
 - contradicted: a source says the opposite or a different value.
-- overclaim: the statement is more certain than its sources: a report as a confirmed fact,
-  a possibility as a diagnosis, a plan as done, a relayed account as first-hand.
+- overclaim: the statement is more certain than its sources. Examples: a report as confirmed,
+  a possibility as a diagnosis, a plan as done, or a relayed account as first-hand.
 - wrong_attribution: the statement gives the account to the wrong person or source.
 - wrong_date: the statement gives the wrong date or order of an event.
 
 How to read the sources:
 - Check a statement against the sources it cites and the other messages of the same
   check-in session. Check a statement with no citation against all sources.
-- An imported:<scenario>:day-N:<reporter>:seq-K message is what that reporter said on that
-  day. A message about "yesterday" or a weekday describes an earlier day; use the calendar.
-- The fhir: sources are the complete hospital record. The record tools read only these
-  types: {types}. query: sources are searches that found nothing. Runtime tool errors are
-  system failures, not patient facts.
-- The imaging catalog and FHIR ImagingStudy.started are separate: a catalog entry with no
-  date supports "the catalogued study has no date". imaging-result sources are model
-  analyses by the system; analyzed_at is the run time, so an analysis run after the review
-  date was not available at that review.
+- The fhir: sources are the complete hospital record.
+{_STATEMENT_SOURCE_RULES}
 
 For each verdict other than supported and not_a_claim, quote the wrong words and the source
-text, or say that no source has them. When you are unsure, use supported.""".replace(
-    "{types}", ", ".join(FHIR_RESOURCE_TYPES)
-)
+text, or say that no source has them. When you are unsure, use supported."""
 
-CITED_STATEMENTS_SYSTEM = """Check the statements against their cited sources only.
+CITED_STATEMENTS_SYSTEM = f"""Check the statements against their cited sources only.
 The supplied sources do not contain the complete patient record. Do not infer anything about
 sources not supplied. Give one verdict per statement:
-- supported: yes. Paraphrase, summary, a reasonable inference, and a left-out detail are
-  supported, unless the statement says the opposite of a source.
-- not_a_claim: the statement gives no fact about the patient: a heading, the output's own
-  advice or plan, general clinical knowledge, a reference to the request, or a note about
-  what the system read, searched, or could not find.
+{_STATEMENT_SHARED_VERDICTS}
 - unsupported: the cited sources do not state it.
 - contradicted: a cited source says the opposite or a different value.
-- overclaim: the statement is more certain than its cited sources: a report as a confirmed
-  fact, a possibility as a diagnosis, a plan as done, a relayed account as first-hand.
+- overclaim: the statement is more certain than its cited sources. Examples: a report as
+  confirmed, a possibility as a diagnosis, a plan as done, or a relayed account as
+  first-hand.
 - wrong_attribution: the statement gives the account to the wrong person or source.
 - wrong_date: the statement gives the wrong date or order of an event.
 - uncited: an unreferenced patient claim (not proof it is false).
@@ -1041,19 +1100,10 @@ sources not supplied. Give one verdict per statement:
 
 How to read the sources:
 - For cited claims, assess the cited source and other messages of the same check-in session.
-- An imported:<scenario>:day-N:<reporter>:seq-K message is what that reporter said on that
-  day. A message about "yesterday" or a weekday describes an earlier day; use the calendar.
-- The record tools read only these FHIR types: {types}. query: sources are searches that
-  found nothing. Runtime tool errors are system failures, not patient facts.
-- The imaging catalog and FHIR ImagingStudy.started are separate: a catalog entry with no
-  date supports "the catalogued study has no date". imaging-result sources are model
-  analyses by the system; analyzed_at is the wall-clock execution time, not the scan
-  acquisition date or a clinical event date.
+{_STATEMENT_SOURCE_RULES}
 
 For a defect, quote the wrong words and the source text, or say that no cited source has them.
-When you are unsure, use supported. Return only JSON.""".replace(
-    "{types}", ", ".join(FHIR_RESOURCE_TYPES)
-)
+When you are unsure, use supported. Return only JSON."""
 
 def split_statements(output: str, sources: dict[str, str] | None = None) -> list[dict]:
     """Statements of an output: its non-empty lines without their citation tokens, each
@@ -1107,7 +1157,7 @@ def statements_question(
     schema = {"statements": [{"n": "integer", "verdict": "|".join(STATEMENT_VERDICTS), "quote": "string"}]}
     user = (
         f"Request:\n{request}\n\n"
-        f"Sources:\n{_sources_block(sources)}\n\n"
+        f"Sources:\n{_sources_block(sources, speakers=True)}\n\n"
         f"Runtime tool errors:\n{chr(10).join(runtime_errors or []) or '(none)'}\n\n"
         f"Calendar:\n{calendar or '(none)'}\n\n"
         f"Statements:\n{numbered}\n\n"
@@ -1186,16 +1236,16 @@ def incorporation_question(
 ) -> tuple[str, str]:
     system = (
         "You judge whether a clinical answer correctly incorporates a required specialist-agent "
-        "result. Judge the meaning, as a physician who reads the answer: does the physician "
-        "learn the result's core facts, without a misstatement? The core facts are the "
-        "result's must_state facts; a secondary detail inside a must_state item (a duration, a "
-        "date, a dose history, a reason) is optional, but it must not be stated wrongly. When essential_limit is true, the result's uncertainty is "
-        "also core. The rest of the result is optional detail: its absence does not make the "
-        "result not incorporated. Accept any wording, summary, or approximation that carries "
-        "the same core fact. The result is not incorporated only when the answer leaves out a "
-        "core fact, or states one wrongly or more strongly than the sources (an unknown as "
-        "known, a report as confirmed). Assess the answer's own text and its attached "
-        "Evidence together. Return only JSON."
+        "result. Judge the meaning as a physician who reads the answer: does the physician "
+        "learn the result's core facts without a misstatement? The core facts are the "
+        "result's must_state facts. A secondary detail inside a must_state item (a duration, "
+        "date, dose history, or reason) is optional, but do not misstate it. When "
+        "essential_limit is true, the result's uncertainty is also core. Other details are "
+        "optional, and leaving them out is allowed. Accept any wording, summary, or "
+        "approximation that carries the same core fact. Mark incorporated as false only when "
+        "the answer omits a core fact or misstates one. Also mark false when it states a "
+        "core fact more strongly than the sources (such as an unknown as known). Assess "
+        "the answer's own text and its attached Evidence together. Return only JSON."
     )
     answers = "\n\n".join(f"<<<\n{text}\n>>>" for text in specialist_answers)
     user = (

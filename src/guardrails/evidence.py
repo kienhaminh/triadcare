@@ -541,6 +541,23 @@ class EvidenceLedger:
         text = "\n".join(check_ins + orphan_checkin_lines + standalone_lines)
         return text if len(text) <= total_limit else text[:total_limit] + "\n[more sources cut]"
 
+    def check_in_recorded_date(self, source_id: str) -> str | None:
+        """Return YYYY-MM-DD recorded_at date for a verified check-in message, or None."""
+        item = self._items.get(source_id)
+        if item is None or item.kind != "checkin_message":
+            return None
+        session_id = item.payload.get("_session") or item.payload.get("session_id")
+        session = (
+            (self._sessions.get(session_id) if isinstance(session_id, str) else None)
+            or item.session_meta
+            or {}
+        )
+        raw = session.get("recorded_at") or item.payload.get("recorded_at")
+        if not isinstance(raw, str):
+            return None
+        day = raw.strip()[:10]
+        return day if re.fullmatch(r"\d{4}-\d{2}-\d{2}", day) else None
+
     def _format_unquoted_item(
         self, source_id: str, item: EvidenceItem, *, preview_chars: int
     ) -> str | None:
@@ -725,6 +742,7 @@ class ConsultationHandback:
         governed: bool = True,
         include_unquoted_index: bool = True,
         include_handback_attachments: bool = True,
+        include_source_records: bool = True,
     ) -> ConsultationHandback:
         """Build a handback with verbatim cited_sources and verified source IDs."""
         if not governed:
@@ -768,7 +786,11 @@ class ConsultationHandback:
             final_answer = answer
             summary = None
 
-        rendered = ledger.render_cited_sources(final_answer, active_codec)
+        rendered = (
+            ledger.render_cited_sources(final_answer, active_codec)
+            if include_source_records
+            else ""
+        )
         cited_in_answer = frozenset(
             ref for ref in active_codec.extract(final_answer) if ref in ledger.known_ids
         )

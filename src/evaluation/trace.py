@@ -22,6 +22,12 @@ CARE_TOOL = "consult_care"
 ANALYSIS_TOOLS = {"analyze_imaging_study", "analyze_mri", "analyze_pet", "analyze_dti"}
 STORED_IMAGING_TOOL = "read_stored_imaging_results"
 STORED_IMAGING_TOOLS = {"read_imaging_results", "read_stored_imaging_results"}
+# A full check-in message ID, or a short ID of a message in the same session: `seq-4`,
+# `:seq-4`, or `...:seq-4`.
+_MESSAGE_OR_SHORT_ID = re.compile(
+    r"(?P<full>imported:[\w.-]+:day-\d+:(?:patient|caregiver):seq-\d+)"
+    r"|(?P<short>(?<![\w:.\-…])(?:\.\.\.|…)?:?seq-\d+\b)"
+)
 
 HISTORY_TOOLS: frozenset[str] = frozenset({"search_history", "list_history", "read_history"})
 EVIDENCE_READ_TOOLS: frozenset[str] = frozenset(
@@ -133,8 +139,32 @@ def retrieved_ids(
     return set(ledger.known_ids)
 
 
+def expand_short_citations(text: str) -> str:
+    """Write each short check-in ID in full, so that the citation code can read it.
+
+    Some answers cite the later messages of one check-in session as `seq-4`, `:seq-4`, or
+    `...:seq-4`. A short ID gets the session of the last full ID before it on its line. A short
+    ID with no full ID before it on its line stays as it is. The runtime parser is not changed.
+    """
+    lines = []
+    for line in CitationCodec.normalize_text(text).splitlines(keepends=True):
+        session = ""
+
+        def expand(match: re.Match) -> str:
+            nonlocal session
+            if match.group("full"):
+                session = match.group("full").rpartition(":")[0]
+                return match.group()
+            if not session:
+                return match.group()
+            return f"{session}:{re.search(r'seq-\d+', match.group()).group()}"
+
+        lines.append(_MESSAGE_OR_SHORT_ID.sub(expand, line))
+    return "".join(lines)
+
+
 def _check_text_citations(text: str, known: set[str]) -> dict[str, Any]:
-    cited = CitationCodec.extract(text)
+    cited = CitationCodec.extract(expand_short_citations(text))
     unresolved = [
         citation
         for citation in cited

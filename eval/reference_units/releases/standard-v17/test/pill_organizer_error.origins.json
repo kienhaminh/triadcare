@@ -1,0 +1,2735 @@
+{
+  "sources": {
+    "raw-check-in:pill_organizer_error:day-1:patient": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-1:patient"
+    },
+    "raw-check-in:pill_organizer_error:day-1:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-1:caregiver"
+    },
+    "raw-check-in:pill_organizer_error:day-2:patient": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-2:patient"
+    },
+    "raw-check-in:pill_organizer_error:day-2:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-2:caregiver"
+    },
+    "raw-check-in:pill_organizer_error:day-3:patient": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-3:patient"
+    },
+    "raw-check-in:pill_organizer_error:day-3:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-3:caregiver"
+    },
+    "raw-check-in:pill_organizer_error:day-4:patient": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-4:patient"
+    },
+    "raw-check-in:pill_organizer_error:day-4:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-4:caregiver"
+    },
+    "raw-check-in:pill_organizer_error:day-5:patient": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-5:patient"
+    },
+    "raw-check-in:pill_organizer_error:day-5:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-5:caregiver"
+    },
+    "raw-check-in:pill_organizer_error:day-6:patient": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-6:patient"
+    },
+    "raw-check-in:pill_organizer_error:day-6:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-6:caregiver"
+    },
+    "raw-check-in:pill_organizer_error:day-7:patient": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-7:patient"
+    },
+    "raw-check-in:pill_organizer_error:day-7:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-7:caregiver"
+    },
+    "raw-check-in:pill_organizer_error:day-8:patient": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-8:patient"
+    },
+    "raw-check-in:pill_organizer_error:day-8:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-8:caregiver"
+    },
+    "raw-check-in:pill_organizer_error:day-9:patient": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-9:patient"
+    },
+    "raw-check-in:pill_organizer_error:day-9:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-9:caregiver"
+    },
+    "raw-check-in:pill_organizer_error:day-10:patient": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-10:patient"
+    },
+    "raw-check-in:pill_organizer_error:day-10:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/pill_organizer_error.json",
+      "sha256": "aad5baf15f6ddbc89c2ded4eb36dfbd749780863c32c85b22d93684e679c4ce5",
+      "pointer": "raw-check-in:pill_organizer_error:day-10:caregiver"
+    },
+    "fhir:Patient/P-206": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Patient/P-206"
+    },
+    "fhir:Condition/p206-condition-cognitive": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-condition-cognitive"
+    },
+    "fhir:Observation/p206-observation-mmse": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-observation-mmse"
+    },
+    "fhir:Observation/p206-observation-moca": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-observation-moca"
+    },
+    "fhir:Observation/p206-observation-cdr-global": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-observation-cdr-global"
+    },
+    "fhir:Observation/p206-observation-cdr-sb": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-observation-cdr-sb"
+    },
+    "fhir:Observation/p206-observation-faq": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-observation-faq"
+    },
+    "fhir:Condition/p206-condition-hypertension": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-condition-hypertension"
+    },
+    "fhir:MedicationRequest/p206-med-donepezil": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-med-donepezil"
+    },
+    "fhir:MedicationRequest/p206-med-memantine-10": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-med-memantine-10"
+    },
+    "fhir:MedicationRequest/p206-med-memantine-20": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-med-memantine-20"
+    },
+    "fhir:MedicationRequest/p206-med-amlodipine": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-med-amlodipine"
+    },
+    "fhir:Observation/p206-observation-egfr": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-observation-egfr"
+    },
+    "fhir:Observation/p206-observation-bp": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-observation-bp"
+    },
+    "fhir:Observation/p206-observation-pulse": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-observation-pulse"
+    },
+    "fhir:Encounter/p206-encounter-memory-review": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-encounter-memory-review"
+    },
+    "fhir:DocumentReference/p206-note-memory-review": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "DocumentReference/p206-note-memory-review"
+    },
+    "fhir:DocumentReference/p206-document-medication-support-note": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "DocumentReference/p206-document-medication-support-note"
+    },
+    "fhir:Encounter/p206-encounter-medication-review": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-encounter-medication-review"
+    },
+    "fhir:ImagingStudy/p206-imaging-01": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "ImagingStudy/p206-imaging-01"
+    },
+    "fhir:Encounter/p206-bg-0001": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0001"
+    },
+    "fhir:Encounter/p206-bg-0002": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0002"
+    },
+    "fhir:Encounter/p206-bg-0003": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0003"
+    },
+    "fhir:Encounter/p206-bg-0004": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0004"
+    },
+    "fhir:Encounter/p206-bg-0005": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0005"
+    },
+    "fhir:Encounter/p206-bg-0006": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0006"
+    },
+    "fhir:Encounter/p206-bg-0007": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0007"
+    },
+    "fhir:Encounter/p206-bg-0008": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0008"
+    },
+    "fhir:Encounter/p206-bg-0009": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0009"
+    },
+    "fhir:Encounter/p206-bg-0010": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0010"
+    },
+    "fhir:MedicationRequest/p206-bg-0011": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0011"
+    },
+    "fhir:Encounter/p206-bg-0012": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0012"
+    },
+    "fhir:Observation/p206-bg-0013": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0013"
+    },
+    "fhir:Observation/p206-bg-0014": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0014"
+    },
+    "fhir:Observation/p206-bg-0015": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0015"
+    },
+    "fhir:Procedure/p206-bg-0016": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0016"
+    },
+    "fhir:MedicationRequest/p206-bg-0017": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0017"
+    },
+    "fhir:Procedure/p206-bg-0018": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0018"
+    },
+    "fhir:Encounter/p206-bg-0019": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0019"
+    },
+    "fhir:Procedure/p206-bg-0020": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0020"
+    },
+    "fhir:Procedure/p206-bg-0021": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0021"
+    },
+    "fhir:Procedure/p206-bg-0022": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0022"
+    },
+    "fhir:Procedure/p206-bg-0023": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0023"
+    },
+    "fhir:Procedure/p206-bg-0024": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0024"
+    },
+    "fhir:Procedure/p206-bg-0025": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0025"
+    },
+    "fhir:Condition/p206-bg-0026": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0026"
+    },
+    "fhir:Procedure/p206-bg-0027": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0027"
+    },
+    "fhir:Encounter/p206-bg-0028": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0028"
+    },
+    "fhir:Observation/p206-bg-0029": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0029"
+    },
+    "fhir:Observation/p206-bg-0030": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0030"
+    },
+    "fhir:Observation/p206-bg-0031": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0031"
+    },
+    "fhir:Observation/p206-bg-0032": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0032"
+    },
+    "fhir:Observation/p206-bg-0033": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0033"
+    },
+    "fhir:Observation/p206-bg-0034": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0034"
+    },
+    "fhir:Observation/p206-bg-0035": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0035"
+    },
+    "fhir:Procedure/p206-bg-0036": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0036"
+    },
+    "fhir:Procedure/p206-bg-0037": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0037"
+    },
+    "fhir:MedicationRequest/p206-bg-0038": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0038"
+    },
+    "fhir:Condition/p206-bg-0039": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0039"
+    },
+    "fhir:Procedure/p206-bg-0040": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0040"
+    },
+    "fhir:Encounter/p206-bg-0041": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0041"
+    },
+    "fhir:Procedure/p206-bg-0042": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0042"
+    },
+    "fhir:Procedure/p206-bg-0043": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0043"
+    },
+    "fhir:Procedure/p206-bg-0044": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0044"
+    },
+    "fhir:Procedure/p206-bg-0045": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0045"
+    },
+    "fhir:Procedure/p206-bg-0046": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0046"
+    },
+    "fhir:Encounter/p206-bg-0047": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0047"
+    },
+    "fhir:Observation/p206-bg-0048": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0048"
+    },
+    "fhir:Observation/p206-bg-0049": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0049"
+    },
+    "fhir:Observation/p206-bg-0050": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0050"
+    },
+    "fhir:Procedure/p206-bg-0051": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0051"
+    },
+    "fhir:MedicationRequest/p206-bg-0052": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0052"
+    },
+    "fhir:Encounter/p206-bg-0053": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0053"
+    },
+    "fhir:Procedure/p206-bg-0054": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0054"
+    },
+    "fhir:Condition/p206-bg-0055": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0055"
+    },
+    "fhir:Observation/p206-bg-0056": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0056"
+    },
+    "fhir:Observation/p206-bg-0057": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0057"
+    },
+    "fhir:Procedure/p206-bg-0058": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0058"
+    },
+    "fhir:Procedure/p206-bg-0059": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0059"
+    },
+    "fhir:Encounter/p206-bg-0060": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0060"
+    },
+    "fhir:Observation/p206-bg-0061": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0061"
+    },
+    "fhir:Observation/p206-bg-0062": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0062"
+    },
+    "fhir:Observation/p206-bg-0063": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0063"
+    },
+    "fhir:Observation/p206-bg-0064": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0064"
+    },
+    "fhir:Observation/p206-bg-0065": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0065"
+    },
+    "fhir:Observation/p206-bg-0066": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0066"
+    },
+    "fhir:Observation/p206-bg-0067": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0067"
+    },
+    "fhir:Observation/p206-bg-0068": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0068"
+    },
+    "fhir:Observation/p206-bg-0069": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0069"
+    },
+    "fhir:Observation/p206-bg-0070": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0070"
+    },
+    "fhir:Observation/p206-bg-0071": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0071"
+    },
+    "fhir:Observation/p206-bg-0072": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0072"
+    },
+    "fhir:Observation/p206-bg-0073": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0073"
+    },
+    "fhir:Observation/p206-bg-0074": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0074"
+    },
+    "fhir:Procedure/p206-bg-0075": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0075"
+    },
+    "fhir:MedicationRequest/p206-bg-0076": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0076"
+    },
+    "fhir:Procedure/p206-bg-0077": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0077"
+    },
+    "fhir:Encounter/p206-bg-0078": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0078"
+    },
+    "fhir:Condition/p206-bg-0079": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0079"
+    },
+    "fhir:Encounter/p206-bg-0080": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0080"
+    },
+    "fhir:Observation/p206-bg-0081": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0081"
+    },
+    "fhir:Observation/p206-bg-0082": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0082"
+    },
+    "fhir:Observation/p206-bg-0083": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0083"
+    },
+    "fhir:Procedure/p206-bg-0084": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0084"
+    },
+    "fhir:Procedure/p206-bg-0085": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0085"
+    },
+    "fhir:MedicationRequest/p206-bg-0086": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0086"
+    },
+    "fhir:Procedure/p206-bg-0087": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0087"
+    },
+    "fhir:Encounter/p206-bg-0088": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0088"
+    },
+    "fhir:Condition/p206-bg-0089": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0089"
+    },
+    "fhir:Observation/p206-bg-0090": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0090"
+    },
+    "fhir:Procedure/p206-bg-0091": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0091"
+    },
+    "fhir:Encounter/p206-bg-0092": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0092"
+    },
+    "fhir:Procedure/p206-bg-0093": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0093"
+    },
+    "fhir:Encounter/p206-bg-0094": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0094"
+    },
+    "fhir:Observation/p206-bg-0095": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0095"
+    },
+    "fhir:Observation/p206-bg-0096": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0096"
+    },
+    "fhir:Observation/p206-bg-0097": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0097"
+    },
+    "fhir:Observation/p206-bg-0098": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0098"
+    },
+    "fhir:Observation/p206-bg-0099": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0099"
+    },
+    "fhir:Observation/p206-bg-0100": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0100"
+    },
+    "fhir:Observation/p206-bg-0101": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0101"
+    },
+    "fhir:Procedure/p206-bg-0102": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0102"
+    },
+    "fhir:MedicationRequest/p206-bg-0103": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0103"
+    },
+    "fhir:Procedure/p206-bg-0104": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0104"
+    },
+    "fhir:Procedure/p206-bg-0105": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0105"
+    },
+    "fhir:Encounter/p206-bg-0106": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0106"
+    },
+    "fhir:Procedure/p206-bg-0107": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0107"
+    },
+    "fhir:Procedure/p206-bg-0108": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0108"
+    },
+    "fhir:Procedure/p206-bg-0109": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0109"
+    },
+    "fhir:Procedure/p206-bg-0110": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0110"
+    },
+    "fhir:Procedure/p206-bg-0111": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0111"
+    },
+    "fhir:Procedure/p206-bg-0112": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0112"
+    },
+    "fhir:Encounter/p206-bg-0113": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0113"
+    },
+    "fhir:Procedure/p206-bg-0114": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0114"
+    },
+    "fhir:Procedure/p206-bg-0115": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0115"
+    },
+    "fhir:Procedure/p206-bg-0116": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0116"
+    },
+    "fhir:Encounter/p206-bg-0117": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0117"
+    },
+    "fhir:Procedure/p206-bg-0118": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0118"
+    },
+    "fhir:Encounter/p206-bg-0119": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0119"
+    },
+    "fhir:Observation/p206-bg-0120": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0120"
+    },
+    "fhir:Observation/p206-bg-0121": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0121"
+    },
+    "fhir:Observation/p206-bg-0122": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0122"
+    },
+    "fhir:Procedure/p206-bg-0123": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0123"
+    },
+    "fhir:MedicationRequest/p206-bg-0124": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0124"
+    },
+    "fhir:Procedure/p206-bg-0125": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0125"
+    },
+    "fhir:Encounter/p206-bg-0126": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0126"
+    },
+    "fhir:Observation/p206-bg-0127": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0127"
+    },
+    "fhir:Observation/p206-bg-0128": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0128"
+    },
+    "fhir:Observation/p206-bg-0129": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0129"
+    },
+    "fhir:Procedure/p206-bg-0130": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0130"
+    },
+    "fhir:MedicationRequest/p206-bg-0131": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0131"
+    },
+    "fhir:Procedure/p206-bg-0132": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0132"
+    },
+    "fhir:Encounter/p206-bg-0133": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0133"
+    },
+    "fhir:Observation/p206-bg-0134": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0134"
+    },
+    "fhir:Observation/p206-bg-0135": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0135"
+    },
+    "fhir:Observation/p206-bg-0136": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0136"
+    },
+    "fhir:Observation/p206-bg-0137": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0137"
+    },
+    "fhir:Observation/p206-bg-0138": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0138"
+    },
+    "fhir:Observation/p206-bg-0139": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0139"
+    },
+    "fhir:Observation/p206-bg-0140": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0140"
+    },
+    "fhir:Procedure/p206-bg-0141": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0141"
+    },
+    "fhir:Procedure/p206-bg-0142": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0142"
+    },
+    "fhir:MedicationRequest/p206-bg-0143": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0143"
+    },
+    "fhir:Encounter/p206-bg-0144": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0144"
+    },
+    "fhir:Procedure/p206-bg-0145": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0145"
+    },
+    "fhir:Encounter/p206-bg-0146": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0146"
+    },
+    "fhir:Procedure/p206-bg-0147": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0147"
+    },
+    "fhir:Procedure/p206-bg-0148": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0148"
+    },
+    "fhir:Procedure/p206-bg-0149": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0149"
+    },
+    "fhir:Procedure/p206-bg-0150": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0150"
+    },
+    "fhir:Encounter/p206-bg-0151": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0151"
+    },
+    "fhir:Procedure/p206-bg-0152": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0152"
+    },
+    "fhir:Encounter/p206-bg-0153": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0153"
+    },
+    "fhir:Condition/p206-bg-0154": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0154"
+    },
+    "fhir:Condition/p206-bg-0155": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0155"
+    },
+    "fhir:Procedure/p206-bg-0156": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0156"
+    },
+    "fhir:MedicationRequest/p206-bg-0157": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0157"
+    },
+    "fhir:Encounter/p206-bg-0158": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0158"
+    },
+    "fhir:Observation/p206-bg-0159": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0159"
+    },
+    "fhir:Observation/p206-bg-0160": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0160"
+    },
+    "fhir:Observation/p206-bg-0161": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0161"
+    },
+    "fhir:Observation/p206-bg-0162": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0162"
+    },
+    "fhir:Observation/p206-bg-0163": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0163"
+    },
+    "fhir:Observation/p206-bg-0164": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0164"
+    },
+    "fhir:Observation/p206-bg-0165": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0165"
+    },
+    "fhir:Observation/p206-bg-0166": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0166"
+    },
+    "fhir:Observation/p206-bg-0167": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0167"
+    },
+    "fhir:Observation/p206-bg-0168": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0168"
+    },
+    "fhir:Observation/p206-bg-0169": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0169"
+    },
+    "fhir:Observation/p206-bg-0170": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0170"
+    },
+    "fhir:Observation/p206-bg-0171": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0171"
+    },
+    "fhir:Observation/p206-bg-0172": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0172"
+    },
+    "fhir:Procedure/p206-bg-0173": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0173"
+    },
+    "fhir:MedicationRequest/p206-bg-0174": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0174"
+    },
+    "fhir:Encounter/p206-bg-0175": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0175"
+    },
+    "fhir:Procedure/p206-bg-0176": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0176"
+    },
+    "fhir:Encounter/p206-bg-0177": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0177"
+    },
+    "fhir:Procedure/p206-bg-0178": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0178"
+    },
+    "fhir:Procedure/p206-bg-0179": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0179"
+    },
+    "fhir:Procedure/p206-bg-0180": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0180"
+    },
+    "fhir:Procedure/p206-bg-0181": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0181"
+    },
+    "fhir:Encounter/p206-bg-0182": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0182"
+    },
+    "fhir:Procedure/p206-bg-0183": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0183"
+    },
+    "fhir:Encounter/p206-bg-0184": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0184"
+    },
+    "fhir:Procedure/p206-bg-0185": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0185"
+    },
+    "fhir:Encounter/p206-bg-0186": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0186"
+    },
+    "fhir:Procedure/p206-bg-0187": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0187"
+    },
+    "fhir:Encounter/p206-bg-0188": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0188"
+    },
+    "fhir:Procedure/p206-bg-0189": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0189"
+    },
+    "fhir:Encounter/p206-bg-0190": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0190"
+    },
+    "fhir:Procedure/p206-bg-0191": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0191"
+    },
+    "fhir:Encounter/p206-bg-0192": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0192"
+    },
+    "fhir:Procedure/p206-bg-0193": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0193"
+    },
+    "fhir:Encounter/p206-bg-0194": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0194"
+    },
+    "fhir:Procedure/p206-bg-0195": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0195"
+    },
+    "fhir:Encounter/p206-bg-0196": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0196"
+    },
+    "fhir:Procedure/p206-bg-0197": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0197"
+    },
+    "fhir:Encounter/p206-bg-0198": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0198"
+    },
+    "fhir:Procedure/p206-bg-0199": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0199"
+    },
+    "fhir:Encounter/p206-bg-0200": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0200"
+    },
+    "fhir:Procedure/p206-bg-0201": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0201"
+    },
+    "fhir:Encounter/p206-bg-0202": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0202"
+    },
+    "fhir:Procedure/p206-bg-0203": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0203"
+    },
+    "fhir:Encounter/p206-bg-0204": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0204"
+    },
+    "fhir:Procedure/p206-bg-0205": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0205"
+    },
+    "fhir:Encounter/p206-bg-0206": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0206"
+    },
+    "fhir:Procedure/p206-bg-0207": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0207"
+    },
+    "fhir:Encounter/p206-bg-0208": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0208"
+    },
+    "fhir:Procedure/p206-bg-0209": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0209"
+    },
+    "fhir:Encounter/p206-bg-0210": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0210"
+    },
+    "fhir:Procedure/p206-bg-0211": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0211"
+    },
+    "fhir:Encounter/p206-bg-0212": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0212"
+    },
+    "fhir:Procedure/p206-bg-0213": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0213"
+    },
+    "fhir:Encounter/p206-bg-0214": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0214"
+    },
+    "fhir:Procedure/p206-bg-0215": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0215"
+    },
+    "fhir:Encounter/p206-bg-0216": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0216"
+    },
+    "fhir:Procedure/p206-bg-0217": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0217"
+    },
+    "fhir:Encounter/p206-bg-0218": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0218"
+    },
+    "fhir:Procedure/p206-bg-0219": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0219"
+    },
+    "fhir:Encounter/p206-bg-0220": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0220"
+    },
+    "fhir:Procedure/p206-bg-0221": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0221"
+    },
+    "fhir:Procedure/p206-bg-0222": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0222"
+    },
+    "fhir:Encounter/p206-bg-0223": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0223"
+    },
+    "fhir:Procedure/p206-bg-0224": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0224"
+    },
+    "fhir:Condition/p206-bg-0225": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0225"
+    },
+    "fhir:Observation/p206-bg-0226": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0226"
+    },
+    "fhir:Observation/p206-bg-0227": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0227"
+    },
+    "fhir:Procedure/p206-bg-0228": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0228"
+    },
+    "fhir:Procedure/p206-bg-0229": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0229"
+    },
+    "fhir:Encounter/p206-bg-0230": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0230"
+    },
+    "fhir:Observation/p206-bg-0231": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0231"
+    },
+    "fhir:Observation/p206-bg-0232": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0232"
+    },
+    "fhir:Observation/p206-bg-0233": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0233"
+    },
+    "fhir:Procedure/p206-bg-0234": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0234"
+    },
+    "fhir:Procedure/p206-bg-0235": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0235"
+    },
+    "fhir:MedicationRequest/p206-bg-0236": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0236"
+    },
+    "fhir:Procedure/p206-bg-0237": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0237"
+    },
+    "fhir:Condition/p206-bg-0238": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0238"
+    },
+    "fhir:Procedure/p206-bg-0239": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0239"
+    },
+    "fhir:Encounter/p206-bg-0240": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0240"
+    },
+    "fhir:Procedure/p206-bg-0241": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0241"
+    },
+    "fhir:Procedure/p206-bg-0242": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0242"
+    },
+    "fhir:Procedure/p206-bg-0243": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0243"
+    },
+    "fhir:Procedure/p206-bg-0244": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0244"
+    },
+    "fhir:Procedure/p206-bg-0245": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0245"
+    },
+    "fhir:Procedure/p206-bg-0246": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0246"
+    },
+    "fhir:Procedure/p206-bg-0247": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0247"
+    },
+    "fhir:Procedure/p206-bg-0248": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0248"
+    },
+    "fhir:Encounter/p206-bg-0249": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0249"
+    },
+    "fhir:Condition/p206-bg-0250": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0250"
+    },
+    "fhir:Encounter/p206-bg-0251": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0251"
+    },
+    "fhir:Observation/p206-bg-0252": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0252"
+    },
+    "fhir:Observation/p206-bg-0253": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0253"
+    },
+    "fhir:Observation/p206-bg-0254": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0254"
+    },
+    "fhir:Observation/p206-bg-0255": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0255"
+    },
+    "fhir:Observation/p206-bg-0256": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0256"
+    },
+    "fhir:Observation/p206-bg-0257": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0257"
+    },
+    "fhir:Observation/p206-bg-0258": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0258"
+    },
+    "fhir:Procedure/p206-bg-0259": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0259"
+    },
+    "fhir:MedicationRequest/p206-bg-0260": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0260"
+    },
+    "fhir:Procedure/p206-bg-0261": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0261"
+    },
+    "fhir:Procedure/p206-bg-0262": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0262"
+    },
+    "fhir:Encounter/p206-bg-0263": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0263"
+    },
+    "fhir:Procedure/p206-bg-0264": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0264"
+    },
+    "fhir:Procedure/p206-bg-0265": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0265"
+    },
+    "fhir:Procedure/p206-bg-0266": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0266"
+    },
+    "fhir:Procedure/p206-bg-0267": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0267"
+    },
+    "fhir:Procedure/p206-bg-0268": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0268"
+    },
+    "fhir:Procedure/p206-bg-0269": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0269"
+    },
+    "fhir:Procedure/p206-bg-0270": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0270"
+    },
+    "fhir:Encounter/p206-bg-0271": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0271"
+    },
+    "fhir:Procedure/p206-bg-0272": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0272"
+    },
+    "fhir:Encounter/p206-bg-0273": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0273"
+    },
+    "fhir:Observation/p206-bg-0274": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0274"
+    },
+    "fhir:Observation/p206-bg-0275": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0275"
+    },
+    "fhir:Observation/p206-bg-0276": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0276"
+    },
+    "fhir:Procedure/p206-bg-0277": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0277"
+    },
+    "fhir:MedicationRequest/p206-bg-0278": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0278"
+    },
+    "fhir:Procedure/p206-bg-0279": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0279"
+    },
+    "fhir:Encounter/p206-bg-0280": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0280"
+    },
+    "fhir:Procedure/p206-bg-0281": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0281"
+    },
+    "fhir:Procedure/p206-bg-0282": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0282"
+    },
+    "fhir:Procedure/p206-bg-0283": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0283"
+    },
+    "fhir:Encounter/p206-bg-0284": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0284"
+    },
+    "fhir:Procedure/p206-bg-0285": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0285"
+    },
+    "fhir:Encounter/p206-bg-0286": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0286"
+    },
+    "fhir:Observation/p206-bg-0287": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0287"
+    },
+    "fhir:Observation/p206-bg-0288": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0288"
+    },
+    "fhir:Observation/p206-bg-0289": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0289"
+    },
+    "fhir:Procedure/p206-bg-0290": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0290"
+    },
+    "fhir:MedicationRequest/p206-bg-0291": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0291"
+    },
+    "fhir:Procedure/p206-bg-0292": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0292"
+    },
+    "fhir:Condition/p206-bg-0293": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0293"
+    },
+    "fhir:Procedure/p206-bg-0294": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0294"
+    },
+    "fhir:Encounter/p206-bg-0295": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0295"
+    },
+    "fhir:Procedure/p206-bg-0296": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0296"
+    },
+    "fhir:Procedure/p206-bg-0297": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0297"
+    },
+    "fhir:Procedure/p206-bg-0298": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0298"
+    },
+    "fhir:Procedure/p206-bg-0299": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0299"
+    },
+    "fhir:Procedure/p206-bg-0300": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0300"
+    },
+    "fhir:Procedure/p206-bg-0301": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0301"
+    },
+    "fhir:Procedure/p206-bg-0302": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0302"
+    },
+    "fhir:Encounter/p206-bg-0303": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0303"
+    },
+    "fhir:Procedure/p206-bg-0304": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0304"
+    },
+    "fhir:Procedure/p206-bg-0305": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0305"
+    },
+    "fhir:Procedure/p206-bg-0306": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0306"
+    },
+    "fhir:Procedure/p206-bg-0307": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0307"
+    },
+    "fhir:Procedure/p206-bg-0308": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0308"
+    },
+    "fhir:Procedure/p206-bg-0309": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0309"
+    },
+    "fhir:Procedure/p206-bg-0310": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0310"
+    },
+    "fhir:Procedure/p206-bg-0311": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0311"
+    },
+    "fhir:Procedure/p206-bg-0312": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0312"
+    },
+    "fhir:Procedure/p206-bg-0313": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0313"
+    },
+    "fhir:Procedure/p206-bg-0314": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0314"
+    },
+    "fhir:Procedure/p206-bg-0315": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0315"
+    },
+    "fhir:Procedure/p206-bg-0316": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0316"
+    },
+    "fhir:Procedure/p206-bg-0317": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0317"
+    },
+    "fhir:Procedure/p206-bg-0318": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0318"
+    },
+    "fhir:Procedure/p206-bg-0319": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0319"
+    },
+    "fhir:Procedure/p206-bg-0320": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0320"
+    },
+    "fhir:Procedure/p206-bg-0321": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0321"
+    },
+    "fhir:Procedure/p206-bg-0322": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0322"
+    },
+    "fhir:Procedure/p206-bg-0323": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0323"
+    },
+    "fhir:Procedure/p206-bg-0324": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0324"
+    },
+    "fhir:Procedure/p206-bg-0325": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0325"
+    },
+    "fhir:Procedure/p206-bg-0326": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0326"
+    },
+    "fhir:Procedure/p206-bg-0327": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0327"
+    },
+    "fhir:Procedure/p206-bg-0328": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0328"
+    },
+    "fhir:Procedure/p206-bg-0329": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0329"
+    },
+    "fhir:Procedure/p206-bg-0330": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0330"
+    },
+    "fhir:Procedure/p206-bg-0331": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0331"
+    },
+    "fhir:Procedure/p206-bg-0332": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0332"
+    },
+    "fhir:Procedure/p206-bg-0333": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0333"
+    },
+    "fhir:Procedure/p206-bg-0334": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0334"
+    },
+    "fhir:Procedure/p206-bg-0335": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0335"
+    },
+    "fhir:Procedure/p206-bg-0336": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0336"
+    },
+    "fhir:Procedure/p206-bg-0337": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0337"
+    },
+    "fhir:Procedure/p206-bg-0338": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0338"
+    },
+    "fhir:Procedure/p206-bg-0339": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0339"
+    },
+    "fhir:Procedure/p206-bg-0340": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0340"
+    },
+    "fhir:Procedure/p206-bg-0341": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0341"
+    },
+    "fhir:Procedure/p206-bg-0342": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0342"
+    },
+    "fhir:Procedure/p206-bg-0343": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0343"
+    },
+    "fhir:Procedure/p206-bg-0344": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0344"
+    },
+    "fhir:Procedure/p206-bg-0345": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0345"
+    },
+    "fhir:Procedure/p206-bg-0346": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0346"
+    },
+    "fhir:Procedure/p206-bg-0347": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0347"
+    },
+    "fhir:Procedure/p206-bg-0348": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0348"
+    },
+    "fhir:Procedure/p206-bg-0349": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0349"
+    },
+    "fhir:Procedure/p206-bg-0350": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0350"
+    },
+    "fhir:Procedure/p206-bg-0351": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0351"
+    },
+    "fhir:Procedure/p206-bg-0352": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0352"
+    },
+    "fhir:Procedure/p206-bg-0353": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0353"
+    },
+    "fhir:Procedure/p206-bg-0354": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0354"
+    },
+    "fhir:Procedure/p206-bg-0355": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0355"
+    },
+    "fhir:Procedure/p206-bg-0356": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0356"
+    },
+    "fhir:Procedure/p206-bg-0357": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0357"
+    },
+    "fhir:Procedure/p206-bg-0358": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0358"
+    },
+    "fhir:Procedure/p206-bg-0359": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0359"
+    },
+    "fhir:Procedure/p206-bg-0360": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0360"
+    },
+    "fhir:Encounter/p206-bg-0361": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0361"
+    },
+    "fhir:Observation/p206-bg-0362": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0362"
+    },
+    "fhir:Observation/p206-bg-0363": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0363"
+    },
+    "fhir:Observation/p206-bg-0364": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0364"
+    },
+    "fhir:Observation/p206-bg-0365": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0365"
+    },
+    "fhir:Observation/p206-bg-0366": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0366"
+    },
+    "fhir:Observation/p206-bg-0367": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0367"
+    },
+    "fhir:Observation/p206-bg-0368": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0368"
+    },
+    "fhir:Observation/p206-bg-0369": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0369"
+    },
+    "fhir:Observation/p206-bg-0370": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0370"
+    },
+    "fhir:Observation/p206-bg-0371": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0371"
+    },
+    "fhir:Observation/p206-bg-0372": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0372"
+    },
+    "fhir:Observation/p206-bg-0373": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0373"
+    },
+    "fhir:Observation/p206-bg-0374": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0374"
+    },
+    "fhir:Observation/p206-bg-0375": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0375"
+    },
+    "fhir:Observation/p206-bg-0376": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0376"
+    },
+    "fhir:Observation/p206-bg-0377": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0377"
+    },
+    "fhir:Observation/p206-bg-0378": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0378"
+    },
+    "fhir:Observation/p206-bg-0379": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0379"
+    },
+    "fhir:Procedure/p206-bg-0380": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0380"
+    },
+    "fhir:MedicationRequest/p206-bg-0381": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0381"
+    },
+    "fhir:Procedure/p206-bg-0382": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0382"
+    },
+    "fhir:Condition/p206-bg-0383": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0383"
+    },
+    "fhir:Procedure/p206-bg-0384": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0384"
+    },
+    "fhir:Encounter/p206-bg-0385": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0385"
+    },
+    "fhir:Procedure/p206-bg-0386": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0386"
+    },
+    "fhir:Procedure/p206-bg-0387": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0387"
+    },
+    "fhir:Procedure/p206-bg-0388": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0388"
+    },
+    "fhir:Procedure/p206-bg-0389": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0389"
+    },
+    "fhir:Procedure/p206-bg-0390": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0390"
+    },
+    "fhir:Procedure/p206-bg-0391": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0391"
+    },
+    "fhir:Condition/p206-bg-0392": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0392"
+    },
+    "fhir:Procedure/p206-bg-0393": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0393"
+    },
+    "fhir:Procedure/p206-bg-0394": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0394"
+    },
+    "fhir:Procedure/p206-bg-0395": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0395"
+    },
+    "fhir:Procedure/p206-bg-0396": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0396"
+    },
+    "fhir:Encounter/p206-bg-0397": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0397"
+    },
+    "fhir:Condition/p206-bg-0398": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0398"
+    },
+    "fhir:Encounter/p206-bg-0399": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0399"
+    },
+    "fhir:Observation/p206-bg-0400": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0400"
+    },
+    "fhir:Observation/p206-bg-0401": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0401"
+    },
+    "fhir:Observation/p206-bg-0402": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0402"
+    },
+    "fhir:Procedure/p206-bg-0403": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0403"
+    },
+    "fhir:Procedure/p206-bg-0404": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0404"
+    },
+    "fhir:MedicationRequest/p206-bg-0405": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0405"
+    },
+    "fhir:Procedure/p206-bg-0406": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0406"
+    },
+    "fhir:Condition/p206-bg-0407": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0407"
+    },
+    "fhir:Procedure/p206-bg-0408": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0408"
+    },
+    "fhir:Encounter/p206-bg-0409": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0409"
+    },
+    "fhir:Procedure/p206-bg-0410": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0410"
+    },
+    "fhir:Procedure/p206-bg-0411": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0411"
+    },
+    "fhir:Procedure/p206-bg-0412": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0412"
+    },
+    "fhir:Procedure/p206-bg-0413": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0413"
+    },
+    "fhir:Procedure/p206-bg-0414": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0414"
+    },
+    "fhir:Condition/p206-bg-0415": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0415"
+    },
+    "fhir:Procedure/p206-bg-0416": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0416"
+    },
+    "fhir:Encounter/p206-bg-0417": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0417"
+    },
+    "fhir:Condition/p206-bg-0418": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Condition/p206-bg-0418"
+    },
+    "fhir:Encounter/p206-bg-0419": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0419"
+    },
+    "fhir:Encounter/p206-bg-0420": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0420"
+    },
+    "fhir:Encounter/p206-bg-0421": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0421"
+    },
+    "fhir:Observation/p206-bg-0422": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0422"
+    },
+    "fhir:Observation/p206-bg-0423": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0423"
+    },
+    "fhir:Observation/p206-bg-0424": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0424"
+    },
+    "fhir:Procedure/p206-bg-0425": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0425"
+    },
+    "fhir:MedicationRequest/p206-bg-0426": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0426"
+    },
+    "fhir:Procedure/p206-bg-0427": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0427"
+    },
+    "fhir:Procedure/p206-bg-0428": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0428"
+    },
+    "fhir:Encounter/p206-bg-0429": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0429"
+    },
+    "fhir:Procedure/p206-bg-0430": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0430"
+    },
+    "fhir:Procedure/p206-bg-0431": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0431"
+    },
+    "fhir:Procedure/p206-bg-0432": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0432"
+    },
+    "fhir:Procedure/p206-bg-0433": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0433"
+    },
+    "fhir:Procedure/p206-bg-0434": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0434"
+    },
+    "fhir:Procedure/p206-bg-0435": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0435"
+    },
+    "fhir:Encounter/p206-bg-0436": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0436"
+    },
+    "fhir:Procedure/p206-bg-0437": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0437"
+    },
+    "fhir:Encounter/p206-bg-0438": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0438"
+    },
+    "fhir:Observation/p206-bg-0439": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0439"
+    },
+    "fhir:Observation/p206-bg-0440": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0440"
+    },
+    "fhir:Observation/p206-bg-0441": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0441"
+    },
+    "fhir:Observation/p206-bg-0442": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0442"
+    },
+    "fhir:Observation/p206-bg-0443": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0443"
+    },
+    "fhir:Observation/p206-bg-0444": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0444"
+    },
+    "fhir:Observation/p206-bg-0445": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0445"
+    },
+    "fhir:Procedure/p206-bg-0446": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0446"
+    },
+    "fhir:Procedure/p206-bg-0447": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0447"
+    },
+    "fhir:MedicationRequest/p206-bg-0448": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0448"
+    },
+    "fhir:Procedure/p206-bg-0449": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0449"
+    },
+    "fhir:Encounter/p206-bg-0450": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0450"
+    },
+    "fhir:Observation/p206-bg-0451": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0451"
+    },
+    "fhir:Observation/p206-bg-0452": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0452"
+    },
+    "fhir:Observation/p206-bg-0453": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0453"
+    },
+    "fhir:Procedure/p206-bg-0454": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0454"
+    },
+    "fhir:MedicationRequest/p206-bg-0455": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0455"
+    },
+    "fhir:Procedure/p206-bg-0456": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0456"
+    },
+    "fhir:Procedure/p206-bg-0457": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0457"
+    },
+    "fhir:Encounter/p206-bg-0458": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0458"
+    },
+    "fhir:Procedure/p206-bg-0459": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0459"
+    },
+    "fhir:Procedure/p206-bg-0460": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0460"
+    },
+    "fhir:Procedure/p206-bg-0461": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0461"
+    },
+    "fhir:Procedure/p206-bg-0462": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0462"
+    },
+    "fhir:Procedure/p206-bg-0463": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0463"
+    },
+    "fhir:Procedure/p206-bg-0464": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0464"
+    },
+    "fhir:Encounter/p206-bg-0465": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0465"
+    },
+    "fhir:Procedure/p206-bg-0466": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0466"
+    },
+    "fhir:Procedure/p206-bg-0467": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0467"
+    },
+    "fhir:Procedure/p206-bg-0468": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0468"
+    },
+    "fhir:Encounter/p206-bg-0469": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0469"
+    },
+    "fhir:Observation/p206-bg-0470": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0470"
+    },
+    "fhir:Observation/p206-bg-0471": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0471"
+    },
+    "fhir:Observation/p206-bg-0472": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0472"
+    },
+    "fhir:Observation/p206-bg-0473": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0473"
+    },
+    "fhir:Observation/p206-bg-0474": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0474"
+    },
+    "fhir:Observation/p206-bg-0475": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0475"
+    },
+    "fhir:Observation/p206-bg-0476": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0476"
+    },
+    "fhir:Observation/p206-bg-0477": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0477"
+    },
+    "fhir:Observation/p206-bg-0478": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0478"
+    },
+    "fhir:Observation/p206-bg-0479": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0479"
+    },
+    "fhir:Observation/p206-bg-0480": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0480"
+    },
+    "fhir:Observation/p206-bg-0481": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0481"
+    },
+    "fhir:Observation/p206-bg-0482": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0482"
+    },
+    "fhir:Observation/p206-bg-0483": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0483"
+    },
+    "fhir:Procedure/p206-bg-0484": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0484"
+    },
+    "fhir:MedicationRequest/p206-bg-0485": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "MedicationRequest/p206-bg-0485"
+    },
+    "fhir:Procedure/p206-bg-0486": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0486"
+    },
+    "fhir:Encounter/p206-bg-0487": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0487"
+    },
+    "fhir:Procedure/p206-bg-0488": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0488"
+    },
+    "fhir:Encounter/p206-bg-0489": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0489"
+    },
+    "fhir:Observation/p206-bg-0490": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0490"
+    },
+    "fhir:Observation/p206-bg-0491": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0491"
+    },
+    "fhir:Observation/p206-bg-0492": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0492"
+    },
+    "fhir:Observation/p206-bg-0493": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0493"
+    },
+    "fhir:Observation/p206-bg-0494": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0494"
+    },
+    "fhir:Observation/p206-bg-0495": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0495"
+    },
+    "fhir:Observation/p206-bg-0496": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Observation/p206-bg-0496"
+    },
+    "fhir:Procedure/p206-bg-0497": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0497"
+    },
+    "fhir:Procedure/p206-bg-0498": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0498"
+    },
+    "fhir:Procedure/p206-bg-0499": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0499"
+    },
+    "fhir:Encounter/p206-bg-0500": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Encounter/p206-bg-0500"
+    },
+    "fhir:Procedure/p206-bg-0501": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0501"
+    },
+    "fhir:Procedure/p206-bg-0502": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0502"
+    },
+    "fhir:Procedure/p206-bg-0503": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0503"
+    },
+    "fhir:Procedure/p206-bg-0504": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0504"
+    },
+    "fhir:Procedure/p206-bg-0505": {
+      "path": "scenarios/fixtures/fhir/held_out/pill_organizer_error.json",
+      "sha256": "d97f39a68a18e8e8df2c976a5ff88c47e47ebc8852074af106e65c3d4c63ee68",
+      "resource": "Procedure/p206-bg-0505"
+    },
+    "imaging-fixture:pill_organizer_error:0": {
+      "path": "scenarios/fixtures/imaging-workflow.json",
+      "sha256": "117f5558060bead46cc0de475b97d272bd04dc5848903290bf46c835fed4af7e"
+    }
+  },
+  "authored_source": "scenarios/cases/pill_organizer_error.yaml",
+  "test_outputs_used": false
+}

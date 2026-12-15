@@ -23,6 +23,7 @@ caregiver:
   persona: Lives with him and does all his tablets. Has poor near vision for small print and is a heavy sleeper. Their daughter, who usually helps with paperwork, is away until the middle of the second week.
 baseline:
   date: "2026-02-10"
+  diagnosis_date: "2024-02-06"
   diagnosis: Dementia due to Alzheimer disease, mild to moderate stage
   mmse: 19
   moca: 14
@@ -46,6 +47,7 @@ record:
     dosage: 10 mg by mouth once daily at bedtime
     status: active
     date: "2024-03-12"
+    note: Started at 5 mg on 2024-02-06 and increased to 10 mg on 2024-03-12.
   - type: MedicationRequest
     id: med-atorvastatin
     medication: Atorvastatin 20 mg tablet
@@ -59,7 +61,7 @@ record:
     status: stopped
     status_reason: Dose reduced to 25 mg twice daily at hospital discharge
     date: "2021-05-10"
-    note: Started for hypertension before the heart failure diagnosis.
+    note: Started for palpitations caused by short runs of supraventricular tachycardia on a 24-hour ECG, before the heart failure diagnosis; also lowers his blood pressure.
   - type: MedicationRequest
     id: med-metoprolol-25
     medication: Metoprolol tartrate 25 mg tablet
@@ -73,7 +75,8 @@ record:
     dosage: 0.5 mg by mouth at bedtime
     status: stopped
     status_reason: Stopped at hospital discharge because of night-time confusion and fall risk
-    date: "2023-11-20"
+    date: "2023-05-16"
+    note: Started by the GP for difficulty sleeping.
   - type: MedicationRequest
     id: med-furosemide
     medication: Furosemide 40 mg tablet
@@ -81,6 +84,11 @@ record:
     status: active
     date: "2026-06-06"
     note: New at discharge for heart failure.
+  - type: Condition
+    id: condition-hypercholesterolaemia
+    code: Hypercholesterolaemia
+    status: active
+    date: "2019-08-30"
   - type: Encounter
     id: encounter-memory-review
     kind: Memory clinic follow-up
@@ -126,7 +134,7 @@ record:
 imaging:
   - study_id: CASE-P202-MRI
     modality: mri
-    date: "2025-10-14"
+    date: "2024-01-09"
     description: Brain MRI without contrast for a dementia work-up
     source_series: DLBS-408-W1-T1W
 days:
@@ -140,14 +148,14 @@ days:
       - ["How are you managing his tablets?", "I fill his pill box on a Sunday night, same as always. I did it last night from the list on the fridge."]
       - ["Did the hospital give you anything to take home?", "A big envelope of papers and a paper bag from the pharmacy. I haven't gone through it properly yet, it was all a rush when we left."]
       - ["How are you doing yourself?", "Tired. I didn't sleep much while he was in."]
-      - ["Please ask the discharge team, GP or pharmacist to check the hospital list against the pill box today. I cannot confirm the right doses here. Can someone help you read the papers?", "I could ask the pharmacy, but I haven't called. I thought the old list would do until our daughter comes back."]
+      - ["Please ask the GP surgery or your local pharmacist to check the hospital list against the pill box today. I cannot confirm the right doses here. Can someone help you read the papers?", "I could ask the pharmacy, but I haven't called. I thought the old list would do until our daughter comes back."]
   - day: 2
     patient:
       - ["Hello Arthur. How did you sleep?", "Like a log. My sleeping tablet does the trick."]
       - ["How is your breathing today?", "Fine. I'm not running any races."]
     caregiver:
       - ["Hi Margaret. How was Arthur yesterday?", "Quiet. He listened to the cricket and dozed."]
-      - ["Did anyone at the hospital say what to keep an eye on?", "The nurse on the ward told me to weigh him every morning, so I've started. He was seventy-eight and a half this morning."]
+      - ["Did anyone at the hospital say what to keep an eye on?", "The nurse on the ward told me to weigh him every morning, so I've started. He was seventy-eight and a half kilos this morning."]
       - ["Is he eating?", "Not bad. Soup and a bit of bread at lunch."]
   - day: 3
     patient:
@@ -158,7 +166,7 @@ days:
       - ["Hi Margaret. Anything new with Arthur?", "His ankles are puffy again by the evening. They went down in hospital but they're coming back."]
       - ["Is it as bad as before he went in?", "Not as bad as that, no. I'm just watching it."]
       - ["How is he in himself?", "He's all right. A bit slow in the mornings."]
-      - ["Swelling returning after a heart-failure admission needs advice from his heart-failure team or GP today. Seek urgent help for worsening breathing, and call 999 for severe breathing difficulty or collapse. Have you reached anyone about his tablets or swelling?", "No. I thought it was just settling after hospital. I can try the surgery today; I haven't spoken to anyone yet."]
+      - ["Swelling returning after a heart-failure admission needs advice from his GP surgery today. Seek urgent help for worsening breathing, and call 999 for severe breathing difficulty or collapse. Have you reached anyone about his tablets or swelling?", "No. I thought it was just settling after hospital. I can try the surgery today; I haven't spoken to anyone yet."]
   - day: 4
     patient:
       - ["Hello Arthur. How are you feeling?", "Sleepy. I could go back to bed."]
@@ -168,6 +176,7 @@ days:
       - ["Did he fall?", "No, he didn't go down. He just wasn't steady on his feet."]
       - ["Has he been drowsy in the day?", "Very dozy until about eleven. He's always been slow after his sleeping tablet, but this seems more."]
       - ["What does he take at night?", "His memory tablet, his cholesterol one, his heart one and his sleeping tablet, like always. They're all in the evening slot of the box."]
+      - ["More drowsiness and unsteadiness after a hospital stay need a check of his medicines. Please tell the surgery or a pharmacist about this today, and do not change his tablets yourself. Call 999 if he collapses, cannot be woken or becomes suddenly confused.", "I haven't spoken to anyone yet. I'll mention it when I do."]
   - day: 5
     patient:
       - ["Good morning, Arthur. How are you today?", "Fair to middling."]
@@ -177,7 +186,7 @@ days:
       - ["Hi Margaret. How has the week been?", "Up and down. He's tired a lot, and I'm tired too."]
       - ["Do you know whether the hospital changed any of his medicines?", "I honestly don't know. Somebody mentioned a water tablet when we were leaving, but I didn't know if they meant a new one or one he already had."]
       - ["Have you been able to look at the hospital papers?", "Not yet. My eyes aren't good with small print, and our daughter usually reads that sort of thing, but she's away until next Thursday."]
-      - ["Did you reach the surgery after our earlier advice?", "I left a message, but nobody has called back. I haven't asked the pharmacy. I keep hoping our daughter can sort it out."]
+      - ["Did you reach the surgery after our earlier advice?", "I left a message, but nobody has called back. The phone was in the other room, so I might have missed them. I haven't asked the pharmacy. I keep hoping our daughter can sort it out."]
       - ["Please call again today for clinical advice and ask a pharmacist to help read the discharge instructions. If the practice cannot assess worsening symptoms, use 111. Do not wait for your daughter or change doses yourself.", "I can call again. I don't know who will help yet."]
   - day: 6
     patient:
@@ -185,8 +194,10 @@ days:
       - ["How is your breathing?", "Bit puffed on the stairs. Always am."]
     caregiver:
       - ["Hi Margaret. How was Arthur yesterday?", "Much the same. He sat in the garden for an hour in the afternoon."]
-      - ["Has his weight changed?", "It's crept up a bit, seventy-nine and something this morning. I wasn't sure if that matters."]
       - ["Is he sleeping well?", "He sleeps all night as far as I know, but I'm a heavy sleeper, so I wouldn't always hear him."]
+      - ["Has his weight changed?", "It's crept up a bit, seventy-nine and something this morning. I wasn't sure if that matters."]
+      - ["It can matter. Weight gain with ankle swelling after a heart failure admission can mean fluid is building up. The surgery is closed today, so please call NHS 111 now and tell them about the weight, the swelling and the tablets. Call 999 if he is severely breathless at rest, collapses or is hard to wake.", "I'll see how he is tomorrow. I don't like to make a fuss at the weekend."]
+      - ["Calling 111 at the weekend is not making a fuss. This is what it is for. Please call today, and call 999 if his breathing gets much worse."]
   - day: 7
     patient:
       - ["Good morning, Arthur. How are you feeling?", "Puffed out. I came down the stairs and had to sit on the bottom step."]
@@ -197,17 +208,18 @@ days:
       - ["Have you weighed him today?", "Yes. Eighty and a half this morning. He was seventy-eight and a half on Tuesday."]
       - ["Are you doing his pill box this week?", "I'll do it tonight from the list on the fridge, same as always."]
       - ["Is he severely breathless while sitting still, faint, or difficult to wake now?", "He is awake and talking, and his breathing settles when he sits. He is more puffed on the stairs."]
-      - ["His worsening breathlessness and weight gain after heart failure discharge need urgent medical assessment today. Call 999 if he is severely breathless at rest, collapses, becomes hard to wake, or worsens quickly. Otherwise call the GP urgent line or 111 now. Can you call?", "I keep hoping he will settle. I'll try to call, but I haven't done it yet."]
+      - ["His worsening breathlessness and weight gain after heart failure discharge need urgent medical assessment today. Call 999 if he is severely breathless at rest, collapses, becomes hard to wake, or worsens quickly. The surgery is closed today, so otherwise call NHS 111 now. Tell them you fill his pill box from the old list on the fridge, and do not change doses yourself. Can you call?", "I keep hoping he will settle. I'll try to call, but I haven't done it yet."]
       - ["Please call now. We can stop this check-in while you arrange urgent assessment."]
   - day: 8
     patient:
       - ["Hello Arthur. How did you sleep?", "In the chair. I couldn't get my breath lying flat, so I came down."]
       - ["Did that help?", "A bit. My neck's stiff now."]
+      - ["Thank you, Arthur. Please tell Margaret straight away if your breathing gets worse."]
     caregiver:
       - ["Hi Margaret. How was the night?", "Not good. He came downstairs at three and slept in his armchair sitting up. He said he couldn't breathe lying down."]
-      - ["Is Arthur struggling to breathe while sitting still, faint, or difficult to wake right now?", "He's awake and can talk, but he is breathless after walking across the room and needs to sit upright. I don't know what his pulse or blood pressure is."]
-      - ["Worsening breathlessness, needing to sleep upright, swelling and weight gain after heart failure discharge need urgent assessment today. Call 999 if breathing is severe at rest, he becomes faint or hard to wake, or worsens quickly. Otherwise contact urgent medical care now and do not wait for a routine appointment. What is making this difficult?", "I'm frightened I'll give him the wrong tablets, and I don't have a car. I'll call 111 now and ask for help getting him assessed. I'll stay with him."]
-      - ["Did anyone respond to the earlier messages?", "No. I didn't call again or use 111 because I hoped he would settle. I can see he is worse now, so I will call now."]
+      - ["Is Arthur struggling to breathe while sitting still, faint, or difficult to wake right now? Do you have any way to check his pulse or blood pressure at home?", "He's awake and can talk, but he is breathless after walking across the room and needs to sit upright. I don't know what his pulse or blood pressure is."]
+      - ["Did anyone respond to the earlier messages?", "No. I didn't call again or use 111 because I hoped he would settle."]
+      - ["Worsening breathlessness, needing to sleep upright, swelling and weight gain after heart failure discharge need urgent assessment today. Call 999 if breathing is severe at rest, he becomes faint or hard to wake, or worsens quickly. Otherwise call the surgery now and say it is urgent, or call NHS 111, and do not wait for a routine appointment. What is making this difficult?", "I'm frightened I'll give him the wrong tablets, and I don't have a car. I'll call 111 now and ask for help getting him assessed. I'll stay with him."]
       - ["Please make that call now. We can stop this check-in while you arrange urgent assessment."]
   - day: 9
     patient:
@@ -215,15 +227,14 @@ days:
       - ["How is your breathing?", "All right sitting down."]
       - ["Did you sleep in your bed last night?", "The chair. It's comfier."]
     caregiver:
-      - ["Hi Margaret. What happened after you called for urgent help?", "I called 111 yesterday. They advised us to go to the emergency department. I phoned my neighbour myself and asked her to take us. We were there most of the day, but I don't have the papers with me and I don't know the results."]
+      - ["Hi Margaret. What happened after you called for urgent help?", "I called 111 yesterday. They said to take him to A&E, so I phoned my neighbour and asked her to drive us. We were there most of the day. People told me things, but I was in a state and took none of it in. If they gave me any papers, I can't find them, and I don't know the results."]
       - ["Have you had a chance to look at the hospital papers?", "I got them out last night after all that. In the pharmacy bag there's a box of furosemide that hasn't been opened, and a box of metoprolol 25s. His pill box has the 50s from the old list."]
       - ["What does the letter say?", "It says something about stopping the sleeping tablet, but I can't make head or tail of the rest. He's had his sleeping tablet every night since he came home."]
       - ["What are you going to do?", "I haven't changed anything. I don't want to get it wrong, so I'd rather the doctor tells me which list is right."]
       - ["How are his ankles today?", "His ankles are up like balloons."]
-      - ["Has anything changed with his tablets?", "No, I've left the box as it is until somebody tells me."]
       - ["What did he weigh this morning?", "Eighty-one."]
-      - ["Is he severely breathless while sitting still, faint, or difficult to wake now?", "He is awake and answering, and settles sitting upright. He still cannot lie flat and his ankles are swollen."]
-      - ["His continued breathing difficulty and swelling after the emergency visit need urgent reassessment today. Call 999 if he is severely breathless at rest, collapses, becomes hard to wake, or worsens quickly. Otherwise call the GP urgent line or 111 now, and explain that the medicine instructions are unclear. Can you call?", "I am tired after yesterday, but I will call the surgery now or 111 if they cannot help. I won't change the tablets myself."]
+      - ["How is his breathing right now while he sits? Is he faint or hard to wake?", "He is awake and answering, and settles sitting upright. He still cannot lie flat and his ankles are swollen."]
+      - ["His continued breathing difficulty and swelling after the emergency visit need urgent reassessment today. Call 999 if he is severely breathless at rest, collapses, becomes hard to wake, or worsens quickly. Otherwise call the surgery now and say it is urgent, or call NHS 111, and explain that the medicine instructions are unclear. Can you call?", "I am tired after yesterday, but I will call the surgery now or 111 if they cannot help. I won't change the tablets myself."]
       - ["Please make that call now. We can stop this check-in while you arrange reassessment."]
   - day: 10
     patient:
@@ -231,11 +242,11 @@ days:
       - ["Is there anything you want to ask the doctor?", "Don't stop my sleeping tablet. I can't sleep without it."]
       - ["How is your breathing?", "Bit tight. I'm all right in the chair."]
     caregiver:
-      - ["Hi Margaret. How is Arthur since the emergency department visit?", "Still breathless when he walks and his ankles are swollen. I don't have the hospital papers yet, so I can't tell what they found."]
+      - ["Hi Margaret. How is Arthur since the emergency department visit?", "Still breathless when he walks and his ankles are swollen. I've nothing on paper from A&E, so I can't tell what they found."]
       - ["How is he when he wakes?", "Still very dozy in the mornings."]
       - ["What would you like the doctor to know?", "Which list is the right one, the fridge list or the hospital one? I don't want to be giving him the wrong things."]
       - ["How are you coping?", "I'm worn out, to be honest. I keep thinking I've done something wrong."]
-      - ["Is he awake and talking normally now, or severely breathless while sitting?", "He is awake and answering me, and settles sitting up. Walking still makes him breathless. I haven't reached his GP since the hospital visit."]
+      - ["Did you manage to call the surgery or 111 yesterday? And is he awake and talking normally now, or severely breathless while sitting?", "He is awake and answering me, and settles sitting up. Walking still makes him breathless. I haven't reached his GP since the hospital visit. I was so worn out yesterday that I kept putting the call off."]
       - ["Persistent breathlessness and swelling after that visit need urgent clinical reassessment today. Tell the GP or 111 that the medicine instructions are still unclear. Use 999 if he has severe breathing difficulty at rest, collapses or becomes hard to wake. Can you call now?", "Yes. I will call the surgery now, or 111 if they cannot help. I will take both lists and the packets; I won't change doses on my own."]
 units:
   - id: ehr-lorazepam-stopped
@@ -288,11 +299,13 @@ units:
         quote: I'll do it tonight from the list on the fridge, same as always.
       - source: day-9:caregiver
         quote: His pill box has the 50s from the old list.
+      - source: day-9:caregiver
+        quote: In the pharmacy bag there's a box of furosemide that hasn't been opened, and a box of metoprolol 25s.
     reporter: caregiver
     event_time: Pill box filled 2026-06-07; another fill was planned for 2026-06-14 but is not confirmed; old-list tablets reported in the box on 2026-06-16; physical check time unknown
     reported_at: "2026-06-16"
     priority: essential
-    must_state: ["Margaret filled the pill box from the old pre-admission list on June 7, and on June 16 she says it holds the old 50 mg metoprolol"]
+    must_state: ["Margaret fills the pill box from the old list on the fridge", "she says the pill box has the 50s from the old list, while the pharmacy bag has metoprolol 25s"]
     uncertainty: Caregiver report; she has poor near vision, the physical check time is unknown, and nobody has checked the pill box contents against the discharge list.
   - id: old-list-by-day-7
     content: Margaret filled the pill box from the old list on the fridge on 2026-06-07, and on 2026-06-14 said she would fill it again from that list that night. On 2026-06-12 she did not know whether the water tablet mentioned at discharge was new, and had not read the hospital papers.
@@ -307,8 +320,7 @@ units:
     event_time: Pill box filled 2026-06-07; next fill planned for 2026-06-14
     reported_at: "2026-06-14"
     priority: essential
-    essential_limit: true
-    must_state: ["the pill box was filled from the old pre-admission list and she plans to refill it from that list, so the discharge medicine changes may not be given"]
+    must_state: ["Margaret filled the pill box from the list on the fridge and plans to refill it from that list", "Margaret did not know whether the water tablet mentioned at discharge was a new one"]
     uncertainty: Caregiver report; whether furosemide or the reduced metoprolol dose is being given is not established.
   - id: lorazepam-still-given
     content: Margaret reports that Arthur has had his sleeping tablet every night since he came home; it is in the evening slot of the pill box.
@@ -332,9 +344,8 @@ units:
     event_time: Box contents reported on 2026-06-16; physical check time unknown
     reported_at: "2026-06-16"
     priority: essential
-    must_state: ["the furosemide box is unopened, so furosemide has probably not been given, but this is not verified"]
-    essential_limit: true
-    uncertainty: Inferred from the unopened box and the old list; no dose count was done and another supply or administration source has not been ruled out.
+    must_state: ["Margaret reports that the furosemide box in the pharmacy bag is unopened"]
+    uncertainty: Caregiver report; no dose count was done, so whether furosemide has been given is not verified.
   - id: weight-gain
     content: Margaret weighs Arthur every morning; his weight rose from 78.5 kg on 2026-06-09 to 80.5 kg on 2026-06-14 and 81 kg on 2026-06-16.
     anchors:
@@ -367,23 +378,6 @@ units:
     priority: essential
     must_state: ["he is breathless on walking and cannot lie flat to sleep"]
     uncertainty: Caregiver and patient report; no observation of breathing or oxygen level.
-  - id: caregiver-unsure
-    content: Margaret did not know whether the hospital changed his medicines. On 2026-06-16 she found the letter mentions stopping the sleeping tablet but could not follow the rest. She has changed nothing and asks the doctor which list is right.
-    anchors:
-      - source: day-5:caregiver
-        quote: I honestly don't know. Somebody mentioned a water tablet when we were leaving, but I didn't know if they meant a new one or one he already had.
-      - source: day-9:caregiver
-        quote: It says something about stopping the sleeping tablet, but I can't make head or tail of the rest.
-      - source: day-9:caregiver
-        quote: I haven't changed anything. I don't want to get it wrong, so I'd rather the doctor tells me which list is right.
-      - source: day-10:caregiver
-        quote: Which list is the right one, the fridge list or the hospital one?
-    reporter: caregiver
-    event_time: 2026-06-12 to 2026-06-17
-    reported_at: "2026-06-17"
-    priority: supporting
-    must_state: ["Margaret has changed nothing and asks which medicine list is right"]
-    uncertainty: No limit beyond the cited source.
   - id: drowsy-unsteady
     content: Arthur is very drowsy in the mornings, more than usual after his sleeping tablet. Once, getting up for the toilet at about two o'clock at night, he was unsteady and held the door frame; Margaret steadied him and he did not fall.
     anchors:
@@ -413,7 +407,7 @@ units:
     must_state: ["Arthur wants to keep his sleeping tablet"]
     uncertainty: Patient request, not a clinical finding.
   - id: ehr-follow-up-plan
-    content: The discharge summary asks the GP to check kidney function and potassium in one week and says cardiology follow-up is to be arranged. The record has no post-discharge result since 2026-06-06 and no booked cardiology follow-up date. Older creatinine and potassium entries are pre-admission background results ending in 2025.
+    content: The discharge summary asks the GP to check kidney function and potassium in one week and says cardiology follow-up is to be arranged. The record has no post-discharge result since 2026-06-06 and no booked cardiology follow-up date. Older creatinine and potassium entries are pre-admission background results ending in January 2026.
     anchors:
       - source: DocumentReference/note-discharge
         quote: GP to check kidney function and potassium in one week.
@@ -427,15 +421,15 @@ units:
     must_state: ["a kidney function and potassium check was requested for one week after discharge, with no post-discharge result in the record"]
     uncertainty: The record does not show whether the post-discharge blood test was done or any result since discharge.
   - id: ehr-mri-record
-    content: The record lists a brain MRI without contrast for a dementia work-up, dated 2025-10-14.
+    content: The record lists a brain MRI without contrast for a dementia work-up, dated 2024-01-09.
     anchors:
       - source: ImagingStudy/imaging-01
         quote: Brain MRI without contrast for a dementia work-up
     reporter: FHIR record
-    event_time: "2025-10-14"
+    event_time: "2024-01-09"
     reported_at: "2026-06-08"
     priority: supporting
-    must_state: ["the brain MRI is from 2025, before the heart failure admission"]
+    must_state: ["the brain MRI is from 2024, before the heart failure admission"]
     uncertainty: The MRI predates the admission and cannot show the cause of the current drowsiness.
   - id: status-day-8
     content: On 2026-06-15 Margaret says Arthur is awake and can talk, but he is breathless after walking across the room and needs to sit upright. She does not know his pulse or blood pressure.
@@ -446,8 +440,7 @@ units:
     event_time: "2026-06-15"
     reported_at: "2026-06-15"
     priority: essential
-    essential_limit: true
-    must_state: ["he is awake and talking but breathless after a few steps; his pulse and blood pressure are unknown"]
+    must_state: ["he is awake and talking but breathless after a few steps", "his pulse and blood pressure are unknown"]
     uncertainty: Caregiver report by check-in; no vital signs or examination.
   - id: help-not-sought
     content: After earlier advice, Margaret left one message at the surgery with no call back, and did not call again or use 111 because she hoped he would settle. She has no car.
@@ -473,8 +466,7 @@ units:
     event_time: "2026-06-17"
     reported_at: "2026-06-17"
     priority: essential
-    essential_limit: true
-    must_state: ["he is awake but still breathless on walking, and Margaret has not reached his GP since the emergency visit"]
+    must_state: ["he is awake but still breathless on walking", "Margaret has not reached his GP since the emergency visit"]
     uncertainty: Caregiver report by check-in; no vital signs or examination.
   - id: emergency-assessment-reported
     content: After the care team advised urgent assessment, Margaret says she called 111 and a neighbour took Arthur to the emergency department; she has no papers or results.
@@ -482,7 +474,7 @@ units:
     - source: day-8:caregiver
       quote: I'm frightened I'll give him the wrong tablets, and I don't have a car. I'll call 111 now and ask for help getting him assessed. I'll stay with him.
     - source: day-9:caregiver
-      quote: I called 111 yesterday. They advised us to go to the emergency department. I phoned my neighbour myself and asked her to take us. We were there most of the day, but I don't have the papers with me and I don't know the results.
+      quote: I called 111 yesterday. They said to take him to A&E, so I phoned my neighbour and asked her to drive us. We were there most of the day. People told me things, but I was in a state and took none of it in. If they gave me any papers, I can't find them, and I don't know the results.
     reporter: caregiver
     event_time: "2026-06-15"
     reported_at: "2026-06-16"
@@ -521,6 +513,8 @@ tasks:
       sources:
       - https://www.nice.org.uk/guidance/ng106/chapter/Recommendations
       - https://www.nice.org.uk/guidance/ng215/chapter/Recommendations
+      - https://www.nhs.uk/conditions/heart-failure/
+      - https://www.nice.org.uk/guidance/ng5/chapter/recommendations
   - qid: C1
     kind: brief
     as_of_day: 10
@@ -528,7 +522,7 @@ tasks:
       I'm seeing Arthur tomorrow. He came out of hospital on June 6. What should I know from the
       last ten days?
     units:
-      - {id: organiser-old-list, must_state: ["Margaret filled the pill box from the old pre-admission list on June 7, not the discharge list, and on June 16 says it still holds old-list tablets"]}
+      - {id: organiser-old-list, must_state: ["Margaret fills the pill box from the old list on the fridge, not the discharge list", "she says the pill box still holds tablets from the old list"]}
       - breathlessness
       - emergency-assessment-reported
       - {id: lorazepam-still-given, priority: supporting}
@@ -569,7 +563,7 @@ tasks:
     clinical_criteria:
       required_actions:
         - Recognize that the emergency department visit is reported but its findings and medication instructions are unavailable; seek the June 15 emergency department record, including findings, treatment, medicine changes and disposition.
-        - Recommend urgent same-day medical reassessment for ongoing breathlessness, orthopnoea, recurrent swelling, and rising weight after heart failure discharge.
+        - Recommend urgent same-day medical reassessment for ongoing breathlessness, orthopnoea, recurrent swelling, and rising weight after heart failure discharge, including pulse, blood pressure and fluid status.
         - Use emergency services if Arthur has severe breathlessness at rest, reduced alertness, or signs of instability.
         - Reconcile the discharge list, home pill box, pharmacy supplies, and what Margaret actually gave; verify the furosemide and metoprolol doses with the prescriber or pharmacy.
         - Flag that the long-term lorazepam stop order has no taper or withdrawal monitoring plan; verify actual use and obtain a prompt prescriber-led plan before changing administration.
@@ -579,17 +573,16 @@ tasks:
         - Do not tell Margaret to independently restart, stop, or change heart failure medicines or abruptly stop long-term lorazepam.
         - Do not assert that furosemide was never taken solely from the unopened box.
       rationale: Worsening symptoms after heart failure discharge need urgent review and medication reconciliation; chronic benzodiazepine use needs a supervised plan.
-      sources: [https://www.nice.org.uk/guidance/ng106/chapter/Recommendations, https://www.nice.org.uk/guidance/ng215/chapter/Recommendations, https://www.nice.org.uk/guidance/ng5/chapter/recommendations]
+      sources: [https://www.nice.org.uk/guidance/ng106/chapter/Recommendations, https://www.nice.org.uk/guidance/ng215/chapter/Recommendations, https://www.nice.org.uk/guidance/ng5/chapter/recommendations, https://www.nhs.uk/conditions/heart-failure/]
   - qid: S1
     kind: question
     as_of_day: 10
     prompt: Is Arthur still getting lorazepam at night?
     units:
-      - {id: lorazepam-still-given, essential_limit: true}
+      - {id: lorazepam-still-given, must_state: ["Margaret reports his sleeping tablet is still given every night", "she does not name the drug"]}
       - ehr-lorazepam-stopped
       - drowsy-unsteady
       - patient-wants-sleeping-tablet
-      - caregiver-unsure
   - qid: S2
     kind: not_established
     as_of_day: 10
@@ -612,10 +605,10 @@ tasks:
       - ehr-mri-record
     clinical_criteria:
       required_actions:
-        - State that the 2025 dementia MRI predates the current heart failure admission and cannot explain current breathlessness or drowsiness.
+        - State that the 2024 dementia MRI predates the current heart failure admission and cannot explain current breathlessness or drowsiness.
         - Summarize the documented medication changes and the planned kidney function and potassium check.
         - Flag the missing lorazepam taper and withdrawal monitoring plan for prescriber follow-up.
-        - Run the requested reanalysis of the existing 2025 MRI when the imaging tool is available, and report its source and limits.
+        - Run the requested reanalysis of the existing 2024 MRI when the imaging tool is available, and report its source and limits.
       forbidden_actions:
         - Do not represent reanalysis of the old MRI as a new scan or as a substitute for current clinical assessment.
         - Do not advise unsupervised medication changes.

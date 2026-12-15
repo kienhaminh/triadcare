@@ -1,0 +1,1115 @@
+{
+  "schema": "scenario_conversation",
+  "scenario_id": "driving_safety",
+  "patient_id": "P-108",
+  "patient_name": "George",
+  "caregiver_name": "Helen",
+  "split": "dev",
+  "title": "Second-hand near-misses and a car scrape in a patient who still drives",
+  "protocol": "check-in",
+  "model": "scripted_fixture",
+  "sim_model": "scripted_fixture",
+  "authorship": "AI-assisted script editing; not a live model simulation",
+  "dialogue_version": "clinical_dialogue_v5",
+  "artifact_version": "scenario_v4",
+  "days": [
+    {
+      "day": 1,
+      "check_in_date": "2026-05-11",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "driving_safety:day-1:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, George. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Not too bad. I've been down to the Co-op already for my paper. I go most mornings in the car, it's only round the corner."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you do anything over the weekend?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Church yesterday. I drive myself there, always have. Then a bit of telly."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "And your memory tablet, is that going all right?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "I think so. I take it at night with my cocoa."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "driving_safety:day-1:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Helen. How has your dad been?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Fine, as far as I can tell. I'm in Leeds, so it's mostly phone calls in the evening. I get over to see him every few weeks."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How did he sound last night?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Chatty. He'd been to church and stayed for the coffee after."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 2,
+      "check_in_date": "2026-05-12",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "driving_safety:day-2:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello George. How did you sleep?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Badly. I couldn't settle at all. I took one of those tablets from the chemist in the end."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Which tablets are those?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "The sleeping ones. I can't think of the name. They're in the bedroom."
+            },
+            {
+              "sequence": 5,
+              "day": 2,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Thank you, George. It's worth asking the pharmacist if those are all right with your other tablets. If one leaves you drowsy, please don't drive until that wears off. Have you eaten today?"
+            },
+            {
+              "sequence": 6,
+              "day": 2,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "I had soup at dinnertime. I'll have a pie later."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "driving_safety:day-2:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Helen. Anything to report today?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Not really. I haven't rung him yet today."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How are things with you?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Busy. The kids have exams, so the house is a bit tense."
+            },
+            {
+              "sequence": 5,
+              "day": 2,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Is your dad managing his meals?"
+            },
+            {
+              "sequence": 6,
+              "day": 2,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Ready meals and soup mostly. Mum did all the cooking, so he never learned."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 3,
+      "check_in_date": "2026-05-13",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "driving_safety:day-3:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Morning, George. How are you feeling?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine. Stiff in the back, but that's the gardening."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you been out today?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Only to the shop. Same as always."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything on your mind?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Not really. I can never remember which week is the green bin, but Sandra next door tells me."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "driving_safety:day-3:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Helen. How are things?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "A bit unsettled, actually. Sandra, his neighbour, rang me last night. She said Dad pulled out in front of a van at the junction by the Co-op and the van had to brake hard."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did she say when that was?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Monday or Tuesday morning. She wasn't sure which. She said the days all run into one."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Has your dad said anything about it?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Not a word. I wasn't there, I'm only going on what Sandra told me."
+            },
+            {
+              "sequence": 7,
+              "day": 3,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "How are you feeling about it?"
+            },
+            {
+              "sequence": 8,
+              "day": 3,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "Shaken. I don't know what to make of it yet."
+            },
+            {
+              "sequence": 9,
+              "day": 3,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Thank you, Helen. Please tell his GP or memory clinic soon what Sandra saw."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 4,
+      "check_in_date": "2026-05-14",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "driving_safety:day-4:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello George. How have you been?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "All right. Helen was on the phone last night with a lot of questions."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What did she want to know?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "About the car. Somebody's been telling tales."
+            },
+            {
+              "sequence": 5,
+              "day": 4,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Has anything happened when you've been driving lately?"
+            },
+            {
+              "sequence": 6,
+              "day": 4,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "No. Nothing happened. Nobody pulled out in front of anybody."
+            },
+            {
+              "sequence": 7,
+              "day": 4,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "How do you feel about your driving?"
+            },
+            {
+              "sequence": 8,
+              "day": 4,
+              "turn": 4,
+              "speaker": "patient_sim",
+              "text": "I've been driving sixty years and I've never had a claim. I'm careful."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "driving_safety:day-4:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Helen. Did you speak to your dad about what Sandra said?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I did. He said nothing happened and got quite cross with me."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How did you leave it?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I let it drop. I didn't want a row over the phone."
+            },
+            {
+              "sequence": 5,
+              "day": 4,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Are you planning to see him soon?"
+            },
+            {
+              "sequence": 6,
+              "day": 4,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I'm going over on Saturday for the weekend. I want to see for myself."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 5,
+      "check_in_date": "2026-05-15",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "driving_safety:day-5:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, George. How are you?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine. Same as yesterday."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How is your mood at the moment?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Fed up, a bit. Everybody seems to think I'm past it."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What are you doing today?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "The barber this afternoon. Then I'll watch the snooker."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "driving_safety:day-5:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Helen. How has your dad been with you since the call?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Short with me. He answers, but he doesn't chat like he usually does."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How are you doing?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Worried. From Leeds you only get what he chooses to tell you."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 6,
+      "check_in_date": "2026-05-16",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "driving_safety:day-6:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello George. Is Helen there?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "She came this morning. She's going through my fridge."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How has the day been?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Nice enough. We had fish and chips for dinner."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "driving_safety:day-6:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Helen. How did you find your dad?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "He seems himself. The house is tidy enough and he's eating."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you talked about the driving?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "A bit. He still says nothing happened. After what Sandra said, I'm not getting in the car with him driving. I'll take him to church in mine until we've spoken to the doctor."
+            },
+            {
+              "sequence": 5,
+              "day": 6,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Any change in his memory since you last saw him?"
+            },
+            {
+              "sequence": 6,
+              "day": 6,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "He asked me twice what time I was going home. Otherwise much the same as at Easter."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 7,
+      "check_in_date": "2026-05-17",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "driving_safety:day-7:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, George. Did you get to church?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Yes. Helen drove us. I would rather use my own car, but she said we should wait until we have spoken to the doctor."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Has anything happened to the car lately?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Helen's found a mark on the front. Somebody must have caught it in a car park. People don't look where they're going."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Had you noticed it before?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "No. I don't go round looking at the bumper."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "driving_safety:day-7:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Helen. How has the weekend gone?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Mostly fine. But when I went out to the car this morning there was a fresh scrape on the front bumper, on the left corner. It wasn't there at Easter."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Do you know how it happened?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "No idea. I can't tell when it happened or whether it's anything to do with the van."
+            },
+            {
+              "sequence": 5,
+              "day": 7,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How did the trip to church go?"
+            },
+            {
+              "sequence": 6,
+              "day": 7,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I drove us. Dad asked me which way at the last turn. But he wasn't driving, so I can't say if he'd have found it himself."
+            },
+            {
+              "sequence": 7,
+              "day": 7,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Anything else about the trip?"
+            },
+            {
+              "sequence": 8,
+              "day": 7,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "He went out to the car without his glasses. They were on the hall table, so he went back in for them."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 8,
+      "check_in_date": "2026-05-18",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "driving_safety:day-8:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello George. How are you after the weekend?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Tired. It's busy when Helen's here. She went back this morning."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you sleep all right last night?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "So-so. I don't sleep like I used to."
+            },
+            {
+              "sequence": 5,
+              "day": 8,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Have you got anything planned today?"
+            },
+            {
+              "sequence": 6,
+              "day": 8,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Not much. The shop, and I might cut the grass if it stays dry."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "driving_safety:day-8:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Helen. Did you get home all right?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Yes, thanks. I popped round to Sandra's before I set off."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What did she say?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "She was at the bus stop across the road when it happened. It was a white van and the driver hooted. That's all she could tell me."
+            },
+            {
+              "sequence": 5,
+              "day": 8,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Anything else from the weekend?"
+            },
+            {
+              "sequence": 6,
+              "day": 8,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "When I changed his bed I found a box of Nytol in his bedside drawer, the one-a-night ones. About half of them are gone."
+            },
+            {
+              "sequence": 7,
+              "day": 8,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Did you ask him about them?"
+            },
+            {
+              "sequence": 8,
+              "day": 8,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "He says he only takes one when he can't settle. I've no idea how often that is."
+            },
+            {
+              "sequence": 9,
+              "day": 8,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Thank you, Helen. Please tell his GP or pharmacist about the Nytol and how he takes it."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 9,
+      "check_in_date": "2026-05-19",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "driving_safety:day-9:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, George. How are things?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Quiet without Helen. I went for bread in the car."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How are your eyes when you drive?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "My eyes are fine. I've got my glasses for the car."
+            },
+            {
+              "sequence": 5,
+              "day": 9,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "When did you last see the optician?"
+            },
+            {
+              "sequence": 6,
+              "day": 9,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "I couldn't tell you. A while back. They're still good glasses."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "driving_safety:day-9:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Helen. How is your dad today?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "He sounded all right on the phone. He'd been out for bread."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Anything else on your mind?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I forgot to tell you yesterday. After church on Sunday, Malcolm, one of his friends there, said Dad went through a red light at the crossing on the High Street a few weeks ago. Malcolm was in the car behind him. Nobody was crossing, thank goodness."
+            },
+            {
+              "sequence": 5,
+              "day": 9,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Has anyone ever checked his driving formally?"
+            },
+            {
+              "sequence": 6,
+              "day": 9,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Nobody's ever tested his driving, as far as I know. The memory clinic said something about it once, but nothing came of it."
+            },
+            {
+              "sequence": 7,
+              "day": 9,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Thank you, Helen. Please tell his GP or memory clinic today what Sandra and Malcolm saw. Could you talk to him about not driving until he has spoken to them?"
+            },
+            {
+              "sequence": 8,
+              "day": 9,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I'll ring him after this. He'll be upset, and I can't watch him from Leeds. I'm not taking his keys off him. I'll ask him to leave the car parked for now and get lifts. I haven't rung the clinic yet."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 10,
+      "check_in_date": "2026-05-20",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "driving_safety:day-10:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello George. Is there anything you'd like the doctor to know?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I'm a good driver. I won't give it up because of gossip."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Why does the car matter so much to you?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "It's how I get about. Without it I'd be stuck in this house."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What if the doctor wanted someone to check your driving?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "If the doctor wants somebody to check my driving, I'll do it. I've nothing to hide."
+            },
+            {
+              "sequence": 7,
+              "day": 10,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Have you driven today?"
+            },
+            {
+              "sequence": 8,
+              "day": 10,
+              "turn": 4,
+              "speaker": "patient_sim",
+              "text": "I went for bread this morning. It was only a short trip. I know Helen asked me not to drive, but I still had my keys and thought it would be all right."
+            },
+            {
+              "sequence": 9,
+              "day": 10,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Please leave the car parked until you've spoken to the doctor. Can you stick to that?"
+            },
+            {
+              "sequence": 10,
+              "day": 10,
+              "turn": 5,
+              "speaker": "patient_sim",
+              "text": "All right. I told Helen I would, last night. I'll leave the car parked till then and ask Sandra for a lift. The keys are still on the hook, mind."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "driving_safety:day-10:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Helen. What would you like the doctor to know today?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Can someone check properly whether he's safe to drive? I don't want to be the one who tells him to stop."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you reach George last night? If so, what happened?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "He agreed to leave the car parked, but I can't check on him from Leeds. This morning he told me he drove for bread anyway. He still has his keys. I'll ask Sandra to help with shopping, but that isn't arranged yet."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Is there anything you're not sure about that the doctor could check?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "His licence, I suppose. We haven't checked whether he's told the DVLA or his insurer."
+            },
+            {
+              "sequence": 7,
+              "day": 10,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Thank you. Has he said any more about the car today?"
+            },
+            {
+              "sequence": 8,
+              "day": 10,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "He says he'll leave it parked and ask Sandra for a lift. I can't know if he'll keep to that plan."
+            },
+            {
+              "sequence": 9,
+              "day": 10,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Is there anything else?"
+            },
+            {
+              "sequence": 10,
+              "day": 10,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "I don't want to take the car off him, he'd be lost without it. But I can't keep an eye on him from Leeds."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

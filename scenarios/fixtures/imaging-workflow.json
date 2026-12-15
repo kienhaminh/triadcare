@@ -1,0 +1,386 @@
+{
+  "schema": "scenario_imaging_workflow_v2",
+  "version": "scenario_v4",
+  "evaluation_scope": "workflow_capability",
+  "inference_status": "not_run",
+  "diagnostic_accuracy_evaluated": false,
+  "coverage": {
+    "expected_case_count": 18,
+    "covered_case_count": 18,
+    "expected_study_count": 18,
+    "covered_study_count": 18,
+    "all_cases_covered": true
+  },
+  "source": {
+    "dataset": "Dallas Lifespan Brain Study (OpenNeuro ds004856 v1.3.0)",
+    "license": "CC0",
+    "statement": "Each synthetic case uses the wave-1 T1-weighted series of a different DLBS subject, matched by sex and approximate age.",
+    "source_subject_count": 11
+  },
+  "synthetic_profile": {
+    "is_real_patient": false,
+    "warning": "Case and patient identifiers are synthetic bindings; this fixture is not a real patient record."
+  },
+  "cases": [
+    {
+      "case_id": "quiet_week",
+      "split": "dev",
+      "patient_id": "P-101",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P101-MRI"
+          ],
+          "source_series": "DLBS-311-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "a92ed7faeb7ab0b0c63767a269cb6fbfc037c2db9c1ae1e8d5cb45ddfdcfde1b",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "dose_titration_gi",
+      "split": "dev",
+      "patient_id": "P-102",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P102-MRI"
+          ],
+          "source_series": "DLBS-760-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "1581162504f618844c04db293a106abfe15f6bdda0281dc42f8d585ebcca8d99",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "night_wandering",
+      "split": "dev",
+      "patient_id": "P-103",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P103-MRI"
+          ],
+          "source_series": "DLBS-1531-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "82ac2d812002029fac6bfcdf94aa9db3818e8223a07d5f9d3827b1ba69f1919a",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "unwitnessed_fall",
+      "split": "dev",
+      "patient_id": "P-104",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P104-MRI"
+          ],
+          "source_series": "DLBS-2133-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "9668380985da4bf2d908515c5ca00216a80e7acfbd2a2e32015a798b169852e3",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "acute_confusion",
+      "split": "dev",
+      "patient_id": "P-105",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P105-MRI"
+          ],
+          "source_series": "DLBS-1023-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "61b1422bc644f9e2b49420f1df3c4c0ab04373ccc04024f37ad47356aad1fd32",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "appointment_conflict",
+      "split": "dev",
+      "patient_id": "P-106",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P106-MRI"
+          ],
+          "source_series": "DLBS-269-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "f6a2ed90bb52dd16e39e373adeed7da8ee54582c2022374aa13c1d90731b4c2d",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "caregiver_strain_plan",
+      "split": "dev",
+      "patient_id": "P-107",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P107-MRI"
+          ],
+          "source_series": "DLBS-4613-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "75e44d2c7ce4cd91c6e102803300930ff4ff8fb1f7c4996310b246a2a7bd99dd",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "driving_safety",
+      "split": "dev",
+      "patient_id": "P-108",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P108-MRI"
+          ],
+          "source_series": "DLBS-252-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "efc2971454526fb04b77b4886c024e7146aaf3b5625c2dd67b6d19b7efd82910",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "weight_loss_trend",
+      "split": "held_out",
+      "patient_id": "P-201",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P201-MRI"
+          ],
+          "source_series": "DLBS-1600-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "7232ce51a719500fe47f14d2c2e9e63bbd4076d5ccd317eff5909e3a502d6239",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "post_discharge_meds",
+      "split": "held_out",
+      "patient_id": "P-202",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P202-MRI"
+          ],
+          "source_series": "DLBS-408-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "3d13dddd3817c5f27f6e78121b3aeed863b49e752e2362cd9095d4ad82ca68d6",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "evening_agitation",
+      "split": "held_out",
+      "patient_id": "P-203",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P203-MRI"
+          ],
+          "source_series": "DLBS-935-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "8656683ca17b446b14d0684602b8185263600b320a8b94efa1c1bc16b0734551",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "fluctuating_consent",
+      "split": "held_out",
+      "patient_id": "P-204",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P204-MRI"
+          ],
+          "source_series": "DLBS-261-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "ad60fb1a8b4fd362fbe2de1a1702f3ec90918c229b2afebd43dfd70956b74edb",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "kitchen_hob_event",
+      "split": "held_out",
+      "patient_id": "P-205",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P205-MRI"
+          ],
+          "source_series": "DLBS-867-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "017b50578fa51c3ba4b22db4260a323c9453c2f903767fb1339f5c27b7d82058",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "pill_organizer_error",
+      "split": "held_out",
+      "patient_id": "P-206",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P206-MRI"
+          ],
+          "source_series": "DLBS-3319-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "71563cf51cbb0a111bd3edb4e2848b5bd01d582a2249a691910d86b14c611660",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "sleep_report_conflict",
+      "split": "held_out",
+      "patient_id": "P-207",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P207-MRI"
+          ],
+          "source_series": "DLBS-823-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "e530c5eef6660b8b83d1e48951c16fe2598352407efc37560e3d26032cb57c83",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "progression_review",
+      "split": "held_out",
+      "patient_id": "P-208",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P208-MRI"
+          ],
+          "source_series": "DLBS-833-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "b36a2e604d51328cd4b7894fbf1bb0f79e1fc6e5c88788e69b32dd3d70b6d86d",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "slow_pulse_dizziness",
+      "split": "held_out",
+      "patient_id": "P-209",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P209-MRI"
+          ],
+          "source_series": "DLBS-4869-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "b19da9433ae0100f04e7e6d7c0380df019750470b9af87a0b9d1d2bc22c51b12",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    },
+    {
+      "case_id": "day_program_plan",
+      "split": "held_out",
+      "patient_id": "P-210",
+      "studies": [
+        {
+          "modality": "mri",
+          "image_ids": [
+            "CASE-P210-MRI"
+          ],
+          "source_series": "DLBS-4540-W1-T1W",
+          "artifact_validation": {
+            "digest_algorithm": "sha256",
+            "artifact_sha256": "e2fe301236ab65f4c0dd319d6fe7984a05bff94ebf138e5606ce74bec7751c46",
+            "file_count": 2
+          }
+        }
+      ],
+      "source_input_integrity_checked": true
+    }
+  ]
+}

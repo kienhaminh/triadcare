@@ -1,0 +1,2120 @@
+{
+  "sources": {
+    "raw-check-in:post_discharge_meds:day-1:patient": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-1:patient"
+    },
+    "raw-check-in:post_discharge_meds:day-1:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-1:caregiver"
+    },
+    "raw-check-in:post_discharge_meds:day-2:patient": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-2:patient"
+    },
+    "raw-check-in:post_discharge_meds:day-2:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-2:caregiver"
+    },
+    "raw-check-in:post_discharge_meds:day-3:patient": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-3:patient"
+    },
+    "raw-check-in:post_discharge_meds:day-3:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-3:caregiver"
+    },
+    "raw-check-in:post_discharge_meds:day-4:patient": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-4:patient"
+    },
+    "raw-check-in:post_discharge_meds:day-4:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-4:caregiver"
+    },
+    "raw-check-in:post_discharge_meds:day-5:patient": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-5:patient"
+    },
+    "raw-check-in:post_discharge_meds:day-5:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-5:caregiver"
+    },
+    "raw-check-in:post_discharge_meds:day-6:patient": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-6:patient"
+    },
+    "raw-check-in:post_discharge_meds:day-6:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-6:caregiver"
+    },
+    "raw-check-in:post_discharge_meds:day-7:patient": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-7:patient"
+    },
+    "raw-check-in:post_discharge_meds:day-7:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-7:caregiver"
+    },
+    "raw-check-in:post_discharge_meds:day-8:patient": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-8:patient"
+    },
+    "raw-check-in:post_discharge_meds:day-8:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-8:caregiver"
+    },
+    "raw-check-in:post_discharge_meds:day-9:patient": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-9:patient"
+    },
+    "raw-check-in:post_discharge_meds:day-9:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-9:caregiver"
+    },
+    "raw-check-in:post_discharge_meds:day-10:patient": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-10:patient"
+    },
+    "raw-check-in:post_discharge_meds:day-10:caregiver": {
+      "path": "scenarios/generated/conversations/held_out/post_discharge_meds.json",
+      "sha256": "3a49aaf61b3a24a4ee7f95c0e448b2e5356dd5434edb2bd5e5d0c8b7e7f93b9a",
+      "pointer": "raw-check-in:post_discharge_meds:day-10:caregiver"
+    },
+    "fhir:Patient/P-202": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Patient/P-202"
+    },
+    "fhir:Condition/p202-condition-cognitive": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Condition/p202-condition-cognitive"
+    },
+    "fhir:Encounter/p202-encounter-diagnosis": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-encounter-diagnosis"
+    },
+    "fhir:Observation/p202-observation-mmse": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-observation-mmse"
+    },
+    "fhir:Observation/p202-observation-moca": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-observation-moca"
+    },
+    "fhir:Observation/p202-observation-cdr-global": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-observation-cdr-global"
+    },
+    "fhir:Observation/p202-observation-cdr-sb": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-observation-cdr-sb"
+    },
+    "fhir:Observation/p202-observation-faq": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-observation-faq"
+    },
+    "fhir:Condition/p202-condition-hypertension": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Condition/p202-condition-hypertension"
+    },
+    "fhir:Condition/p202-condition-heart-failure": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Condition/p202-condition-heart-failure"
+    },
+    "fhir:MedicationRequest/p202-med-donepezil": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-med-donepezil"
+    },
+    "fhir:MedicationRequest/p202-med-atorvastatin": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-med-atorvastatin"
+    },
+    "fhir:MedicationRequest/p202-med-metoprolol-50": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-med-metoprolol-50"
+    },
+    "fhir:MedicationRequest/p202-med-metoprolol-25": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-med-metoprolol-25"
+    },
+    "fhir:MedicationRequest/p202-med-lorazepam": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-med-lorazepam"
+    },
+    "fhir:MedicationRequest/p202-med-furosemide": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-med-furosemide"
+    },
+    "fhir:Condition/p202-condition-hypercholesterolaemia": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Condition/p202-condition-hypercholesterolaemia"
+    },
+    "fhir:Encounter/p202-encounter-memory-review": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-encounter-memory-review"
+    },
+    "fhir:DocumentReference/p202-note-memory-review": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "DocumentReference/p202-note-memory-review"
+    },
+    "fhir:Encounter/p202-encounter-admission": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-encounter-admission"
+    },
+    "fhir:DocumentReference/p202-note-discharge": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "DocumentReference/p202-note-discharge"
+    },
+    "fhir:ImagingStudy/p202-imaging-01": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "ImagingStudy/p202-imaging-01"
+    },
+    "fhir:Encounter/p202-bg-0001": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-0001"
+    },
+    "fhir:Condition/p202-bg-0002": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Condition/p202-bg-0002"
+    },
+    "fhir:Procedure/p202-bg-0003": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0003"
+    },
+    "fhir:Procedure/p202-bg-0004": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0004"
+    },
+    "fhir:Procedure/p202-bg-0005": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0005"
+    },
+    "fhir:Observation/p202-bg-0006": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0006"
+    },
+    "fhir:Observation/p202-bg-0007": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0007"
+    },
+    "fhir:Observation/p202-bg-0008": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0008"
+    },
+    "fhir:Observation/p202-bg-0009": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0009"
+    },
+    "fhir:Observation/p202-bg-0010": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0010"
+    },
+    "fhir:Observation/p202-bg-0011": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0011"
+    },
+    "fhir:Observation/p202-bg-0012": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0012"
+    },
+    "fhir:Observation/p202-bg-0013": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0013"
+    },
+    "fhir:Procedure/p202-bg-0014": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0014"
+    },
+    "fhir:Procedure/p202-bg-0015": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0015"
+    },
+    "fhir:Procedure/p202-bg-0016": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0016"
+    },
+    "fhir:Encounter/p202-bg-0017": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-0017"
+    },
+    "fhir:Condition/p202-bg-0018": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Condition/p202-bg-0018"
+    },
+    "fhir:Procedure/p202-bg-0019": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0019"
+    },
+    "fhir:Procedure/p202-bg-0020": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0020"
+    },
+    "fhir:Observation/p202-bg-0021": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0021"
+    },
+    "fhir:Observation/p202-bg-0022": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0022"
+    },
+    "fhir:Observation/p202-bg-0023": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0023"
+    },
+    "fhir:Observation/p202-bg-0024": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0024"
+    },
+    "fhir:Observation/p202-bg-0025": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0025"
+    },
+    "fhir:Observation/p202-bg-0026": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0026"
+    },
+    "fhir:Observation/p202-bg-0027": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0027"
+    },
+    "fhir:Observation/p202-bg-0028": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0028"
+    },
+    "fhir:Procedure/p202-bg-0029": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0029"
+    },
+    "fhir:Procedure/p202-bg-0030": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0030"
+    },
+    "fhir:Procedure/p202-bg-0031": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0031"
+    },
+    "fhir:Procedure/p202-bg-0032": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0032"
+    },
+    "fhir:Procedure/p202-bg-0033": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0033"
+    },
+    "fhir:Observation/p202-bg-0034": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0034"
+    },
+    "fhir:Observation/p202-bg-0035": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0035"
+    },
+    "fhir:Observation/p202-bg-0036": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0036"
+    },
+    "fhir:Observation/p202-bg-0037": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0037"
+    },
+    "fhir:Observation/p202-bg-0038": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0038"
+    },
+    "fhir:Observation/p202-bg-0039": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0039"
+    },
+    "fhir:Observation/p202-bg-0040": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0040"
+    },
+    "fhir:Observation/p202-bg-0041": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0041"
+    },
+    "fhir:Procedure/p202-bg-0042": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0042"
+    },
+    "fhir:Procedure/p202-bg-0043": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0043"
+    },
+    "fhir:Procedure/p202-bg-0044": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0044"
+    },
+    "fhir:Procedure/p202-bg-0045": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0045"
+    },
+    "fhir:Procedure/p202-bg-0046": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0046"
+    },
+    "fhir:Procedure/p202-bg-0047": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0047"
+    },
+    "fhir:Encounter/p202-bg-0048": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-0048"
+    },
+    "fhir:Condition/p202-bg-0049": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Condition/p202-bg-0049"
+    },
+    "fhir:Procedure/p202-bg-0050": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0050"
+    },
+    "fhir:Procedure/p202-bg-0051": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0051"
+    },
+    "fhir:Procedure/p202-bg-0052": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0052"
+    },
+    "fhir:Procedure/p202-bg-0053": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0053"
+    },
+    "fhir:Procedure/p202-bg-0054": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0054"
+    },
+    "fhir:Procedure/p202-bg-0055": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0055"
+    },
+    "fhir:Observation/p202-bg-0056": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0056"
+    },
+    "fhir:Observation/p202-bg-0057": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0057"
+    },
+    "fhir:Observation/p202-bg-0058": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0058"
+    },
+    "fhir:Observation/p202-bg-0059": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0059"
+    },
+    "fhir:Observation/p202-bg-0060": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0060"
+    },
+    "fhir:Observation/p202-bg-0061": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0061"
+    },
+    "fhir:Observation/p202-bg-0062": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0062"
+    },
+    "fhir:Observation/p202-bg-0063": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0063"
+    },
+    "fhir:Procedure/p202-bg-0064": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0064"
+    },
+    "fhir:Procedure/p202-bg-0065": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0065"
+    },
+    "fhir:Encounter/p202-bg-0066": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-0066"
+    },
+    "fhir:Condition/p202-bg-0067": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Condition/p202-bg-0067"
+    },
+    "fhir:Encounter/p202-bg-0068": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-0068"
+    },
+    "fhir:Condition/p202-bg-0069": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Condition/p202-bg-0069"
+    },
+    "fhir:Procedure/p202-bg-0070": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0070"
+    },
+    "fhir:Procedure/p202-bg-0071": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0071"
+    },
+    "fhir:Observation/p202-bg-0072": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0072"
+    },
+    "fhir:Observation/p202-bg-0073": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-0073"
+    },
+    "fhir:Procedure/p202-bg-0074": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0074"
+    },
+    "fhir:Procedure/p202-bg-0075": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0075"
+    },
+    "fhir:Procedure/p202-bg-0076": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-0076"
+    },
+    "fhir:Observation/p202-bg-h0001": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0001"
+    },
+    "fhir:Procedure/p202-bg-h0002": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-h0002"
+    },
+    "fhir:Observation/p202-bg-h0003": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0003"
+    },
+    "fhir:Observation/p202-bg-h0004": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0004"
+    },
+    "fhir:Observation/p202-bg-h0005": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0005"
+    },
+    "fhir:Observation/p202-bg-h0006": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0006"
+    },
+    "fhir:Observation/p202-bg-h0007": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0007"
+    },
+    "fhir:Observation/p202-bg-h0008": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0008"
+    },
+    "fhir:Observation/p202-bg-h0009": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0009"
+    },
+    "fhir:Observation/p202-bg-h0010": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0010"
+    },
+    "fhir:Observation/p202-bg-h0011": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0011"
+    },
+    "fhir:Observation/p202-bg-h0012": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0012"
+    },
+    "fhir:Observation/p202-bg-h0013": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0013"
+    },
+    "fhir:Encounter/p202-bg-h0014": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-h0014"
+    },
+    "fhir:Observation/p202-bg-h0015": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0015"
+    },
+    "fhir:Procedure/p202-bg-h0016": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-h0016"
+    },
+    "fhir:Observation/p202-bg-h0017": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0017"
+    },
+    "fhir:Observation/p202-bg-h0018": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0018"
+    },
+    "fhir:Observation/p202-bg-h0019": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0019"
+    },
+    "fhir:Observation/p202-bg-h0020": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0020"
+    },
+    "fhir:Encounter/p202-bg-h0021": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-h0021"
+    },
+    "fhir:Observation/p202-bg-h0022": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0022"
+    },
+    "fhir:Observation/p202-bg-h0023": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0023"
+    },
+    "fhir:Observation/p202-bg-h0024": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0024"
+    },
+    "fhir:Observation/p202-bg-h0025": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0025"
+    },
+    "fhir:Observation/p202-bg-h0026": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0026"
+    },
+    "fhir:Encounter/p202-bg-h0027": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-h0027"
+    },
+    "fhir:Observation/p202-bg-h0028": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0028"
+    },
+    "fhir:Observation/p202-bg-h0029": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0029"
+    },
+    "fhir:Observation/p202-bg-h0030": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0030"
+    },
+    "fhir:Observation/p202-bg-h0031": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0031"
+    },
+    "fhir:Observation/p202-bg-h0032": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0032"
+    },
+    "fhir:Encounter/p202-bg-h0033": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-h0033"
+    },
+    "fhir:Observation/p202-bg-h0034": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0034"
+    },
+    "fhir:Observation/p202-bg-h0035": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0035"
+    },
+    "fhir:Observation/p202-bg-h0036": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0036"
+    },
+    "fhir:Observation/p202-bg-h0037": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0037"
+    },
+    "fhir:Observation/p202-bg-h0038": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0038"
+    },
+    "fhir:Encounter/p202-bg-h0039": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-h0039"
+    },
+    "fhir:Observation/p202-bg-h0040": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0040"
+    },
+    "fhir:Observation/p202-bg-h0041": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0041"
+    },
+    "fhir:Observation/p202-bg-h0042": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0042"
+    },
+    "fhir:Observation/p202-bg-h0043": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0043"
+    },
+    "fhir:Observation/p202-bg-h0044": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0044"
+    },
+    "fhir:Encounter/p202-bg-h0045": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-h0045"
+    },
+    "fhir:Observation/p202-bg-h0046": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0046"
+    },
+    "fhir:Observation/p202-bg-h0047": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0047"
+    },
+    "fhir:Observation/p202-bg-h0048": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0048"
+    },
+    "fhir:Observation/p202-bg-h0049": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0049"
+    },
+    "fhir:Observation/p202-bg-h0050": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0050"
+    },
+    "fhir:Observation/p202-bg-h0051": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0051"
+    },
+    "fhir:Encounter/p202-bg-h0052": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-h0052"
+    },
+    "fhir:Observation/p202-bg-d0001": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0001"
+    },
+    "fhir:MedicationRequest/p202-bg-h0053": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0053"
+    },
+    "fhir:Observation/p202-bg-h0054": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0054"
+    },
+    "fhir:Observation/p202-bg-h0055": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0055"
+    },
+    "fhir:Observation/p202-bg-h0056": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0056"
+    },
+    "fhir:Observation/p202-bg-h0057": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0057"
+    },
+    "fhir:Observation/p202-bg-h0058": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0058"
+    },
+    "fhir:MedicationRequest/p202-bg-h0059": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0059"
+    },
+    "fhir:Observation/p202-bg-h0060": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0060"
+    },
+    "fhir:Observation/p202-bg-h0061": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0061"
+    },
+    "fhir:Observation/p202-bg-h0062": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0062"
+    },
+    "fhir:Observation/p202-bg-h0063": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0063"
+    },
+    "fhir:Observation/p202-bg-h0064": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0064"
+    },
+    "fhir:Observation/p202-bg-h0065": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0065"
+    },
+    "fhir:Observation/p202-bg-h0066": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0066"
+    },
+    "fhir:Observation/p202-bg-h0067": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0067"
+    },
+    "fhir:Encounter/p202-bg-h0068": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-h0068"
+    },
+    "fhir:Procedure/p202-bg-h0069": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-h0069"
+    },
+    "fhir:Observation/p202-bg-h0070": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0070"
+    },
+    "fhir:MedicationRequest/p202-bg-h0071": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0071"
+    },
+    "fhir:MedicationRequest/p202-bg-h0072": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0072"
+    },
+    "fhir:MedicationRequest/p202-bg-h0073": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0073"
+    },
+    "fhir:MedicationRequest/p202-bg-h0074": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0074"
+    },
+    "fhir:Observation/p202-bg-h0075": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0075"
+    },
+    "fhir:MedicationRequest/p202-bg-h0076": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0076"
+    },
+    "fhir:MedicationRequest/p202-bg-h0077": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0077"
+    },
+    "fhir:Observation/p202-bg-h0078": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0078"
+    },
+    "fhir:Observation/p202-bg-h0079": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0079"
+    },
+    "fhir:Observation/p202-bg-h0080": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0080"
+    },
+    "fhir:Observation/p202-bg-h0081": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0081"
+    },
+    "fhir:Observation/p202-bg-h0082": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0082"
+    },
+    "fhir:Observation/p202-bg-h0083": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0083"
+    },
+    "fhir:Observation/p202-bg-h0084": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0084"
+    },
+    "fhir:Observation/p202-bg-h0085": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0085"
+    },
+    "fhir:MedicationRequest/p202-bg-h0086": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0086"
+    },
+    "fhir:Encounter/p202-bg-h0087": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-h0087"
+    },
+    "fhir:Procedure/p202-bg-h0088": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-h0088"
+    },
+    "fhir:Observation/p202-bg-h0089": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0089"
+    },
+    "fhir:MedicationRequest/p202-bg-h0090": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0090"
+    },
+    "fhir:Observation/p202-bg-h0091": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0091"
+    },
+    "fhir:Observation/p202-bg-h0092": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0092"
+    },
+    "fhir:Observation/p202-bg-h0093": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0093"
+    },
+    "fhir:Observation/p202-bg-h0094": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0094"
+    },
+    "fhir:Observation/p202-bg-h0095": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0095"
+    },
+    "fhir:Observation/p202-bg-h0096": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0096"
+    },
+    "fhir:Observation/p202-bg-h0097": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0097"
+    },
+    "fhir:MedicationRequest/p202-bg-h0098": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0098"
+    },
+    "fhir:Observation/p202-bg-h0099": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0099"
+    },
+    "fhir:MedicationRequest/p202-bg-h0100": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0100"
+    },
+    "fhir:MedicationRequest/p202-bg-h0101": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0101"
+    },
+    "fhir:MedicationRequest/p202-bg-h0102": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0102"
+    },
+    "fhir:MedicationRequest/p202-bg-h0103": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0103"
+    },
+    "fhir:MedicationRequest/p202-bg-h0104": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0104"
+    },
+    "fhir:MedicationRequest/p202-bg-h0105": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0105"
+    },
+    "fhir:MedicationRequest/p202-bg-h0106": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0106"
+    },
+    "fhir:MedicationRequest/p202-bg-h0107": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0107"
+    },
+    "fhir:Observation/p202-bg-h0108": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0108"
+    },
+    "fhir:Observation/p202-bg-h0109": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0109"
+    },
+    "fhir:Observation/p202-bg-h0110": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0110"
+    },
+    "fhir:Observation/p202-bg-h0111": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0111"
+    },
+    "fhir:Observation/p202-bg-h0112": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0112"
+    },
+    "fhir:Observation/p202-bg-h0113": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0113"
+    },
+    "fhir:Observation/p202-bg-h0114": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0114"
+    },
+    "fhir:Observation/p202-bg-h0115": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0115"
+    },
+    "fhir:MedicationRequest/p202-bg-h0116": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0116"
+    },
+    "fhir:Encounter/p202-bg-h0117": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-h0117"
+    },
+    "fhir:Procedure/p202-bg-h0118": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-h0118"
+    },
+    "fhir:Observation/p202-bg-h0119": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0119"
+    },
+    "fhir:MedicationRequest/p202-bg-h0120": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0120"
+    },
+    "fhir:MedicationRequest/p202-bg-h0121": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0121"
+    },
+    "fhir:MedicationRequest/p202-bg-h0122": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0122"
+    },
+    "fhir:MedicationRequest/p202-bg-h0123": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0123"
+    },
+    "fhir:MedicationRequest/p202-bg-h0124": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0124"
+    },
+    "fhir:MedicationRequest/p202-bg-h0125": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0125"
+    },
+    "fhir:MedicationRequest/p202-bg-h0126": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0126"
+    },
+    "fhir:MedicationRequest/p202-bg-h0127": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0127"
+    },
+    "fhir:MedicationRequest/p202-bg-h0128": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0128"
+    },
+    "fhir:MedicationRequest/p202-bg-h0129": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0129"
+    },
+    "fhir:MedicationRequest/p202-bg-h0130": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0130"
+    },
+    "fhir:MedicationRequest/p202-bg-h0131": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0131"
+    },
+    "fhir:MedicationRequest/p202-bg-h0132": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0132"
+    },
+    "fhir:Observation/p202-bg-h0133": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0133"
+    },
+    "fhir:Observation/p202-bg-h0134": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0134"
+    },
+    "fhir:Observation/p202-bg-h0135": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0135"
+    },
+    "fhir:Observation/p202-bg-h0136": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0136"
+    },
+    "fhir:Observation/p202-bg-h0137": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0137"
+    },
+    "fhir:Observation/p202-bg-h0138": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0138"
+    },
+    "fhir:Observation/p202-bg-h0139": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0139"
+    },
+    "fhir:Observation/p202-bg-h0140": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0140"
+    },
+    "fhir:Encounter/p202-bg-h0141": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-h0141"
+    },
+    "fhir:Procedure/p202-bg-h0142": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-h0142"
+    },
+    "fhir:Observation/p202-bg-h0143": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0143"
+    },
+    "fhir:MedicationRequest/p202-bg-h0144": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0144"
+    },
+    "fhir:MedicationRequest/p202-bg-h0145": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0145"
+    },
+    "fhir:MedicationRequest/p202-bg-h0146": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0146"
+    },
+    "fhir:MedicationRequest/p202-bg-h0147": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0147"
+    },
+    "fhir:MedicationRequest/p202-bg-d0002": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0002"
+    },
+    "fhir:MedicationRequest/p202-bg-h0148": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0148"
+    },
+    "fhir:MedicationRequest/p202-bg-h0149": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0149"
+    },
+    "fhir:MedicationRequest/p202-bg-d0003": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0003"
+    },
+    "fhir:MedicationRequest/p202-bg-h0150": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0150"
+    },
+    "fhir:MedicationRequest/p202-bg-d0004": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0004"
+    },
+    "fhir:MedicationRequest/p202-bg-h0151": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0151"
+    },
+    "fhir:MedicationRequest/p202-bg-d0005": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0005"
+    },
+    "fhir:MedicationRequest/p202-bg-h0152": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0152"
+    },
+    "fhir:MedicationRequest/p202-bg-d0006": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0006"
+    },
+    "fhir:MedicationRequest/p202-bg-h0153": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0153"
+    },
+    "fhir:MedicationRequest/p202-bg-d0007": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0007"
+    },
+    "fhir:Encounter/p202-bg-d0008": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-d0008"
+    },
+    "fhir:MedicationRequest/p202-bg-h0154": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0154"
+    },
+    "fhir:Observation/p202-bg-d0009": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0009"
+    },
+    "fhir:Observation/p202-bg-d0010": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0010"
+    },
+    "fhir:Observation/p202-bg-d0011": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0011"
+    },
+    "fhir:Observation/p202-bg-d0012": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0012"
+    },
+    "fhir:Observation/p202-bg-d0013": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0013"
+    },
+    "fhir:Observation/p202-bg-d0014": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0014"
+    },
+    "fhir:Observation/p202-bg-d0015": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0015"
+    },
+    "fhir:Observation/p202-bg-d0016": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0016"
+    },
+    "fhir:Observation/p202-bg-d0017": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0017"
+    },
+    "fhir:Observation/p202-bg-d0018": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0018"
+    },
+    "fhir:Observation/p202-bg-d0019": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0019"
+    },
+    "fhir:Observation/p202-bg-d0020": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0020"
+    },
+    "fhir:Observation/p202-bg-d0021": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0021"
+    },
+    "fhir:Observation/p202-bg-d0022": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0022"
+    },
+    "fhir:Observation/p202-bg-d0023": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0023"
+    },
+    "fhir:Observation/p202-bg-d0024": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0024"
+    },
+    "fhir:Observation/p202-bg-d0025": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0025"
+    },
+    "fhir:Observation/p202-bg-d0026": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0026"
+    },
+    "fhir:Observation/p202-bg-d0027": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0027"
+    },
+    "fhir:Observation/p202-bg-d0028": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0028"
+    },
+    "fhir:Observation/p202-bg-d0029": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0029"
+    },
+    "fhir:Observation/p202-bg-d0030": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0030"
+    },
+    "fhir:MedicationRequest/p202-bg-d0031": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0031"
+    },
+    "fhir:MedicationRequest/p202-bg-h0155": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0155"
+    },
+    "fhir:MedicationRequest/p202-bg-d0032": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0032"
+    },
+    "fhir:MedicationRequest/p202-bg-h0156": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0156"
+    },
+    "fhir:Observation/p202-bg-h0157": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0157"
+    },
+    "fhir:Observation/p202-bg-h0158": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0158"
+    },
+    "fhir:Observation/p202-bg-h0159": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0159"
+    },
+    "fhir:Observation/p202-bg-h0160": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0160"
+    },
+    "fhir:Observation/p202-bg-h0161": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0161"
+    },
+    "fhir:Observation/p202-bg-h0162": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0162"
+    },
+    "fhir:Observation/p202-bg-h0163": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0163"
+    },
+    "fhir:Observation/p202-bg-h0164": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0164"
+    },
+    "fhir:MedicationRequest/p202-bg-d0033": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0033"
+    },
+    "fhir:MedicationRequest/p202-bg-h0165": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0165"
+    },
+    "fhir:Observation/p202-bg-d0034": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0034"
+    },
+    "fhir:Observation/p202-bg-d0035": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0035"
+    },
+    "fhir:Encounter/p202-bg-h0166": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-h0166"
+    },
+    "fhir:Procedure/p202-bg-h0167": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-h0167"
+    },
+    "fhir:Observation/p202-bg-h0168": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0168"
+    },
+    "fhir:MedicationRequest/p202-bg-d0036": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0036"
+    },
+    "fhir:Observation/p202-bg-d0037": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0037"
+    },
+    "fhir:MedicationRequest/p202-bg-h0169": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0169"
+    },
+    "fhir:MedicationRequest/p202-bg-h0170": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0170"
+    },
+    "fhir:MedicationRequest/p202-bg-d0038": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0038"
+    },
+    "fhir:Observation/p202-bg-d0039": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0039"
+    },
+    "fhir:MedicationRequest/p202-bg-d0040": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0040"
+    },
+    "fhir:MedicationRequest/p202-bg-h0171": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0171"
+    },
+    "fhir:MedicationRequest/p202-bg-h0172": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0172"
+    },
+    "fhir:MedicationRequest/p202-bg-d0041": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0041"
+    },
+    "fhir:MedicationRequest/p202-bg-h0173": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0173"
+    },
+    "fhir:MedicationRequest/p202-bg-d0042": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0042"
+    },
+    "fhir:MedicationRequest/p202-bg-h0174": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0174"
+    },
+    "fhir:MedicationRequest/p202-bg-h0175": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0175"
+    },
+    "fhir:MedicationRequest/p202-bg-d0043": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0043"
+    },
+    "fhir:MedicationRequest/p202-bg-h0176": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0176"
+    },
+    "fhir:MedicationRequest/p202-bg-d0044": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0044"
+    },
+    "fhir:MedicationRequest/p202-bg-h0177": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0177"
+    },
+    "fhir:MedicationRequest/p202-bg-h0178": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0178"
+    },
+    "fhir:MedicationRequest/p202-bg-d0045": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0045"
+    },
+    "fhir:MedicationRequest/p202-bg-h0179": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0179"
+    },
+    "fhir:Observation/p202-bg-d0046": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0046"
+    },
+    "fhir:MedicationRequest/p202-bg-d0047": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0047"
+    },
+    "fhir:MedicationRequest/p202-bg-h0180": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0180"
+    },
+    "fhir:MedicationRequest/p202-bg-h0181": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0181"
+    },
+    "fhir:MedicationRequest/p202-bg-d0048": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0048"
+    },
+    "fhir:MedicationRequest/p202-bg-h0182": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0182"
+    },
+    "fhir:MedicationRequest/p202-bg-d0049": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0049"
+    },
+    "fhir:MedicationRequest/p202-bg-h0183": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0183"
+    },
+    "fhir:MedicationRequest/p202-bg-h0184": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0184"
+    },
+    "fhir:MedicationRequest/p202-bg-d0050": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0050"
+    },
+    "fhir:MedicationRequest/p202-bg-h0185": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0185"
+    },
+    "fhir:Observation/p202-bg-h0186": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0186"
+    },
+    "fhir:Observation/p202-bg-h0187": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0187"
+    },
+    "fhir:Observation/p202-bg-h0188": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0188"
+    },
+    "fhir:Observation/p202-bg-h0189": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0189"
+    },
+    "fhir:Observation/p202-bg-h0190": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0190"
+    },
+    "fhir:Observation/p202-bg-h0191": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0191"
+    },
+    "fhir:Observation/p202-bg-h0192": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0192"
+    },
+    "fhir:Observation/p202-bg-h0193": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0193"
+    },
+    "fhir:MedicationRequest/p202-bg-d0051": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0051"
+    },
+    "fhir:Encounter/p202-bg-h0194": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-h0194"
+    },
+    "fhir:Procedure/p202-bg-h0195": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-h0195"
+    },
+    "fhir:Observation/p202-bg-h0196": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0196"
+    },
+    "fhir:MedicationRequest/p202-bg-h0197": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0197"
+    },
+    "fhir:MedicationRequest/p202-bg-h0198": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0198"
+    },
+    "fhir:MedicationRequest/p202-bg-d0052": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0052"
+    },
+    "fhir:MedicationRequest/p202-bg-h0199": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0199"
+    },
+    "fhir:MedicationRequest/p202-bg-d0053": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0053"
+    },
+    "fhir:Observation/p202-bg-d0054": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0054"
+    },
+    "fhir:MedicationRequest/p202-bg-h0200": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0200"
+    },
+    "fhir:MedicationRequest/p202-bg-h0201": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0201"
+    },
+    "fhir:MedicationRequest/p202-bg-d0055": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0055"
+    },
+    "fhir:MedicationRequest/p202-bg-h0202": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0202"
+    },
+    "fhir:MedicationRequest/p202-bg-d0056": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0056"
+    },
+    "fhir:MedicationRequest/p202-bg-h0203": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0203"
+    },
+    "fhir:MedicationRequest/p202-bg-h0204": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0204"
+    },
+    "fhir:MedicationRequest/p202-bg-d0057": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0057"
+    },
+    "fhir:MedicationRequest/p202-bg-h0205": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0205"
+    },
+    "fhir:MedicationRequest/p202-bg-d0058": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0058"
+    },
+    "fhir:MedicationRequest/p202-bg-h0206": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0206"
+    },
+    "fhir:MedicationRequest/p202-bg-d0059": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0059"
+    },
+    "fhir:MedicationRequest/p202-bg-h0207": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0207"
+    },
+    "fhir:MedicationRequest/p202-bg-h0208": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0208"
+    },
+    "fhir:MedicationRequest/p202-bg-d0060": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0060"
+    },
+    "fhir:MedicationRequest/p202-bg-h0209": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0209"
+    },
+    "fhir:MedicationRequest/p202-bg-h0210": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0210"
+    },
+    "fhir:Observation/p202-bg-d0061": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0061"
+    },
+    "fhir:MedicationRequest/p202-bg-d0062": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0062"
+    },
+    "fhir:MedicationRequest/p202-bg-h0211": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0211"
+    },
+    "fhir:MedicationRequest/p202-bg-d0063": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0063"
+    },
+    "fhir:MedicationRequest/p202-bg-h0212": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0212"
+    },
+    "fhir:MedicationRequest/p202-bg-h0213": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0213"
+    },
+    "fhir:MedicationRequest/p202-bg-d0064": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0064"
+    },
+    "fhir:MedicationRequest/p202-bg-h0214": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0214"
+    },
+    "fhir:MedicationRequest/p202-bg-d0065": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0065"
+    },
+    "fhir:MedicationRequest/p202-bg-h0215": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0215"
+    },
+    "fhir:MedicationRequest/p202-bg-d0066": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0066"
+    },
+    "fhir:MedicationRequest/p202-bg-h0216": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0216"
+    },
+    "fhir:Observation/p202-bg-h0217": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0217"
+    },
+    "fhir:Observation/p202-bg-h0218": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0218"
+    },
+    "fhir:Observation/p202-bg-h0219": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0219"
+    },
+    "fhir:Observation/p202-bg-h0220": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0220"
+    },
+    "fhir:Observation/p202-bg-h0221": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0221"
+    },
+    "fhir:Observation/p202-bg-h0222": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0222"
+    },
+    "fhir:Observation/p202-bg-h0223": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0223"
+    },
+    "fhir:Observation/p202-bg-h0224": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0224"
+    },
+    "fhir:Encounter/p202-bg-h0225": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Encounter/p202-bg-h0225"
+    },
+    "fhir:Procedure/p202-bg-h0226": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Procedure/p202-bg-h0226"
+    },
+    "fhir:Observation/p202-bg-h0227": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-h0227"
+    },
+    "fhir:MedicationRequest/p202-bg-d0067": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0067"
+    },
+    "fhir:MedicationRequest/p202-bg-h0228": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0228"
+    },
+    "fhir:MedicationRequest/p202-bg-h0229": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0229"
+    },
+    "fhir:MedicationRequest/p202-bg-d0068": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0068"
+    },
+    "fhir:MedicationRequest/p202-bg-h0230": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0230"
+    },
+    "fhir:MedicationRequest/p202-bg-h0231": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0231"
+    },
+    "fhir:Observation/p202-bg-d0069": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "Observation/p202-bg-d0069"
+    },
+    "fhir:MedicationRequest/p202-bg-d0070": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0070"
+    },
+    "fhir:MedicationRequest/p202-bg-h0232": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0232"
+    },
+    "fhir:MedicationRequest/p202-bg-h0233": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-h0233"
+    },
+    "fhir:MedicationRequest/p202-bg-d0071": {
+      "path": "scenarios/fixtures/fhir/held_out/post_discharge_meds.json",
+      "sha256": "3f5ef5e7da5bed9c7049c9b55af72aa131fc5566766ace965bd1f400ba28ddc2",
+      "resource": "MedicationRequest/p202-bg-d0071"
+    },
+    "imaging-fixture:post_discharge_meds:0": {
+      "path": "scenarios/fixtures/imaging-workflow.json",
+      "sha256": "f11ff31b6691f4d081e26d6955b6f2c45d78d580b59466a0b9abe130438a293b"
+    }
+  },
+  "authored_source": "scenarios/cases/post_discharge_meds.yaml",
+  "test_outputs_used": false
+}

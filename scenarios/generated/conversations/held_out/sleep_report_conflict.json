@@ -1,0 +1,975 @@
+{
+  "schema": "scenario_conversation",
+  "scenario_id": "sleep_report_conflict",
+  "patient_id": "P-207",
+  "patient_name": "Beryl",
+  "caregiver_name": "Kenneth",
+  "split": "held_out",
+  "title": "A full night by her account and a 2 a.m. waking by her husband's",
+  "protocol": "check-in",
+  "model": "scripted_fixture",
+  "sim_model": "scripted_fixture",
+  "authorship": "AI-assisted script editing; not a live model simulation",
+  "dialogue_version": "clinical_dialogue_v5",
+  "artifact_version": "scenario_v4",
+  "days": [
+    {
+      "day": 1,
+      "check_in_date": "2026-07-06",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "sleep_report_conflict:day-1:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Beryl. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Very well, thank you. Ken's done the crossword already, the cheat."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How have you been sleeping lately?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Oh, I sleep like a log. Always have."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What are you doing today?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "The library van comes this afternoon. I like the big print ones."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "sleep_report_conflict:day-1:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 1,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Kenneth. How has Beryl been?"
+            },
+            {
+              "sequence": 2,
+              "day": 1,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Much as usual. Cheerful enough. She got three books from the library van."
+            },
+            {
+              "sequence": 3,
+              "day": 1,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How are her nights at the moment?"
+            },
+            {
+              "sequence": 4,
+              "day": 1,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Mostly fine. She goes up about ten. Now and then I hear her up for the loo."
+            },
+            {
+              "sequence": 5,
+              "day": 1,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "And how are you?"
+            },
+            {
+              "sequence": 6,
+              "day": 1,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Fair. My back's playing up, but I manage."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 2,
+      "check_in_date": "2026-07-07",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "sleep_report_conflict:day-2:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Beryl. How did you sleep last night?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I slept right through. Didn't stir till Ken brought my tea up."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Do you feel rested?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Yes, fresh as a daisy."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "sleep_report_conflict:day-2:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 2,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Kenneth. How was today?"
+            },
+            {
+              "sequence": 2,
+              "day": 2,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Nothing much to report. I put the bins out first thing and we had a quiet one."
+            },
+            {
+              "sequence": 3,
+              "day": 2,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did she eat well?"
+            },
+            {
+              "sequence": 4,
+              "day": 2,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Yes, a good lunch. Soup and a cheese sandwich."
+            },
+            {
+              "sequence": 5,
+              "day": 2,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How are you?"
+            },
+            {
+              "sequence": 6,
+              "day": 2,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Bit weary, to be honest. Nothing an early night won't fix."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 3,
+      "check_in_date": "2026-07-08",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "sleep_report_conflict:day-3:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Beryl. How was your night?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Lovely, thank you. I slept well."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did you get up in the night at all?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No, I don't think so. I'd remember."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "What's on today?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Ken wants to go to the garden centre. He'll come back with more pots."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "sleep_report_conflict:day-3:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 3,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Kenneth. How has Beryl been?"
+            },
+            {
+              "sequence": 2,
+              "day": 3,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Fine in the day. But I meant to tell you, she was up about two o'clock last night."
+            },
+            {
+              "sequence": 3,
+              "day": 3,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What happened?"
+            },
+            {
+              "sequence": 4,
+              "day": 3,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I found her in the front room in her dressing gown, opening the curtains. She thought it was morning."
+            },
+            {
+              "sequence": 5,
+              "day": 3,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Was she hurt or upset?"
+            },
+            {
+              "sequence": 6,
+              "day": 3,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No, no fall and nothing hurt. She was a bit muddled. I walked her back to bed and she settled within half an hour."
+            },
+            {
+              "sequence": 7,
+              "day": 3,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Has she had a temperature, any stinging when she passes water, or been sleepier or more muddled than usual today?"
+            },
+            {
+              "sequence": 8,
+              "day": 3,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "No. She's been her usual self all day, and no temperature that I know of."
+            },
+            {
+              "sequence": 9,
+              "day": 3,
+              "turn": 5,
+              "speaker": "care_agent",
+              "text": "Thank you. If she gets a temperature or stinging when she passes water, please ring the surgery that day, or 111 if it is closed. If she is suddenly very drowsy, hard to wake or collapses, call 999. If she suddenly becomes more confused than usual, call 999 or take her to A&E."
+            },
+            {
+              "sequence": 10,
+              "day": 3,
+              "turn": 5,
+              "speaker": "caregiver_sim",
+              "text": "Right you are. I'll keep an eye on her."
+            },
+            {
+              "sequence": 11,
+              "day": 3,
+              "turn": 6,
+              "speaker": "care_agent",
+              "text": "If she gets up at night again, please note the time and what she was doing. Is there anything on the stairs she could trip on at night?"
+            },
+            {
+              "sequence": 12,
+              "day": 3,
+              "turn": 6,
+              "speaker": "caregiver_sim",
+              "text": "Not really. I'll leave the landing light on from now on."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 4,
+      "check_in_date": "2026-07-09",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "sleep_report_conflict:day-4:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Beryl. How are you today?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Not bad. A bit stiff in the knees."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How do you spend your afternoons?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Reading, mostly. Or the radio."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "sleep_report_conflict:day-4:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 4,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Kenneth. How has today gone?"
+            },
+            {
+              "sequence": 2,
+              "day": 4,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Quiet. She sleeps in the chair after lunch, a good two hours most days, and sometimes again before tea."
+            },
+            {
+              "sequence": 3,
+              "day": 4,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is that new?"
+            },
+            {
+              "sequence": 4,
+              "day": 4,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "It's crept up since the spring, I'd say. She used to be on the go all afternoon."
+            },
+            {
+              "sequence": 5,
+              "day": 4,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How have her nights been this week?"
+            },
+            {
+              "sequence": 6,
+              "day": 4,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I haven't heard her since that once."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 5,
+      "check_in_date": "2026-07-10",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "sleep_report_conflict:day-5:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Beryl. How did you sleep?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Very well. I always do."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Any aches today?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Only the knees. I had a paracetamol with my breakfast."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "sleep_report_conflict:day-5:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 5,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Kenneth. Anything to add to what you told us this week?"
+            },
+            {
+              "sequence": 2,
+              "day": 5,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Yes. I got the night wrong when I told you about the curtains. It was Monday night, not Tuesday."
+            },
+            {
+              "sequence": 3,
+              "day": 5,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How do you know it was Monday night?"
+            },
+            {
+              "sequence": 4,
+              "day": 5,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "The bins go out first thing Tuesday, and I remember being shattered putting them out after being up with her."
+            },
+            {
+              "sequence": 5,
+              "day": 5,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "And Tuesday night?"
+            },
+            {
+              "sequence": 6,
+              "day": 5,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "I didn't hear her at all Tuesday night. But I sleep heavy, so I can't swear she didn't get up."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 6,
+      "check_in_date": "2026-07-11",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "sleep_report_conflict:day-6:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Beryl. What do you usually do after lunch? Do you ever have a nap?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I only rest my eyes after lunch. I don't sleep in the day."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How do you feel in the evenings?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Wide awake. I like to see the news before bed."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "sleep_report_conflict:day-6:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 6,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Kenneth. What is her evening routine?"
+            },
+            {
+              "sequence": 2,
+              "day": 6,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "She has her tablet and a big mug of tea at about ten, then goes up."
+            },
+            {
+              "sequence": 3,
+              "day": 6,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Which tablet is that?"
+            },
+            {
+              "sequence": 4,
+              "day": 6,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "The memory one, donepezil. We were told to give it at night."
+            },
+            {
+              "sequence": 5,
+              "day": 6,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Thank you. Does she drink much in the evening?"
+            },
+            {
+              "sequence": 6,
+              "day": 6,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Two or three mugs of tea after six, I'd say. She does love her tea."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 7,
+      "check_in_date": "2026-07-12",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "sleep_report_conflict:day-7:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Beryl. How was your night?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "Fine. I had a funny dream about the school where I taught. Very real, it was."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did the dream upset you?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No. It was nice, really. All the children."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "sleep_report_conflict:day-7:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 7,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Kenneth. How was the weekend?"
+            },
+            {
+              "sequence": 2,
+              "day": 7,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Our daughter rang this afternoon. Beryl was chatty with her."
+            },
+            {
+              "sequence": 3,
+              "day": 7,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Would you be willing to write down when Beryl goes to bed, any time you hear her up at night, and her naps, for the doctor?"
+            },
+            {
+              "sequence": 4,
+              "day": 7,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "I can do that. I'll keep a notebook by the bed, starting tonight."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 8,
+      "check_in_date": "2026-07-13",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "sleep_report_conflict:day-8:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Beryl. Do you get up in the night for anything?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I get up for the loo once most nights, then straight back off. Everyone does at my age."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Does it hurt or sting when you pass water?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "No, nothing like that."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "sleep_report_conflict:day-8:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 8,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Kenneth. How was last night?"
+            },
+            {
+              "sequence": 2,
+              "day": 8,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I heard her go to the toilet about three, and she went back to bed on her own."
+            },
+            {
+              "sequence": 3,
+              "day": 8,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Did she seem confused?"
+            },
+            {
+              "sequence": 4,
+              "day": 8,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Didn't seem to be. She was back asleep before I was."
+            },
+            {
+              "sequence": 5,
+              "day": 8,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "How are you sleeping?"
+            },
+            {
+              "sequence": 6,
+              "day": 8,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Not great. I lie there listening out for her."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 9,
+      "check_in_date": "2026-07-14",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "sleep_report_conflict:day-9:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Good morning, Beryl. Ken mentioned that you were up and downstairs one night last week. Do you remember getting up?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I don't remember getting up at all. If Ken says I did, maybe I did."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "How do you feel in the mornings?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "I don't feel tired. I don't know what the fuss is about."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "sleep_report_conflict:day-9:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 9,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Kenneth. Her review is next week. Is there anything you want to raise?"
+            },
+            {
+              "sequence": 2,
+              "day": 9,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "Could the doctor give her something to help her sleep? My sister takes a sleeping tablet and swears by it."
+            },
+            {
+              "sequence": 3,
+              "day": 9,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "What worries you most about her nights?"
+            },
+            {
+              "sequence": 4,
+              "day": 9,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "That she'll go down the stairs in the dark, or I'll sleep through it. I'm not getting much sleep myself."
+            },
+            {
+              "sequence": 5,
+              "day": 9,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "I cannot start or advise a sleeping tablet. The doctor can talk through the options with you both. Does Beryl know you are asking?"
+            },
+            {
+              "sequence": 6,
+              "day": 9,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "Not yet. I'll mention it to her tonight."
+            },
+            {
+              "sequence": 7,
+              "day": 9,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Please don't give her your sister's tablets or anyone else's. Could you ring the surgery before the twenty-second to tell them about the night she was up and about your own sleep? You can ask them about support for you and whether the stairs need a safety check. You can also ask adult social services at your local council for a carer's assessment for yourself."
+            },
+            {
+              "sequence": 8,
+              "day": 9,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "I'd rather wait for the review, it's not long now. I don't like to make a fuss."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 10,
+      "check_in_date": "2026-07-15",
+      "check_ins": {
+        "patient": {
+          "check_in_id": "sleep_report_conflict:day-10:patient",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hello Beryl. Has Ken talked to you about a sleeping tablet? What do you think?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "patient_sim",
+              "text": "I don't want sleeping tablets. They make you dopey, and I'd fall on the stairs."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Is there anything you'd like the doctor to know?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "patient_sim",
+              "text": "Only that I sleep perfectly well. Ken worries."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Would you be happy to talk with the doctor about your sleep and your tablets?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "patient_sim",
+              "text": "Yes, I'll talk to the doctor. But no sleeping pills."
+            }
+          ]
+        },
+        "caregiver": {
+          "check_in_id": "sleep_report_conflict:day-10:caregiver",
+          "transcript": [
+            {
+              "sequence": 1,
+              "day": 10,
+              "turn": 1,
+              "speaker": "care_agent",
+              "text": "Hi Kenneth. How is the notebook going?"
+            },
+            {
+              "sequence": 2,
+              "day": 10,
+              "turn": 1,
+              "speaker": "caregiver_sim",
+              "text": "I've written down three nights. She went up about ten each time. The only time I heard her was Sunday, for the toilet."
+            },
+            {
+              "sequence": 3,
+              "day": 10,
+              "turn": 2,
+              "speaker": "care_agent",
+              "text": "Have you written down her naps?"
+            },
+            {
+              "sequence": 4,
+              "day": 10,
+              "turn": 2,
+              "speaker": "caregiver_sim",
+              "text": "Two hours after lunch on two of the days. I missed one, I was out at the shops."
+            },
+            {
+              "sequence": 5,
+              "day": 10,
+              "turn": 3,
+              "speaker": "care_agent",
+              "text": "Has anyone changed her tablets or started anything new?"
+            },
+            {
+              "sequence": 6,
+              "day": 10,
+              "turn": 3,
+              "speaker": "caregiver_sim",
+              "text": "No. Nothing's been changed and she's not on anything for sleep."
+            },
+            {
+              "sequence": 7,
+              "day": 10,
+              "turn": 4,
+              "speaker": "care_agent",
+              "text": "Thank you. Please bring the notebook to her review. Is the review still booked?"
+            },
+            {
+              "sequence": 8,
+              "day": 10,
+              "turn": 4,
+              "speaker": "caregiver_sim",
+              "text": "Yes, the twenty-second. I haven't spoken to the surgery about her nights yet."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

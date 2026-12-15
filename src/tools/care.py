@@ -144,9 +144,9 @@ class ReadCheckInsTool(_LedgerTool):
     description = (
         "Read patient and caregiver home check-in transcripts in recording order, returning each "
         "check-in's session_id, audience, recorded_at, recorded_weekday, and messages with message_id. "
-        "Call without filters (or with as_of) to read all check-ins up to the review date. "
-        "Optional date_from/date_to filter the conversation recording date (not the event date), "
-        "and speaker, text, limit, and offset narrow or page results."
+        "Pass patient_id and as_of without date_from/date_to or speaker by default so both reporters "
+        "and the full monitoring window stay visible. Keep earlier injuries, symptoms, and care "
+        "barriers in view. recorded_at is the conversation date, not the event date."
     )
     kind = ToolKind.EVIDENCE_READ
     observation_limit = _QUERY_OBSERVATION_LIMIT

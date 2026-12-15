@@ -144,4 +144,6 @@ class AgentRunContext:
     governed: bool = True
     staged_repair: bool = False
     repair: bool = True
+    max_final_repair_rounds: int | None = None
+    single_self_review_passes: int = 0
     event_sink: Callable[[AgentEvent], Awaitable[None]] | None = None

@@ -23,6 +23,12 @@ SUBJECTS = [
     "sub-935", "sub-867", "sub-408", "sub-4869",  # male, test
     "sub-1023", "sub-2133",  # female, development
 ]  # fmt: skip
+# Subjects for the cases that have only a structural MRI. Each matches a patient by sex and by the
+# wave-1 MRI age (AgeMRI_W1 in participants.tsv) closest to the patient's age at the scan.
+T1_SUBJECTS = [
+    "sub-269", "sub-261", "sub-311",  # female, 81, 82, 75
+    "sub-4613", "sub-252", "sub-760", "sub-1531",  # male, 79, 80, 81, 82
+]  # fmt: skip
 
 # Series kind -> (BIDS folder, file stem after the subject and session, file suffixes)
 KINDS = {
@@ -60,3 +66,5 @@ if __name__ == "__main__":
     for subject in SUBJECTS:
         for kind in KINDS:
             fetch(subject, kind)
+    for subject in T1_SUBJECTS:
+        fetch(subject, "T1W")
