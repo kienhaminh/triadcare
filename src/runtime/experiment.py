@@ -56,6 +56,7 @@ class ExperimentConfig:
     repair: bool = True
     max_final_repair_rounds: int | None = None
     single_self_review_passes: int = 0
+    single_self_review_tools: bool = False
     verifier_model: str | None = None
     prompt_dir: Path | None = None
 
@@ -104,6 +105,9 @@ class ExperimentConfig:
                 _env_optional_nonneg_int("AGENT_MAX_FINAL_REPAIR_ROUNDS") if governed else None
             ),
             single_self_review_passes=self_review or 0,
+            single_self_review_tools=(
+                bool(self_review) and _env_flag("AGENT_SINGLE_SELF_REVIEW_TOOLS", False)
+            ),
             verifier_model=env_str("AGENT_VERIFIER_MODEL") or None,
             prompt_dir=prompt_dir,
         )

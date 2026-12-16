@@ -281,6 +281,7 @@ async def respond_stream(
         repair=config.repair,
         max_final_repair_rounds=config.max_final_repair_rounds,
         single_self_review_passes=config.single_self_review_passes,
+        single_self_review_tools=config.single_self_review_tools,
         event_sink=_sink,
     )
     loop = agent.build_loop()

@@ -74,6 +74,18 @@ SELF_REVIEW_PROMPT = (
     "Your previous draft was NOT shown to the user. Produce a COMPLETE, standalone revised "
     "final answer incorporating all verified details without referring to an earlier draft."
 )
+SELF_REVIEW_TOOL_PROMPT = (
+    "Review your draft carefully against the clinical request and every patient/caregiver "
+    "check-in message, FHIR record, and imaging analysis retrieved so far. If any relevant "
+    "check-in session, FHIR resource (conditions, medications, observations, encounters, notes), "
+    "or imaging study/analysis has not been checked yet, call the record tools now to retrieve "
+    "and verify it. Check whether any reported symptom, medication change, safety event, "
+    "negative or unestablished finding, disagreement between patient and caregiver, exact event "
+    "date, reporter attribution, uncertainty qualifier, or inline source citation was omitted or "
+    "compressed away. Your previous draft was NOT shown to the user. Produce a COMPLETE, "
+    "standalone revised final answer incorporating all verified details without referring to an "
+    "earlier draft."
+)
 
 
 def _reject_nonstandard_json(constant: str) -> Any:
@@ -395,18 +407,20 @@ class AgentLoop:
                     and ctx.budget.try_acquire_step()
                 ):
                     self_reviews_done += 1
+                    allow_tools = ctx.single_self_review_tools and self_reviews_done == 1
                     ctx.trace.append(
                         {
                             "agent": ctx.agent_name,
                             "tool": "self_review",
-                            "arguments": {"pass": self_reviews_done},
+                            "arguments": {"pass": self_reviews_done, "allow_tools": allow_tools},
                             "observation": None,
                             "error": None,
                         }
                     )
                     history.append({"role": "assistant", "content": candidate_answer})
-                    history = _append_user_notice(history, SELF_REVIEW_PROMPT)
-                    self_review_pending = True
+                    prompt = SELF_REVIEW_TOOL_PROMPT if allow_tools else SELF_REVIEW_PROMPT
+                    history = _append_user_notice(history, prompt)
+                    self_review_pending = not allow_tools
                     continue
 
                 if not closing and not citations_checked:
